@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.xn--80a.fun/sitemap.xml
