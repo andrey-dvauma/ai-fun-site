@@ -90,3 +90,10 @@
 @media(max-width:1320px){.top .nav{gap:15px!important}.top .nav a{font-size:13px!important;letter-spacing:.03em!important}}
 @media(max-width:1100px){.top .nav a{font-size:12px!important}}
 @media(max-width:920px){.top .nav a{font-size:20px!important;letter-spacing:.02em!important}}
+/* фраза = размер меню */
+.brand-topline{font-size:16px!important;letter-spacing:.06em!important;line-height:1.35!important;white-space:nowrap!important}
+@media(max-width:1500px){.brand-topline{font-size:14.5px!important;letter-spacing:.045em!important}}
+@media(max-width:1320px){.brand-topline{font-size:13px!important;letter-spacing:.03em!important}}
+@media(max-width:1100px){.brand-topline{font-size:12px!important}}
+@media(max-width:920px){.brand-topline{font-size:20px!important;letter-spacing:.02em!important;white-space:normal!important}}
+@media(max-width:620px){.brand-topline{font-size:12px!important}}
