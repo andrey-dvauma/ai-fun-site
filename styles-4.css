@@ -64,3 +64,9 @@
 @media(max-width:620px){.brand-topline{font-size:8px;letter-spacing:.1em;padding:7px 10px 6px}}
 .hero-lead{font-family:var(--serif,Georgia,serif);font-size:clamp(17px,1.55vw,22px);line-height:1.4;color:var(--gold2,#e7cb84);max-width:900px;margin:0 0 18px;letter-spacing:.01em}
 @media(max-width:620px){.hero-lead{font-size:16px;margin-bottom:14px}}
+.logo-assistant-img{width:76px!important;height:76px!important}
+.top .logo{gap:0!important}
+.brand-topline{width:calc(100% + 0px)!important;margin:0 0 4px!important;padding:6px 14px 5px!important;border-bottom:0!important;background:linear-gradient(90deg,transparent,rgba(231,203,132,.12),transparent)!important}
+@media(max-width:1320px){.logo-assistant-img{width:64px!important;height:64px!important}}
+@media(max-width:920px){.logo-assistant-img{width:56px!important;height:56px!important}.brand-topline{font-size:8.5px!important;letter-spacing:.08em!important;line-height:1.35!important}}
+@media(max-width:620px){.logo-assistant-img{width:52px!important;height:52px!important}.brand-topline{font-size:7.3px!important;padding:5px 8px 4px!important}}
