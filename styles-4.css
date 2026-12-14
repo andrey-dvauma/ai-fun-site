@@ -1,4 +1,4 @@
-/* ===== АССИСТЕНТ: ЖИВОЕ ЯДРО ЧЕЛОВЕК + ИИ ===== */
+﻿/* ===== АССИСТЕНТ: ЖИВОЕ ЯДРО ЧЕЛОВЕК + ИИ ===== */
 .assistant-stage{height:460px;display:flex;align-items:center;justify-content:center;isolation:isolate;background:
  radial-gradient(ellipse at 50% 50%,rgba(231,203,132,.16),transparent 52%),
  radial-gradient(ellipse at 50% 115%,rgba(201,162,39,.16),transparent 55%),
@@ -115,3 +115,6 @@
 @media(max-width:620px){.brand-topline{font-size:9px!important}}
 .footer-brandline{margin:0!important;border-top:1px solid rgba(231,203,132,.18)!important;border-bottom:0!important;padding:9px 14px 8px!important;background:linear-gradient(90deg,transparent,rgba(231,203,132,.08),transparent)!important}
 .footer-brandline{border:0!important;background:transparent!important;box-shadow:none!important;border-top:0!important;padding:10px 14px 8px!important}
+
+/* 320px: компактная шапка без выхода за экран */
+@media(max-width:340px){.top .wrap{gap:8px!important}.header-right{gap:5px!important}.header-socials{gap:3px!important}.header-social{width:25px!important;height:25px!important;font-size:6.5px!important}.lang-btn{padding:5px 7px!important;font-size:9px!important;gap:4px!important}}
