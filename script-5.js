@@ -4,7 +4,7 @@
 var top=document.getElementById('toTop');
 function toggleTop(){if(top)top.classList.toggle('is-visible',window.scrollY>620)}
 window.addEventListener('scroll',toggleTop,{passive:true});toggleTop();
-if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth')});
+if(top)top.addEventListener('click',function(){window.scrollTo({top:0,behavior:window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 /* схема человек + ИИ */
 var cv=document.getElementById('mindCanvas'),stage=document.getElementById('mindStage');
 if(!cv||!stage||window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
