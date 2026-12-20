@@ -89,10 +89,12 @@ label{display:block;font-size:12px;color:var(--gold);letter-spacing:.06em;text-t
 .cta-band{background:linear-gradient(135deg,#15384b,#0b1e2b);border:1px solid var(--gold);border-radius:24px;padding:28px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .cta-band h2{font-size:clamp(24px,3vw,34px)}
 .cta-band p{color:var(--muted);margin:8px 0 0;max-width:660px}
-.header-phone{color:var(--gold2);font-size:14px;font-weight:600;white-space:nowrap}
-.header-phone:hover{text-decoration:none;color:#fff}
-.header-socials{display:flex;align-items:center;gap:6px}
-.header-social{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:34px;padding:0 9px;border:1px solid var(--line);border-radius:999px;color:var(--gold2);font-weight:700;font-size:11px;letter-spacing:.03em;background:rgba(8,24,35,.55);white-space:nowrap}
+.header-contacts{display:flex;align-items:center;gap:11px;flex-wrap:wrap}
+.lang-pill{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 15px;border:1px solid rgba(230,194,122,.3);border-radius:999px;color:#fff;font-weight:600;font-size:14px;background:rgba(8,24,35,.55);white-space:nowrap}
+.header-phone{color:#fff;font-size:16px;font-weight:700;white-space:nowrap;letter-spacing:.01em}
+.header-phone:hover{text-decoration:none;color:var(--gold2)}
+.header-socials{display:flex;align-items:center;gap:7px}
+.header-social{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:1px solid rgba(230,194,122,.38);border-radius:50%;color:#f5ebd8;font-weight:700;font-size:11px;letter-spacing:.02em;background:rgba(8,24,35,.55);white-space:nowrap}
 .header-social:hover{border-color:var(--gold);background:rgba(230,194,122,.16);color:#fff;text-decoration:none}
 .contact-panel{display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .contact-phone span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
@@ -126,7 +128,7 @@ footer a{color:var(--gold2)}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:11px;color:var(--muted);margin:0 5px 5px 0}
 .hidden{display:none!important}
 @media(max-width:1400px){.nav{display:none}.top .wrap{flex-wrap:wrap;padding-top:8px;padding-bottom:8px;row-gap:7px}}
-@media(max-width:900px){.hero-grid,.two-col{grid-template-columns:1fr}.hero-art{order:-1}.quick{grid-template-columns:1fr}.services{grid-template-columns:1fr}.header-phone{display:none}.hero{padding-top:30px}}
+@media(max-width:900px){.hero-grid,.two-col{grid-template-columns:1fr}.hero-art{order:-1}.quick{grid-template-columns:1fr}.services{grid-template-columns:1fr}.header-phone,.lang-pill{display:none}.header-social{width:36px;height:36px;font-size:10px}.hero{padding-top:30px}}
 @media(max-width:560px){.wrap{padding:0 14px}.grid{grid-template-columns:1fr}.panel{padding:15px}.modal-card{padding:19px}.hero-art{padding:17px}}
 </style>
 </head>
@@ -134,14 +136,16 @@ footer a{color:var(--gold2)}
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="../logo_assistant.jpg" alt="Ассистент Путешествий"><span>Ассистент Путешествий<small>самостоятельные поездки</small></span></a>
   <nav class="nav"><a href="#catalog">Страны</a><a href="#pick">Подбор</a><a href="#plan">Маршрут</a><a href="#services">Услуги</a><a href="#about">О проекте</a><a href="#contacts">Контакты</a></nav>
-  <a class="header-phone" href="tel:+79162227717">8 916 222 77 17</a>
-  <div class="header-socials" aria-label="Мессенджеры">
-    <a class="header-social" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX">MAX</a>
-    <a class="header-social" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO">IMO</a>
-    <a class="header-social" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">WA</a>
-    <a class="header-social" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram">TG</a>
+  <div class="header-contacts">
+    <span class="lang-pill" title="Русский язык">🌐 RU</span>
+    <a class="header-phone" href="tel:+79162227717">8 916 222 77 17</a>
+    <div class="header-socials" aria-label="Мессенджеры">
+      <a class="header-social" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX">MAX</a>
+      <a class="header-social" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO">IMO</a>
+      <a class="header-social" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp">WA</a>
+      <a class="header-social" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram">TG</a>
+    </div>
   </div>
-  <a class="tg-btn" href="https://t.me/AssistantPuteshestviy" target="_blank" rel="noopener">Telegram-канал ↗</a>
 </div></header>
 
 <main id="top">
@@ -216,10 +220,10 @@ footer a{color:var(--gold2)}
 </div></section>
 
 <section id="services"><div class="wrap">
-  <div class="sec-head"><div><h2>Чем помогаю</h2><p class="sec-sub">От первого выбора направления до пошагового плана поездки. Услуги — на сайте и в Telegram.</p></div><a class="btn ghost small" href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Задать вопрос боту ↗</a></div>
+  <div class="sec-head"><div><h2>Чем помогаю</h2><p class="sec-sub">От первого выбора направления до пошагового плана поездки. Услуги — на сайте и в Telegram.</p></div><a class="btn ghost small" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Написать в Telegram ↗</a></div>
   <div class="panel"><ol class="services">
     <li>Разбор маршрута и консультация</li><li>План поездки по дням</li><li>Организация поездки под ключ</li><li>Подбор билетов и удобных стыковок</li><li>Подбор жилья и района</li><li>Трансферы и встреча в аэропорту</li><li>Подбор автомобиля в аренду</li><li>Проверка договора аренды и страховки</li><li>Расчёт бюджета поездки</li><li>Документы, страховка и чек-листы</li>
-  </ol><div class="modal-actions"><a class="btn" href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Сайт Ассистента ↗</a></div></div>
+</ol><div class="modal-actions"><a class="btn" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Сайт Ассистента ↗</a></div></div>
 </div></section>
 
 <section id="contacts"><div class="wrap">
@@ -300,7 +304,7 @@ function openCountry(code){
     h += `<div class="note">Сезон, бюджет и советы — ориентир; проверяйте погоду, цены, визовые правила и условия договоров перед поездкой.</div>`;
   } else {
     h += `<p style="color:var(--muted)">Подробный гид по этой стране ещё готовится. Базовые факты уже доступны; индивидуальный разбор маршрута и поездки можно заказать уже сейчас.</p>`;
-    h += `<div class="modal-actions"><a class="btn small" href="https://t.me/AssistantPuteshBot?start=country_${c.code}" target="_blank" rel="noopener">Спросить бота ↗</a><a class="btn ghost small" href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Заказать разбор</a></div>`;
+    h += `<div class="modal-actions"><a class="btn ghost small" href="https://t.me/AssistantPuteshBot?start=country_${c.code}" target="_blank" rel="noopener">Открыть бота ↗</a><a class="btn small" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Написать в Telegram ↗</a></div>`;
     h += `<div class="note">Туристические детали (сезон, бюджет, визы, маршруты) появятся после проверки. Не используем неподтверждённые данные.</div>`;
   }
   $('#modalBody').innerHTML = h;
