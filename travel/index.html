@@ -89,6 +89,18 @@ label{display:block;font-size:12px;color:var(--gold);letter-spacing:.06em;text-t
 .cta-band{background:linear-gradient(135deg,#15384b,#0b1e2b);border:1px solid var(--gold);border-radius:24px;padding:28px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .cta-band h2{font-size:clamp(24px,3vw,34px)}
 .cta-band p{color:var(--muted);margin:8px 0 0;max-width:660px}
+.header-phone{color:var(--gold2);font-size:14px;font-weight:600;white-space:nowrap}
+.header-phone:hover{text-decoration:none;color:#fff}
+.contact-panel{display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.contact-phone span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:3px}
+.contact-phone a{display:block;font-family:Georgia,serif;font-size:30px;line-height:1.15;color:var(--gold2)}
+.contact-phone a:hover{text-decoration:none;color:#fff}
+.contact-links{display:flex;gap:9px;flex-wrap:wrap}
+.contact-link{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 15px;color:var(--cream);font-weight:600;font-size:14px;background:rgba(8,24,35,.55)}
+.contact-link:hover{border-color:var(--gold);color:var(--gold2);text-decoration:none}
+.contact-link small{color:var(--muted);font-weight:400;font-size:11px}
+.footer-contacts{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.footer-contacts a{color:var(--cream)}
 footer{border-top:1px solid var(--line);margin-top:36px;padding:26px 0 36px;color:var(--muted);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 footer a{color:var(--gold2)}
@@ -110,14 +122,15 @@ footer a{color:var(--gold2)}
 .note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 9px;font-size:11px;color:var(--muted);margin:0 5px 5px 0}
 .hidden{display:none!important}
-@media(max-width:900px){.hero-grid,.two-col{grid-template-columns:1fr}.hero-art{order:-1}.quick{grid-template-columns:1fr}.services{grid-template-columns:1fr}.nav{display:none}.hero{padding-top:30px}}
+@media(max-width:900px){.hero-grid,.two-col{grid-template-columns:1fr}.hero-art{order:-1}.quick{grid-template-columns:1fr}.services{grid-template-columns:1fr}.nav{display:none}.header-phone{display:none}.hero{padding-top:30px}}
 @media(max-width:560px){.wrap{padding:0 14px}.grid{grid-template-columns:1fr}.panel{padding:15px}.modal-card{padding:19px}.hero-art{padding:17px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top"><img src="../logo_assistant.jpg" alt="Ассистент Путешествий"><span>Ассистент Путешествий<small>Assistant Travel</small></span></a>
-  <nav class="nav"><a href="#catalog">Страны</a><a href="#pick">Подбор</a><a href="#plan">Маршрут</a><a href="#services">Услуги</a><a href="#about">О проекте</a></nav>
+  <nav class="nav"><a href="#catalog">Страны</a><a href="#pick">Подбор</a><a href="#plan">Маршрут</a><a href="#services">Услуги</a><a href="#about">О проекте</a><a href="#contacts">Контакты</a></nav>
+  <a class="header-phone" href="tel:+79162227717">8 916 222 77 17</a>
   <a class="tg-btn" href="https://t.me/AssistantPuteshestviy" target="_blank" rel="noopener">Telegram-канал ↗</a>
 </div></header>
 
@@ -199,6 +212,20 @@ footer a{color:var(--gold2)}
   </ol><div class="modal-actions"><a class="btn" href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn ghost" href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Сайт Ассистента ↗</a></div></div>
 </div></section>
 
+<section id="contacts"><div class="wrap">
+  <div class="sec-head"><div><h2>Контакты</h2><p class="sec-sub">Напишите в удобный мессенджер или позвоните — помогу выбрать страну, собрать маршрут и подготовить поездку.</p></div></div>
+  <div class="panel contact-panel">
+    <div class="contact-phone"><span>Телефон</span><a href="tel:+79162227717">8 916 222 77 17</a></div>
+    <div class="contact-links">
+      <a class="contact-link" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener">MAX <small>написать</small></a>
+      <a class="contact-link" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener">IMO <small>написать</small></a>
+      <a class="contact-link" href="https://wa.me/79162227717" target="_blank" rel="noopener">WhatsApp <small>написать</small></a>
+      <a class="contact-link" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Telegram <small>написать</small></a>
+    </div>
+  </div>
+  <div class="note">Телефон и мессенджеры — те же, что на основном сайте «Ассистент». По вопросам поездок и услуг пишите в любой удобный канал.</div>
+</div></section>
+
 <section id="about"><div class="wrap">
   <div class="sec-head"><div><h2>О проекте</h2><p class="sec-sub">Assistant Travel — направление «Ассистента» о самостоятельных поездках по всему миру. Без привязки к личным поездкам и без навязывания готовых туров.</p></div></div>
   <div class="panel"><p>Что здесь есть:</p><ul><li><b>Каталог 197 стран</b> — базовые факты: столица, регион, валюта, языки, площадь.</li><li><b>12 подробных профилей</b> — сезон, ориентир бюджета, интересы, города, подсказки и черновики маршрутов.</li><li><b>Подбор</b> — по региону, бюджету, длительности и интересам.</li><li><b>Планировщик</b> — черновик по дням для стран с готовым профилем.</li><li><b>Telegram-бот и канал</b> — выбор страны, навигация и ежедневная практика.</li></ul>
@@ -208,7 +235,7 @@ footer a{color:var(--gold2)}
 <section><div class="wrap"><div class="cta-band"><div><h2>Не знаете, с чего начать?</h2><p>Напишите боту — он поможет выбрать страну или собрать черновик маршрута. Личный разбор — на сайте.</p></div><div class="hero-actions"><a class="btn" href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Открыть бота</a><a class="btn ghost" href="https://t.me/AssistantPuteshestviy" target="_blank" rel="noopener">Канал</a></div></div></div></section>
 </main>
 
-<footer><div class="wrap"><div>© 2026 Assistant Travel · Ассистент Путешествий<br><span style="font-size:12px">Самостоятельные поездки без лишних переплат и сюрпризов.</span></div><div><a href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Бот</a> · <a href="https://t.me/AssistantPuteshestviy" target="_blank" rel="noopener">Telegram-канал</a> · <a href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Сайт Ассистента</a></div></div></footer>
+<footer><div class="wrap"><div>© 2026 Assistant Travel · Ассистент Путешествий<br><span style="font-size:12px">Самостоятельные поездки без лишних переплат и сюрпризов.</span></div><div><div class="footer-contacts"><a href="tel:+79162227717">8 916 222 77 17</a><a href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener">MAX</a><a href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener">IMO</a><a href="https://wa.me/79162227717" target="_blank" rel="noopener">WhatsApp</a><a href="https://t.me/andrey22101978" target="_blank" rel="noopener">Telegram</a></div><div style="margin-top:8px"><a href="https://t.me/AssistantPuteshBot" target="_blank" rel="noopener">Бот</a> · <a href="https://t.me/AssistantPuteshestviy" target="_blank" rel="noopener">Telegram-канал</a> · <a href="https://www.xn--80a.fun/" target="_blank" rel="noopener">Сайт Ассистента</a></div></div></div></footer>
 
 <div class="modal" id="modal" aria-hidden="true"><div class="modal-card" role="dialog" aria-modal="true" aria-label="Информация о стране">
   <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
