@@ -118,3 +118,19 @@
 
 /* 320px: компактная шапка без выхода за экран */
 @media(max-width:340px){.top .wrap{gap:8px!important}.header-right{gap:5px!important}.header-socials{gap:3px!important}.header-social{width:25px!important;height:25px!important;font-size:6.5px!important}.lang-btn{padding:5px 7px!important;font-size:9px!important;gap:4px!important}}
+
+
+/* ===== LITE PERFORMANCE 22.12.2026: меньше нагрузки при прокрутке ===== */
+/* Убираем бесконечные декоративные анимации: они грели CPU/GPU, не неся смысла. */
+.hero-aurora,.hero .concierge,.concierge:after,.hero-rings span,.hero-rings:after,
+.mind-lines path,.mind-lines .mind-dot,.mind-spark,.assistant-orbit--inner::before,
+.assistant-scan,.assistant-halo,.assistant-halo:after,.assistant-result i,.assistant-spark,
+.assistant-flow i,.assistant-flow::after,.logo-spark,.lb-ai,.lb-y,.lb-ai::after,
+.log,.logo-sub{animation:none!important;will-change:auto!important}
+/* Тяжёлые backdrop-filter -> плотный фон без размытия. */
+.concierge,.mind-node,.assistant-node{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.hero-aurora{filter:none!important;opacity:.55}
+/* Короткие reveal-анимации. */
+.reveal{transition-duration:.35s!important}
+/* Секции ниже экрана не рисуются, пока пользователь до них не долистал. */
+section.section{content-visibility:auto;contain-intrinsic-size:auto 760px}
