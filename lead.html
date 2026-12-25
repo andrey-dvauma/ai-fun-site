@@ -98,23 +98,23 @@ textarea{min-height:86px;resize:vertical}
 
     <div class="card">
       <h2>Оставить заявку</h2>
-      <p class="sub">Заполните поля и выберите мессенджер — откроется чат с Андреем, где уже будет готовый текст заявки. Проверьте его и нажмите «Отправить».</p>
+      <p class="sub">Заполните поля и выберите мессенджер — откроется чат с Андреем, где уже будет готовый текст заявки. Проверьте его и нажмите «Отправить». Отвечу лично в этом же чате.</p>
       <div id="banner" class="banner" role="status" aria-live="polite"></div>
       <form id="leadForm" novalidate>
         <input type="hidden" name="source" value="site_lead_form_2026-12-25">
 
         <div class="row2">
           <div class="field"><label for="f-name">Ваше имя *</label><input id="f-name" type="text" name="name" required maxlength="80" autocomplete="name" placeholder="Как к вам обращаться"></div>
-          <div class="field"><label for="f-email">E-mail *</label><input id="f-email" type="email" name="email" required maxlength="120" autocomplete="email" placeholder="you@example.ru"></div>
+          <div class="field"><label for="f-email">E-mail <span style="color:#8f8575;font-weight:400">(по желанию)</span></label><input id="f-email" type="email" name="email" maxlength="120" autocomplete="email" placeholder="Если удобно получить ответ на почту"></div>
         </div>
         <div class="field"><label for="f-contact">Телефон или мессенджер</label><input id="f-contact" type="text" name="contact" maxlength="120" autocomplete="tel" placeholder="Telegram / WhatsApp / телефон — как удобнее"></div>
         <div class="field"><label for="f-need">Что нужно делать?</label><textarea id="f-need" name="need" maxlength="1500" placeholder="Например: документы, встречи, поездки, покупки, календарь, переписка…"></textarea></div>
-        <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" value="yes" required><span>Даю согласие на обработку моих персональных данных (имя, e-mail, контакт, описание задачи) для ответа на заявку и направления мне предложений об услугах. Согласие можно отозвать, написав Андрею в Telegram/WhatsApp или на <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>. <a href="/privacy.html" target="_blank" rel="noopener">Политика обработки данных</a> *</span></label>
+        <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" value="yes" required><span>Даю согласие на обработку моих персональных данных (имя, e-mail — если указан, контакт, описание задачи) для ответа на заявку и связи по ней. Согласие можно отозвать, написав Андрею в Telegram/WhatsApp или на <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>. <a href="/privacy.html" target="_blank" rel="noopener">Политика обработки данных</a> *</span></label>
         <div class="btn-row">
           <a class="btn" id="tgLink" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Отправить в Telegram →</a>
           <a class="btn btn-wa" id="waLink" href="https://wa.me/79162227717" target="_blank" rel="noopener">Отправить в WhatsApp</a>
         </div>
-        <p class="micro">* обязательные поля. Заявка придёт Андрею в выбранный вами мессенджер — уже с вашим текстом. Без вашего нажатия «Отправить» в мессенджере ничего не уходит.</p>
+        <p class="micro">* обязательные поля. Заявка придёт Андрею в выбранный вами мессенджер — уже с вашим текстом. Без вашего нажатия «Отправить» в мессенджере ничего не уходит. E-mail необязателен и нужен только для ответа или документов — <b>в рассылку он не попадает</b>.</p>
       </form>
       <div id="afterSend" class="after hide">
         <div class="banner" id="afterBanner" style="display:block"></div>
@@ -132,7 +132,7 @@ textarea{min-height:86px;resize:vertical}
     <div class="step"><b>3. Работа</b><span>Один ответственный на связи; отчёт о сделанном и следующий шаг.</span></div>
   </div>
 
-  <div class="foot">© 2026 АССИСТЕНТ · <a href="/">www.а.fun</a> · <a href="/privacy.html">Политика обработки персональных данных</a><br>Нажимая кнопку мессенджера, вы переходите в чат с готовым текстом заявки и сами подтверждаете отправку. Даёте согласие на обработку данных для ответа на заявку и предложений об услугах. Отозвать согласие: Telegram/WhatsApp или <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>.</div>
+  <div class="foot">© 2026 АССИСТЕНТ · <a href="/">www.а.fun</a> · <a href="/privacy.html">Политика обработки персональных данных</a><br>Нажимая кнопку мессенджера, вы переходите в чат с готовым текстом заявки и сами подтверждаете отправку. Даёте согласие на обработку данных для ответа на заявку и связи по ней. Данные из этой формы не используются для рассылок. Отозвать согласие: Telegram/WhatsApp или <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>.</div>
 </div>
 
 <script>
@@ -147,16 +147,17 @@ textarea{min-height:86px;resize:vertical}
   function validate(){
     var email=val('email');
     if(!val('name')) return 'Пожалуйста, укажите имя.';
-    if(!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Проверьте e-mail: нужен адрес вида name@example.ru — на него я отвечу и смогу прислать предложение.';
+    if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Проверьте e-mail: нужен адрес вида name@example.ru — или оставьте поле пустым, отвечу в мессенджере.';
     var c=form.querySelector('[name=consent]');
     if(!c || !c.checked) return 'Нужно согласие на обработку персональных данных — поставьте галочку.';
     return '';
   }
   function buildMessage(){
-    var lines=['Заявка с сайта «Нужен личный ассистент?»', 'Имя: '+val('name'), 'Email: '+val('email')];
+    var lines=['Заявка с сайта «Нужен личный ассистент?»', 'Имя: '+val('name')];
+    if(val('email')) lines.push('Email: '+val('email'));
     if(val('contact')) lines.push('Контакт: '+val('contact'));
     if(val('need')) lines.push('Задача: '+val('need'));
-    lines.push('Согласие на обработку данных и получение предложений: да');
+    lines.push('Согласие на обработку данных: да');
     lines.push('Источник: https://www.xn--80a.fun/lead.html');
     return lines.join('\n');
   }
