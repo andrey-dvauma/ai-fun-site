@@ -73,6 +73,11 @@ textarea{min-height:86px;resize:vertical}
 .foot{margin-top:24px;border-top:1px solid rgba(231,203,132,.12);padding-top:14px;color:#7f7566;font-size:11px;line-height:1.55}
 .foot a{color:#a79d8b;text-decoration:none}
 @media(max-width:820px){.hero{grid-template-columns:1fr;gap:22px}.card{padding:21px 17px 18px}.steps{grid-template-columns:1fr}.row2{grid-template-columns:1fr}.back{font-size:11.5px}}
+
+.dir-switch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.dir-switch a{display:inline-flex;align-items:center;padding:8px 13px;border-radius:999px;border:1px solid rgba(231,203,132,.26);font-size:10.5px;line-height:1;letter-spacing:.09em;text-transform:uppercase;font-weight:700;color:#bdb099;text-decoration:none;transition:all .22s ease}
+.dir-switch a:hover{color:#f3e6cd;border-color:rgba(231,203,132,.55)}
+.dir-switch a.on{background:linear-gradient(135deg,#f0d998,#d8b45c);color:#1b1408;border-color:transparent;box-shadow:0 5px 14px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -84,24 +89,29 @@ textarea{min-height:86px;resize:vertical}
 
   <div class="hero">
     <div>
-      <div class="eyebrow">Заявка на личного ассистента</div>
-      <h1>Нужен ассистент?<br>Пусть <em>дела</em> идут своим чередом.</h1>
-      <p class="lead">Расскажите, что забирает время: документы, встречи, поездки, покупки, календарь, переписка, подрядчики. Отвечу лично, предложу формат и честно скажу, если задача не моя.</p>
+      <div class="eyebrow" id="heroEyebrow">Заявка на личного ассистента</div>
+      <h1 id="heroTitle">Нужен ассистент?<br>Пусть <em>дела</em> идут своим чередом.</h1>
+      <p class="lead" id="heroLead">Расскажите, что забирает время: документы, встречи, поездки, покупки, календарь, переписка, подрядчики. Отвечу лично, предложу формат и честно скажу, если задача не моя.</p>
       <ul class="points">
-        <li><b>Один ответственный</b> — вы пишете в один канал и не объясняете всё заново.</li>
+        <li id="point1"><b>Один ответственный</b> — вы пишете в один канал и не объясняете всё заново.</li>
         <li><b>Конфиденциально</b> — детали задач и переписки остаются между нами.</li>
-        <li><b>Удалённо по России</b> — без офиса и личных встреч; постоянное сопровождение от месяца.</li>
+        <li id="point3"><b>Удалённо по России</b> — без офиса и личных встреч; постоянное сопровождение от месяца.</li>
         <li><b>Цена договорная</b> — объём и стоимость согласуем заранее.</li>
       </ul>
       <div class="quick">Удобнее написать в мессенджер? <a href="https://t.me/andrey22101978" target="_blank" rel="noopener">Telegram</a> · <a href="https://wa.me/79162227717" target="_blank" rel="noopener">WhatsApp</a> · <a href="tel:+79162227717">8 916 222 77 17</a></div>
     </div>
 
     <div class="card">
-      <h2>Оставить заявку</h2>
-      <p class="sub">Заполните поля и нажмите «Отправить заявку» — она сразу придёт Андрею по защищённому каналу. Отвечу лично по указанному контакту. Если удобнее — можно написать напрямую в Telegram или WhatsApp.</p>
+      <h2 id="formTitle">Оставить заявку</h2>
+      <p class="sub" id="formSub">Заполните поля и нажмите «Отправить заявку» — она сразу придёт Андрею по защищённому каналу. Отвечу лично по указанному контакту. Если удобнее — можно написать напрямую в Telegram или WhatsApp.</p>
+      <div class="dir-switch" role="group" aria-label="Направление">
+        <a href="?direction=personal" data-dir="personal">Личный ассистент</a>
+        <a href="?direction=realty" data-dir="realty">Недвижимость</a>
+      </div>
       <div id="banner" class="banner" role="status" aria-live="polite"></div>
       <form id="leadForm" novalidate>
         <input type="hidden" name="source" value="site_lead_form_2026-12-26">
+        <input type="hidden" name="direction" value="personal">
         <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0">
 
         <div class="row2">
@@ -109,7 +119,7 @@ textarea{min-height:86px;resize:vertical}
           <div class="field"><label for="f-email">E-mail <span style="color:#8f8575;font-weight:400">(по желанию)</span></label><input id="f-email" type="email" name="email" maxlength="120" autocomplete="email" placeholder="Если удобно получить ответ на почту"></div>
         </div>
         <div class="field"><label for="f-contact">Телефон или мессенджер *</label><input id="f-contact" type="text" name="contact" maxlength="120" autocomplete="tel" placeholder="Telegram / WhatsApp / телефон — как удобнее"></div>
-        <div class="field"><label for="f-need">Что нужно делать?</label><textarea id="f-need" name="need" maxlength="1500" placeholder="Например: документы, встречи, поездки, покупки, календарь, переписка…"></textarea></div>
+        <div class="field"><label for="f-need" id="needLabel">Что нужно делать?</label><textarea id="f-need" name="need" maxlength="1500" placeholder="Например: документы, встречи, поездки, покупки, календарь, переписка…"></textarea></div>
         <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" value="yes" required><span>Даю согласие на обработку моих персональных данных (имя, e-mail — если указан, контакт, описание задачи) для ответа на заявку и связи по ней. Согласие можно отозвать, написав Андрею в Telegram/WhatsApp или на <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>. <a href="/privacy.html" target="_blank" rel="noopener">Политика обработки данных</a> *</span></label>
         <div class="btn-row">
           <button type="submit" class="btn" id="submitLead">Отправить заявку →</button>
@@ -147,6 +157,24 @@ textarea{min-height:86px;resize:vertical}
   var lastText='', sending=false, formStarted=false;
   var ENDPOINT='https://lead.xn--80a.fun/api/lead';
   if(!form || !submitBtn){ return; }
+  var direction='personal';
+  try{ var qs=new URLSearchParams(location.search||''); if(qs.get('direction')==='realty'){ direction='realty'; } }catch(err){}
+  var dirInput=form.querySelector('[name=direction]');
+  if(dirInput){ dirInput.value=direction; }
+  var dirLinks=document.querySelectorAll('.dir-switch a');
+  for(var di=0; di<dirLinks.length; di++){ var on=dirLinks[di].getAttribute('data-dir')===direction; dirLinks[di].classList.toggle('on',on); if(on){ dirLinks[di].setAttribute('aria-current','true'); } else { dirLinks[di].removeAttribute('aria-current'); } }
+  if(direction==='realty'){
+    document.title='Заявка на ассистента по недвижимости — АССИСТЕНТ';
+    var he=document.getElementById('heroEyebrow'); if(he){ he.textContent='Заявка на ассистента по недвижимости'; }
+    var ht=document.getElementById('heroTitle'); if(ht){ ht.innerHTML='Нужен помощник<br>в <em>недвижимости?</em>'; }
+    var hl=document.getElementById('heroLead'); if(hl){ hl.textContent='Расскажите, что ищете: участок, квартира, дом, проверка документов, риэлтор, подрядчики или сопровождение сделки. Отвечу лично, предложу формат и честно скажу, если задача не моя.'; }
+    var p1=document.getElementById('point1'); if(p1){ p1.innerHTML='<b>Один координатор</b> — вы пишете в один канал и не объясняете всё заново.'; }
+    var p3=document.getElementById('point3'); if(p3){ p3.innerHTML='<b>На связи по всей России</b> — работаю удалённо; при необходимости организую встречи и просмотры на месте.'; }
+    var ft=document.getElementById('formTitle'); if(ft){ ft.textContent='Обсудить задачу по недвижимости'; }
+    var fs=document.getElementById('formSub'); if(fs){ fs.textContent='Опишите объект или задачу и нажмите «Отправить заявку» — она сразу придёт Андрею по защищённому каналу. Отвечу лично по указанному контакту. Если удобнее — напишите в Telegram или WhatsApp.'; }
+    var nl=document.getElementById('needLabel'); if(nl){ nl.textContent='Что нужно найти или сделать?'; }
+    var ni=document.getElementById('f-need'); if(ni){ ni.placeholder='Например: участок ИЖС 10–15 соток; квартира или дом; проверка документов; подрядчики; сопровождение сделки…'; }
+  }
   form.addEventListener('input', function(){
     if(!formStarted){ formStarted=true; goal('lead_form_start', {}); }
   });
@@ -161,7 +189,8 @@ textarea{min-height:86px;resize:vertical}
     return '';
   }
   function buildMessage(){
-    var lines=['Заявка с сайта «Нужен личный ассистент?»', 'Имя: '+val('name')];
+    var dirLabel=direction==='realty' ? 'АССИСТЕНТ ПО НЕДВИЖИМОСТИ' : 'АССИСТЕНТ ЛИЧНЫЙ';
+    var lines=['Заявка с сайта «АССИСТЕНТ»', 'Направление: '+dirLabel, 'Имя: '+val('name')];
     if(val('email')) lines.push('Email: '+val('email'));
     if(val('contact')) lines.push('Контакт: '+val('contact'));
     if(val('need')) lines.push('Задача: '+val('need'));
@@ -188,7 +217,7 @@ textarea{min-height:86px;resize:vertical}
     var payload={
       name: val('name'), email: val('email'), contact: val('contact'), need: val('need'),
       consent: true, source: 'site_lead_form_2026-12-26', website: val('website'),
-      page: location.href, referrer: document.referrer||''
+      direction: direction, page: location.href, referrer: document.referrer||''
     };
     try{
       var q=new URLSearchParams(location.search||'');
