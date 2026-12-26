@@ -42,7 +42,6 @@ window.AFUN_I18N={
   "Цена договорная": "Price negotiable",
   "Один ответственный": "One point of contact",
   "Конфиденциально": "Confidential",
-  "Удалённо по России": "Remote across Russia",
   "Один координатор": "One coordinator",
   "Прозрачные договорённости": "Transparent terms",
   "Без давления": "No pressure",
@@ -66,7 +65,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "I’ll match the home to your life: moving with children, distance to work, budget and lifestyle",
   "Сопровождение": "Support",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "I’ll answer typical questions, book a viewing and help prepare a list of questions for the viewing",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finishing, engineering, surveying: selecting and supervising contractors"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finishing, engineering, surveying: selecting and supervising contractors",
+  "Удалённо": "Remotely"
  },
  "de": {
   "АССИСТЕНТ": "ASSISTENT",
@@ -109,7 +109,6 @@ window.AFUN_I18N={
   "Цена договорная": "Preis nach Vereinbarung",
   "Один ответственный": "Ein Ansprechpartner",
   "Конфиденциально": "Vertraulich",
-  "Удалённо по России": "Remote in ganz Russland",
   "Один координатор": "Ein Koordinator",
   "Прозрачные договорённости": "Transparente Absprachen",
   "Без давления": "Ohne Druck",
@@ -133,7 +132,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Ich passe die Wohnung an Ihren Alltag an: Umzug mit Kindern, Arbeitsweg, Budget und Lebensstil",
   "Сопровождение": "Begleitung",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Ich beantworte typische Fragen, vereinbare eine Besichtigung und helfe bei einer Fragenliste für die Besichtigung",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Bau, Ausbau, Technik, Vermessung: Auswahl und Kontrolle der ausführenden Firmen"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Bau, Ausbau, Technik, Vermessung: Auswahl und Kontrolle der ausführenden Firmen",
+  "Удалённо": "Remote"
  },
  "fr": {
   "АССИСТЕНТ": "ASSISTANT",
@@ -176,7 +176,6 @@ window.AFUN_I18N={
   "Цена договорная": "Prix à convenir",
   "Один ответственный": "Un interlocuteur unique",
   "Конфиденциально": "Confidentiel",
-  "Удалённо по России": "À distance partout en Russie",
   "Один координатор": "Un coordinateur",
   "Прозрачные договорённости": "Des accords transparents",
   "Без давления": "Sans pression",
@@ -200,7 +199,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Je choisis le logement selon votre vie : déménagement avec enfants, distance au travail, budget et mode de vie",
   "Сопровождение": "Accompagnement",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Je réponds aux questions courantes, planifie une visite et aide à préparer une liste de questions pour la visite",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finitions, ingénierie, topographie : sélection et contrôle des intervenants"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finitions, ingénierie, topographie : sélection et contrôle des intervenants",
+  "Удалённо": "À distance"
  },
  "es": {
   "АССИСТЕНТ": "ASISTENTE",
@@ -243,7 +243,6 @@ window.AFUN_I18N={
   "Цена договорная": "Precio a convenir",
   "Один ответственный": "Un solo contacto",
   "Конфиденциально": "Confidencial",
-  "Удалённо по России": "En remoto por toda Rusia",
   "Один координатор": "Un coordinador",
   "Прозрачные договорённости": "Acuerdos transparentes",
   "Без давления": "Sin presión",
@@ -267,7 +266,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Elijo la vivienda según tu vida: mudanza con niños, distancia al trabajo, presupuesto y estilo de vida",
   "Сопровождение": "Acompañamiento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Respondo preguntas habituales, agendo una visita y ayudo a preparar una lista de preguntas para la visita",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construcción, reformas, ingeniería, topografía: selección y control de los ejecutores"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construcción, reformas, ingeniería, topografía: selección y control de los ejecutores",
+  "Удалённо": "En remoto"
  },
  "it": {
   "АССИСТЕНТ": "ASSISTENTE",
@@ -310,7 +310,6 @@ window.AFUN_I18N={
   "Цена договорная": "Prezzo da concordare",
   "Один ответственный": "Un unico referente",
   "Конфиденциально": "Riservato",
-  "Удалённо по России": "Da remoto in tutta la Russia",
   "Один координатор": "Un coordinatore",
   "Прозрачные договорённости": "Accordi trasparenti",
   "Без давления": "Senza pressioni",
@@ -334,7 +333,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Scelgo la casa in base alla tua vita: trasloco con bambini, distanza dal lavoro, budget e stile di vita",
   "Сопровождение": "Accompagnamento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Rispondo alle domande più comuni, fisso una visita e aiuto a preparare una lista di domande per la visita",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Edilizia, ristrutturazioni, impianti, topografia: selezione e controllo degli esecutori"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Edilizia, ristrutturazioni, impianti, topografia: selezione e controllo degli esecutori",
+  "Удалённо": "Da remoto"
  },
  "pt": {
   "АССИСТЕНТ": "ASSISTENTE",
@@ -377,7 +377,6 @@ window.AFUN_I18N={
   "Цена договорная": "Preço a combinar",
   "Один ответственный": "Um único responsável",
   "Конфиденциально": "Confidencial",
-  "Удалённо по России": "Remoto em toda a Rússia",
   "Один координатор": "Um coordenador",
   "Прозрачные договорённости": "Acordos transparentes",
   "Без давления": "Sem pressão",
@@ -401,7 +400,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Escolho o imóvel conforme a sua vida: mudança com crianças, distância do trabalho, orçamento e estilo de vida",
   "Сопровождение": "Acompanhamento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Respondo a dúvidas comuns, agendo uma visita e ajudo a montar uma lista de perguntas para a visita",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Obra, acabamento, engenharia, topografia: seleção e controle dos executores"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Obra, acabamento, engenharia, topografia: seleção e controle dos executores",
+  "Удалённо": "Remotamente"
  },
  "tr": {
   "АССИСТЕНТ": "ASİSTAN",
@@ -444,7 +444,6 @@ window.AFUN_I18N={
   "Цена договорная": "Fiyat görüşülür",
   "Один ответственный": "Tek muhatap",
   "Конфиденциально": "Gizli",
-  "Удалённо по России": "Rusya genelinde uzaktan",
   "Один координатор": "Tek koordinatör",
   "Прозрачные договорённости": "Şeffaf anlaşmalar",
   "Без давления": "Baskı yok",
@@ -468,7 +467,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "Konutu yaşamınıza göre seçerim: çocuklarla taşınma, işe mesafe, bütçe ve yaşam tarzı",
   "Сопровождение": "Refakat",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Sık sorulan soruları yanıtlar, gösterim randevusu alır ve görüntüleme için soru listesi hazırlamaya yardımcı olurum",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "İnşaat, tadilat, mühendislik, jeodezi: yüklenicilerin seçimi ve denetimi"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "İnşaat, tadilat, mühendislik, jeodezi: yüklenicilerin seçimi ve denetimi",
+  "Удалённо": "Uzaktan"
  },
  "zh-CN": {
   "АССИСТЕНТ": "助理",
@@ -511,7 +511,6 @@ window.AFUN_I18N={
   "Цена договорная": "价格面议",
   "Один ответственный": "一位负责人",
   "Конфиденциально": "严格保密",
-  "Удалённо по России": "全俄远程服务",
   "Один координатор": "一位协调人",
   "Прозрачные договорённости": "透明约定",
   "Без давления": "不施压",
@@ -535,7 +534,8 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "按生活需求匹配住房：带孩子搬家、通勤距离、预算和生活方式",
   "Сопровождение": "陪同服务",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "解答常见问题、预约看房，并帮您准备看房问题清单",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "建造、装修、工程、测绘：筛选并监督施工方"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "建造、装修、工程、测绘：筛选并监督施工方",
+  "Удалённо": "远程"
  },
  "ar": {
   "АССИСТЕНТ": "مساعد",
@@ -578,7 +578,6 @@ window.AFUN_I18N={
   "Цена договорная": "السعر بالاتفاق",
   "Один ответственный": "مسؤول واحد",
   "Конфиденциально": "سرية تامة",
-  "Удалённо по России": "عن بُعد في جميع أنحاء روسيا",
   "Один координатор": "منسق واحد",
   "Прозрачные договорённости": "اتفاقات واضحة",
   "Без давления": "بلا ضغط",
@@ -602,6 +601,7 @@ window.AFUN_I18N={
   "Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни": "أختار السكن بما يناسب حياتك: الانتقال مع الأطفال، القرب من العمل، الميزانية ونمط الحياة",
   "Сопровождение": "المرافقة",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "أجيب عن الأسئلة الشائعة، أحجز موعد المعاينة، وأساعد في إعداد قائمة أسئلة للمعاينة",
-  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "البناء والتشطيب والهندسة والمساحة: اختيار المقاولين والإشراف عليهم"
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "البناء والتشطيب والهندسة والمساحة: اختيار المقاولين والإشراف عليهم",
+  "Удалённо": "عن بُعد"
  }
 };
