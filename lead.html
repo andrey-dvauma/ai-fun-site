@@ -135,14 +135,21 @@ textarea{min-height:86px;resize:vertical}
   <div class="foot">© 2026 АССИСТЕНТ · <a href="/">www.а.fun</a> · <a href="/privacy.html">Политика обработки персональных данных</a><br>Нажимая кнопку мессенджера, вы переходите в чат с готовым текстом заявки и сами подтверждаете отправку. Даёте согласие на обработку данных для ответа на заявку и связи по ней. Данные из этой формы не используются для рассылок. Отозвать согласие: Telegram/WhatsApp или <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>.</div>
 </div>
 
+<script src="/script-1.js?v=20261226"></script>
+<script src="/metrika-goals.js?v=20261226"></script>
 <script>
 (function(){
+  var goal=window.afunGoal||function(){};
   var form=document.getElementById('leadForm'), banner=document.getElementById('banner');
   var tgLink=document.getElementById('tgLink'), waLink=document.getElementById('waLink');
   var afterSend=document.getElementById('afterSend'), afterBanner=document.getElementById('afterBanner');
   var manualLink=document.getElementById('manualLink'), copyBtn=document.getElementById('copyBtn');
   var lastText='';
   if(!form){ return; }
+  var formStarted=false;
+  form.addEventListener('input', function(){
+    if(!formStarted){ formStarted=true; goal('lead_form_start', {}); }
+  });
   function val(name){ var el=form.querySelector('[name='+name+']'); return el ? String(el.value||'').trim() : ''; }
   function validate(){
     var email=val('email');
@@ -173,6 +180,7 @@ textarea{min-height:86px;resize:vertical}
       showError(msg); return false;
     }
     banner.style.display='none'; banner.textContent='';
+    goal('lead_send_click', { channel: kind==='wa' ? 'whatsapp' : 'telegram' });
     var text=buildMessage(); lastText=text;
     var url=kind==='wa' ? ('https://wa.me/79162227717?text='+encodeURIComponent(text)) : ('https://t.me/andrey22101978?text='+encodeURIComponent(text));
     var link=kind==='wa' ? waLink : tgLink;
@@ -193,6 +201,7 @@ textarea{min-height:86px;resize:vertical}
   if(copyBtn){
     copyBtn.addEventListener('click', function(){
       if(!lastText) return;
+      goal('lead_copy_click', {});
       var done=function(){ copyBtn.textContent='✓ Текст скопирован — вставьте в чат с Андреем'; setTimeout(function(){ copyBtn.textContent='📋 Скопировать текст заявки'; }, 2600); };
       if(navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(lastText).then(done, fallback);
