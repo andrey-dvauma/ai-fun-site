@@ -28,7 +28,7 @@
 <link rel="preload" href="/fonts/PlayfairDisplay.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="/fonts/Inter.ttf" as="font" type="font/ttf" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"АССИСТЕНТ","url":"https://www.xn--80a.fun/","image":"https://www.xn--80a.fun/og_assistant.jpg","telephone":"+7-916-222-77-17","priceRange":"Цена договорная","areaServed":"Россия","sameAs":["https://t.me/andrey22101978","https://t.me/assistent_afun","https://wa.me/79162227717"],"description":"Личный ассистент и ассистент по недвижимости: дела, документы, встречи, поездки, семья; земля и жильё, проверка документов, риэлторы, подрядчики, сопровождение до ключей.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Направления АССИСТЕНТ","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"АССИСТЕНТ ЛИЧНЫЙ","description":"Личные поручения, дела руководителя, календарь и сроки, поездки, семейные заботы, административные задачи."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"АССИСТЕНТ ПО НЕДВИЖИМОСТИ","description":"Подбор земли и жилья, проверка документов, риэлторы и переговоры, подрядчики, сопровождение до ключей."}}]}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"АССИСТЕНТ","url":"https://www.xn--80a.fun/","image":"https://www.xn--80a.fun/og_assistant.jpg","telephone":"+7-916-222-77-17","priceRange":"Цена договорная","areaServed":"Россия","sameAs":["https://t.me/andrey22101978","https://wa.me/79162227717"],"description":"Личный ассистент и ассистент по недвижимости: дела, документы, встречи, поездки, семья; земля и жильё, проверка документов, риэлторы, подрядчики, сопровождение до ключей.","hasOfferCatalog":{"@type":"OfferCatalog","name":"Направления АССИСТЕНТ","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"АССИСТЕНТ ЛИЧНЫЙ","description":"Личные поручения, дела руководителя, календарь и сроки, поездки, семейные заботы, административные задачи."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"АССИСТЕНТ ПО НЕДВИЖИМОСТИ","description":"Подбор земли и жилья, проверка документов, риэлторы и переговоры, подрядчики, сопровождение до ключей."}}]}}
 </script>
 <style>
 @font-face{font-family:'Playfair Display';src:url('/fonts/PlayfairDisplay.ttf') format('truetype');font-weight:400 900;font-style:normal;font-display:swap}
@@ -89,8 +89,8 @@ svg{display:block}
 .msgr:hover{color:#fff8e9;border-color:rgba(232,207,159,.66);background:rgba(216,183,122,.10);transform:translateY(-1px)}
 .msgr .mico{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
 .msgr .mico-text{display:inline-flex;align-items:center;justify-content:center;width:auto;height:14px;font-family:var(--sans);font-size:8px;font-weight:800;letter-spacing:.01em;line-height:14px;flex:none}
-.msgr-channel{border-color:rgba(216,183,122,.52);color:#efd9ac;background:rgba(216,183,122,.05)}
-.msgr-channel:hover{background:linear-gradient(135deg,#ecd4a2,#c79e5b);color:#171106;border-color:transparent}
+
+
 /* RTL */
 [dir="rtl"] .lang-menu{left:auto;right:0}
 [dir="rtl"] .btn svg{transform:scaleX(-1)}
@@ -260,7 +260,7 @@ body{top:0!important}
   .msgr .mlabel{display:none}
   .msgr .mico{width:14px;height:14px}
   .msgr .mico-text{font-size:7px;height:14px;line-height:14px}
-  .msgr-channel{width:33px}
+  
   .mobile-tabs{display:flex;flex:none;gap:6px;padding:7px 12px;background:#0a1713;border-bottom:1px solid rgba(216,183,122,.2);position:relative;top:auto;z-index:35}
   .mtab{flex:1;border:1px solid rgba(216,183,122,.25);background:rgba(255,255,255,.025);color:#c8bca7;border-radius:999px;padding:9px 4px;font-family:var(--sans);font-size:8px;font-weight:700;letter-spacing:.055em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:all .25s}
   .mtab.active{background:linear-gradient(135deg,#eed7a5,#caa15d);color:#171106;border-color:transparent;box-shadow:0 5px 14px rgba(0,0,0,.25)}
@@ -349,14 +349,207 @@ body{top:0!important}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* ================= 26.12.2026: крупнее текст, гармоничный низ, телефон крупнее, язык справа ================= */
+.right-zone{display:flex;align-items:center;justify-self:end;gap:8px;margin-right:calc(16px - var(--pad-x));min-width:0;flex:none}
+[dir="rtl"] .right-zone{margin-right:0;margin-left:calc(16px - var(--pad-x))}
+.top-phone{display:inline-flex;align-items:center;gap:clamp(8px,.8vw,12px);font-family:var(--serif);font-size:clamp(20px,1.85vw,31px);font-weight:500;letter-spacing:.012em;color:#f8f1e3;white-space:nowrap;transition:color .25s;text-shadow:0 2px 16px rgba(0,0,0,.35)}
+.top-phone:hover{color:#f2d59f}
+.phone-ico{width:clamp(18px,1.5vw,25px);height:clamp(18px,1.5vw,25px);flex:none;fill:none;stroke:#d8b77a;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.messengers{gap:6px}
+.msgr{height:36px;padding:0 12px;font-size:10.5px;letter-spacing:.055em;gap:7px}
+.msgr .mico{width:15px;height:15px}
+.msgr .mico-text{font-size:8.8px;height:15px;line-height:15px}
+.lang-btn{height:36px;padding:0 12px;font-size:11px;gap:7px}
+.lang-btn svg{width:15px;height:15px}
+.lang-menu{right:0;left:auto}
+[dir="rtl"] .lang-menu{left:0;right:auto}
+
+/* larger editorial text */
+.title-main{letter-spacing:.012em}
+.right .title-main{letter-spacing:.004em}
+.lead{font-size:clamp(14px,1.08vw,18px);line-height:1.55;margin-top:clamp(13px,2.1vh,22px);max-width:35em}
+.services{margin-top:clamp(14px,2.5vh,27px);column-gap:clamp(20px,2.4vw,38px)}
+.service{gap:clamp(11px,1vw,15px);padding:clamp(9px,1.45vh,16px) 0}
+.ico{width:clamp(34px,3.9vh,44px);height:clamp(34px,3.9vh,44px)}
+.ico svg{width:54%;height:54%}
+.service h3{font-size:clamp(11.5px,.94vw,14.5px);letter-spacing:.085em;margin-bottom:4px}
+.service p{font-size:clamp(11.2px,.86vw,13.8px);line-height:1.46}
+.more{font-size:clamp(9.6px,.76vw,12px);margin-top:clamp(10px,1.6vh,16px);padding-left:13px;line-height:1.5;letter-spacing:.1em}
+.manifest{margin-top:clamp(18px,4.6vh,52px);padding-top:clamp(14px,2.3vh,24px)}
+.manifest p{font-size:clamp(20px,1.8vw,31px);line-height:1.27}
+.manifest small{font-size:clamp(9px,.72vw,11px);margin-top:clamp(8px,1.2vh,12px);letter-spacing:.18em}
+.bottom{padding-top:clamp(12px,2vh,24px);margin-top:auto}
+.bottom::before{content:"";display:block;width:46px;height:1px;margin-bottom:clamp(11px,1.7vh,17px);background:linear-gradient(90deg,rgba(150,112,58,.78),rgba(150,112,58,0))}
+.right .bottom::before{background:linear-gradient(90deg,rgba(216,183,122,.82),rgba(216,183,122,0))}
+.price{display:block;font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.65vw,28px);line-height:1.12;color:#695536;opacity:.96;margin:0 0 clamp(10px,1.6vh,15px);white-space:normal}
+.right .price{color:#d8c9af}
+.trust{font-size:clamp(9.6px,.78vw,12px);letter-spacing:.115em;margin-top:0}
+.legalbar{font-size:clamp(8.5px,.66vw,10px);letter-spacing:.07em;margin-top:clamp(9px,1.4vh,12px)}
+
+@media (max-height:940px) and (min-width:861px){
+  .manifest{display:none}
+}
+@media (max-height:640px) and (min-width:861px){
+  .panel-inner{padding-top:clamp(14px,2.2vh,20px);padding-bottom:clamp(11px,1.6vh,16px)}
+  .lead{font-size:clamp(12.5px,1vw,15.5px);line-height:1.46;margin-top:10px}
+  .services{margin-top:10px}
+  .service{padding:clamp(5px,.9vh,9px) 0;gap:10px}
+  .ico{width:clamp(30px,4.2vh,36px);height:clamp(30px,4.2vh,36px)}
+  .service h3{font-size:clamp(10.5px,.9vw,13px);margin-bottom:2px;letter-spacing:.07em}
+  .service p{font-size:clamp(10px,.82vw,12px);line-height:1.34}
+  .more{font-size:clamp(9px,.72vw,10.5px);margin-top:7px}
+  .price{font-size:clamp(18px,1.5vw,23px);margin-bottom:8px}
+  .bottom{padding-top:8px}
+  .bottom::before{margin-bottom:8px}
+  .trust{font-size:clamp(8.5px,.7vw,10.5px)}
+  .legalbar{font-size:clamp(8px,.62vw,9px);margin-top:7px}
+}
+@media (max-width:1700px) and (min-width:861px){
+  .msgr{width:36px;height:36px;padding:0;border-radius:50%;gap:0}
+  .msgr .mlabel{display:none}
+  .msgr .mico-text{font-size:7.8px}
+  .right-zone{gap:7px}
+}
+@media (min-width:1701px){
+  .right-zone{flex-direction:column;align-items:flex-end;gap:5px}
+  .lang-widget{order:2}
+}
+@media (max-width:1000px) and (min-width:861px){
+  .msgr{width:32px;height:32px}
+  .msgr .mico{width:13px;height:13px}
+  .msgr .mico-text{font-size:7px}
+  .lang-btn{height:32px;padding:0 8px;font-size:10px;gap:5px}
+  .lang-btn svg{width:13px;height:13px}
+  .right-zone{gap:6px}
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:860px){
+  .topbar{height:108px;flex:0 0 108px;display:block;padding:0;position:relative;top:auto;z-index:40}
+  .top-left{position:absolute;left:14px;bottom:11px;display:flex;align-items:center;gap:0;justify-self:auto}
+  [dir="rtl"] .top-left{left:auto;right:14px}
+  .status{display:none}
+  .brand{position:absolute;left:50%;top:11px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;justify-self:auto;grid-column:auto}
+  .brand-logo-wrap{width:clamp(38px,10.5vw,46px);height:clamp(38px,10.5vw,46px)}
+  .brand-name{display:block;font-size:clamp(21px,5.5vw,27px);letter-spacing:.14em}
+  .top-phone{display:inline-flex;font-size:clamp(12.5px,3.45vw,15px);gap:5px;letter-spacing:.005em}
+  .phone-ico{width:14px;height:14px}
+  .right-zone{display:contents}
+  .messengers{position:absolute;right:14px;bottom:11px;display:flex;align-items:center;gap:6px}
+  [dir="rtl"] .messengers{right:auto;left:14px}
+  .msgr{width:34px;height:34px;padding:0;border-radius:50%;gap:0}
+  .msgr .mlabel{display:none}
+  .msgr .mico{width:14px;height:14px}
+  .msgr .mico-text{font-size:7.1px;height:14px;line-height:14px}
+  .lang-widget{position:absolute;right:14px;top:16px;flex:none}
+  [dir="rtl"] .lang-widget{right:auto;left:14px}
+  .lang-btn{height:30px;padding:0 8px;font-size:8.5px;letter-spacing:.06em;gap:4px}
+  .lang-btn svg{width:12px;height:12px}
+  .lang-btn svg.chev{width:7px;height:7px}
+  .lang-menu{right:0;left:auto;top:calc(100% + 8px);min-width:218px}
+  [dir="rtl"] .lang-menu{left:0;right:auto}
+  .mobile-tabs{position:relative;top:auto}
+  .panel-inner{min-height:calc(100vh - 108px - 49px);min-height:calc(100dvh - 108px - 49px);padding:14px 18px 11px}
+  .title-main{font-size:clamp(1.72rem,7.9vw,2.3rem);line-height:.99}
+  .right .title-main{font-size:clamp(1.72rem,7.9vw,2.3rem);line-height:1.01}
+  .lead{font-size:clamp(12px,3.4vw,14px);line-height:1.48;margin-top:9px}
+  .right .lead{font-size:clamp(11.6px,3.3vw,13.5px)}
+  .services{margin-top:11px}
+  .right .services{margin-top:11px}
+  .service{gap:10px;padding:7px 0;align-items:center}
+  .ico{width:31px;height:31px;margin-top:0}
+  .service h3{font-size:clamp(10.5px,2.95vw,12.5px);letter-spacing:.06em;margin-bottom:2px}
+  .right .service h3{letter-spacing:.05em}
+  .service p{font-size:clamp(10.2px,2.9vw,12px);line-height:1.38}
+  .right .service p{font-size:clamp(10px,2.82vw,11.6px)}
+  .more{font-size:clamp(8.6px,2.35vw,10px);letter-spacing:.055em;line-height:1.45;margin-top:8px;padding-left:9px}
+  .manifest{display:none}
+  .bottom{padding-top:10px;margin-top:auto}
+  .bottom::before{width:38px;margin-bottom:7px}
+  .price{font-size:clamp(19px,5.3vw,24px);margin-bottom:8px}
+  .trust{font-size:clamp(8px,2.2vw,9.5px);letter-spacing:.06em;margin-top:0}
+  .trust span+span::before{margin:0 .5em}
+  .legalbar{font-size:clamp(7px,1.9vw,8.5px);letter-spacing:.02em;margin-top:6px;gap:8px}
+  .actions{display:none}
+}
+@media (max-width:380px){
+  .title-main,.right .title-main{font-size:clamp(1.58rem,7.7vw,2rem)}
+  .brand-logo-wrap{width:36px;height:36px}
+  .brand-name{font-size:20px;letter-spacing:.11em}
+  .messengers{gap:5px}
+  .msgr{width:32px;height:32px}
+  .top-phone{font-size:12.5px}
+  .service p{font-size:9.9px}
+  .right .service p{font-size:9.7px}
+  .lead{font-size:11.6px}
+  .trust{font-size:7.6px;letter-spacing:.04em}
+}
+
+
+/* ===== 26.12.2026 final: balanced vertical rhythm + bigger readable text + messengers far right ===== */
+@media (min-width:861px){
+  .panel-inner{justify-content:space-between}
+  .services{margin-top:0}
+  .more{margin-top:0}
+  .manifest{margin-top:0}
+  .bottom{margin-top:0;padding-top:0}
+  .lead{font-size:clamp(14.5px,1.1vw,18.5px);line-height:1.55;margin-top:clamp(13px,2.1vh,22px);max-width:35em}
+  .services{column-gap:clamp(20px,2.4vw,38px)}
+  .service{gap:clamp(11px,1vw,15px);padding:clamp(9px,1.45vh,16px) 0}
+  .ico{width:clamp(36px,4.2vh,46px);height:clamp(36px,4.2vh,46px)}
+  .service h3{font-size:clamp(12.3px,.98vw,15px);letter-spacing:.085em;margin-bottom:4px}
+  .service p{font-size:clamp(12px,.92vw,14.5px);line-height:1.46}
+  .more{font-size:clamp(10.2px,.8vw,12.5px);padding-left:13px;line-height:1.5;letter-spacing:.1em}
+  .manifest{padding-top:clamp(14px,2.3vh,24px)}
+  .manifest p{font-size:clamp(21px,1.9vw,32px);line-height:1.27}
+  .manifest small{font-size:clamp(9.5px,.76vw,11.5px);margin-top:clamp(8px,1.2vh,12px);letter-spacing:.18em}
+  .bottom::before{margin-bottom:clamp(11px,1.7vh,17px)}
+  .price{font-size:clamp(21px,1.7vw,29px);margin-bottom:clamp(10px,1.6vh,15px)}
+  .trust{font-size:clamp(10px,.82vw,12.5px);letter-spacing:.115em}
+  .legalbar{font-size:clamp(9px,.7vw,10.5px);margin-top:clamp(9px,1.4vh,12px)}
+}
+@media (max-height:940px) and (min-width:861px){
+  .manifest{display:none}
+}
+@media (max-width:860px){
+  .panel-inner{min-height:calc(100vh - 108px - 49px);min-height:calc(100dvh - 108px - 49px);justify-content:space-between;padding:14px 18px 11px}
+  .services,.right .services{margin-top:0}
+  .more{margin-top:0}
+  .bottom{margin-top:0;padding-top:0}
+  .lead{font-size:clamp(12.5px,3.55vw,14.5px);line-height:1.48;margin-top:9px}
+  .right .lead{font-size:clamp(12px,3.4vw,14px)}
+  .service{gap:10px;padding:7px 0}
+  .ico{width:32px;height:32px}
+  .service h3{font-size:clamp(11px,3.05vw,13px);letter-spacing:.055em;margin-bottom:2px}
+  .service p{font-size:clamp(10.7px,3vw,12.5px);line-height:1.38}
+  .right .service p{font-size:clamp(10.4px,2.9vw,12.1px)}
+  .more{font-size:clamp(9.2px,2.5vw,10.5px);letter-spacing:.05em;line-height:1.45;padding-left:9px}
+  .price{font-size:clamp(20px,5.5vw,25px);margin-bottom:8px}
+  .trust{font-size:clamp(8.7px,2.35vw,10px);letter-spacing:.05em}
+  .legalbar{font-size:clamp(7.6px,2.05vw,9px);letter-spacing:.02em;margin-top:6px}
+  .bottom::before{width:38px;margin-bottom:7px}
+}
+@media (max-width:380px){
+  .lead{font-size:12px}
+  .right .lead{font-size:11.6px}
+  .service h3{font-size:10.5px}
+  .service p,.right .service p{font-size:10px}
+  .more{font-size:8.8px}
+  .price{font-size:19px}
+  .trust{font-size:8px;letter-spacing:.035em}
+  .legalbar{font-size:7px}
+  .ico{width:30px;height:30px}
+}
+
 </style>
 </head>
 <body>
 <!-- SVG icon library -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.8 9 3.2c.5-.1 1 .2 1.2.7l1.2 3c.2.5.1 1-.3 1.4L9.8 9.6a12.5 12.5 0 0 0 4.6 4.6l1.3-1.3c.4-.4.9-.5 1.4-.3l3 1.2c.5.2.8.7.7 1.2l-.6 2.4c-.1.5-.6.9-1.1.9C10.4 18.3 5.7 13.6 5.7 4.9c0-.5.4-1 .9-1.1Z"/></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.7Z"/><path d="M9.1 8.1c-.2.5-.2 1.2.1 1.9.6 1.9 2.3 3.5 4.2 4.1.8.3 1.5.2 2.1-.1.2-.1.4-.3.4-.5l.1-.7c0-.2 0-.3-.2-.4l-1.5-.7c-.2-.1-.3 0-.4.1l-.4.5c-.1.1-.2.1-.3 0-.7-.3-1.3-.9-1.7-1.6-.1-.1 0-.2 0-.2l.4-.4c.1-.1.1-.2.1-.3l-.5-1.5c-.1-.2-.2-.2-.4-.2h-.7c-.2 0-.4.1-.5.2Z"/></symbol>
-    <symbol id="i-mega" viewBox="0 0 24 24"><path d="M3 10.2v3.6a1 1 0 0 0 1 1h2.1l4.2 3.7V5.5L6.1 9.2H4a1 1 0 0 0-1 1ZM14.2 8.4a5.2 5.2 0 0 1 0 7.2M17 5.7a9 9 0 0 1 0 12.6"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M12.5 5.5 19 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.4 3.6 2.9 10.8c-.9.35-.85 1.6.08 1.88l4.72 1.5 1.76 5.1c.28.82 1.32.92 1.78.28l2.52-3.1 4.86 3.5c.72.52 1.72.12 1.9-.74l3.02-14.3c.2-1-.7-1.88-1.66-1.5Z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/><path d="M8.1 14.1 17.8 6.9l-6.5 7.9-.45 4.55" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2.5c.55 5.2 2.95 7.6 8.5 8.5-5.55.9-7.95 3.3-8.5 8.5-.55-5.2-2.95-7.6-8.5-8.5 5.55-.9 7.95-3.3 8.5-8.5Z"/><path d="M19.2 16.1c.2 1.9 1.1 2.75 3 3-1.9.25-2.8 1.1-3 3-.2-1.9-1.1-2.75-3-3 1.9-.25 2.8-1.1 3-3Z"/></symbol>
@@ -379,6 +572,19 @@ body{top:0!important}
   <header class="topbar">
     <div class="top-left">
       <span class="status"><i></i>Отвечаю обычно в течение часа</span>
+      <a class="top-phone notranslate" translate="no" dir="ltr" href="tel:+79162227717"><svg class="phone-ico" aria-hidden="true"><use href="#i-phone"/></svg><span>+7 916 222‑77‑17</span></a>
+    </div>
+    <a class="brand" href="/" aria-label="АССИСТЕНТ — главная">
+      <span class="brand-logo-wrap"><img class="brand-logo" src="/logo_assistant.jpg?v=20261226" alt="Логотип АССИСТЕНТ" width="72" height="72"></span>
+      <span class="brand-name notranslate" translate="no">АССИСТЕНТ</span>
+    </a>
+    <div class="right-zone">
+      <div class="messengers" aria-label="Мессенджеры">
+        <a class="msgr" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg class="mico" aria-hidden="true"><use href="#i-wa"/></svg><span class="mlabel">WhatsApp</span></a>
+        <a class="msgr" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><svg class="mico" aria-hidden="true"><use href="#i-tg"/></svg><span class="mlabel">Telegram</span></a>
+        <a class="msgr" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX"><span class="mico-text" aria-hidden="true">MAX</span><span class="mlabel">MAX</span></a>
+        <a class="msgr" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO"><span class="mico-text" aria-hidden="true">IMO</span><span class="mlabel">IMO</span></a>
+      </div>
       <div class="lang-widget notranslate" translate="no" id="langWidget">
         <button class="lang-btn" id="langBtn" type="button" aria-label="Язык сайта" aria-haspopup="true">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9M12 3C9.5 5.5 8.2 8.5 8.2 12s1.3 6.5 3.8 9"/></svg>
@@ -397,20 +603,6 @@ body{top:0!important}
           <button type="button" data-lang="zh-CN" role="menuitem">中文</button>
           <button type="button" data-lang="ar" role="menuitem">العربية</button>
         </div>
-      </div>
-      <a class="top-phone notranslate" translate="no" dir="ltr" href="tel:+79162227717">+7 916 222‑77‑17</a>
-    </div>
-    <a class="brand" href="/" aria-label="АССИСТЕНТ — главная">
-      <span class="brand-logo-wrap"><img class="brand-logo" src="/logo_assistant.jpg?v=20261226" alt="Логотип АССИСТЕНТ" width="72" height="72"></span>
-      <span class="brand-name notranslate" translate="no">АССИСТЕНТ</span>
-    </a>
-    <div class="top-right">
-      <div class="messengers" aria-label="Мессенджеры">
-        <a class="msgr" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg class="mico" aria-hidden="true"><use href="#i-wa"/></svg><span class="mlabel">WhatsApp</span></a>
-        <a class="msgr" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><svg class="mico" aria-hidden="true"><use href="#i-tg"/></svg><span class="mlabel">Telegram</span></a>
-        <a class="msgr" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX"><span class="mico-text" aria-hidden="true">MAX</span><span class="mlabel">MAX</span></a>
-        <a class="msgr" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO"><span class="mico-text" aria-hidden="true">IMO</span><span class="mlabel">IMO</span></a>
-        <a class="msgr msgr-channel" href="https://t.me/assistent_afun" target="_blank" rel="noopener" title="Telegram-канал «АССИСТЕНТ»" aria-label="Telegram-канал «АССИСТЕНТ»"><svg class="mico" aria-hidden="true"><use href="#i-mega"/></svg><span class="mlabel">Канал</span></a>
       </div>
     </div>
   </header>
@@ -487,10 +679,7 @@ body{top:0!important}
         </div>
 
         <div class="bottom">
-          <div class="actions">
-            <a class="btn" href="/lead.html?direction=personal"><span>Обсудить личную задачу</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <span class="price">Цена договорная</span>
-          </div>
+          <div class="price-row"><span class="price">Цена договорная</span></div>
           <div class="trust">
             <span>Один ответственный</span><span>Конфиденциально</span><span>Удалённо по России</span>
           </div>
@@ -570,10 +759,7 @@ body{top:0!important}
         </div>
 
         <div class="bottom">
-          <div class="actions">
-            <a class="btn" href="/lead.html?direction=realty"><span>Обсудить задачу по недвижимости</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-            <span class="price">Цена договорная</span>
-          </div>
+          <div class="price-row"><span class="price">Цена договорная</span></div>
           <div class="trust">
             <span>Один координатор</span><span>Прозрачные договорённости</span><span>Без давления</span>
           </div>
