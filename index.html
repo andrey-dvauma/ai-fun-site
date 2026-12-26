@@ -1072,6 +1072,15 @@ body{top:0!important}
   .split{min-height:0}
 }
 
+
+/* ================= 26.12.2026 18:10: телефон в шапке меньше и спокойнее (не бросается в глаза) ================= */
+.top-phone{font-size:clamp(19px,1.65vw,28px);gap:clamp(7px,.65vw,10px)}
+.phone-ico{width:clamp(17px,1.28vw,22px);height:clamp(17px,1.28vw,22px);stroke-width:1.65}
+@media (max-width:860px){
+  .top-phone{font-size:clamp(11.5px,1.7vh,14px);gap:4px}
+  .phone-ico{width:clamp(12px,1.55vh,14px);height:clamp(12px,1.55vh,14px)}
+}
+
 </style>
 </head>
 <body>
