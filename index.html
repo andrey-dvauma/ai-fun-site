@@ -36,7 +36,7 @@
 :root{
   --serif:'Playfair Display',Georgia,'Times New Roman',serif;
   --sans:'Inter','Segoe UI',Arial,sans-serif;
-  --hdr-h:clamp(58px,7.6vh,80px);
+  --hdr-h:clamp(64px,9vh,100px);
   --pad-x:clamp(24px,4vw,68px);
   --gold:#c9a15a;
   --gold-light:#e8cf9f;
@@ -59,13 +59,14 @@ svg{display:block}
 .site{height:100vh;height:100dvh;min-height:600px;display:flex;flex-direction:column;position:relative;overflow:hidden;background:#07120e}
 
 /* ===== HEADER ===== */
-.topbar{height:var(--hdr-h);flex:0 0 var(--hdr-h);display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 var(--pad-x);background:linear-gradient(90deg,#07120e 0%,#0d1c17 48%,#081611 100%);border-bottom:1px solid rgba(216,183,122,.34);position:relative;z-index:30;color:#f2eadb}
+.topbar{height:var(--hdr-h);flex:0 0 var(--hdr-h);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;column-gap:clamp(10px,1.2vw,22px);padding:0 var(--pad-x);background:linear-gradient(90deg,#07120e 0%,#0d1c17 48%,#081611 100%);border-bottom:1px solid rgba(216,183,122,.34);position:relative;z-index:30;color:#f2eadb}
 .topbar::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(236,208,157,.65) 25%,rgba(236,208,157,.65) 75%,transparent);pointer-events:none}
-.brand{display:flex;align-items:center;gap:clamp(10px,1vw,15px);min-width:0;flex:none}
-.brand-logo-wrap{width:clamp(38px,5vh,50px);height:clamp(38px,5vh,50px);flex:none;border-radius:50%;overflow:hidden;background:#08130f;box-shadow:0 0 0 1px rgba(216,183,122,.62),0 4px 16px rgba(0,0,0,.5),0 0 22px rgba(216,183,122,.12);position:relative}
+.top-left{display:flex;align-items:center;justify-self:start;gap:clamp(8px,1.1vw,20px);min-width:0}
+.brand{grid-column:2;justify-self:center;display:flex;align-items:center;gap:clamp(10px,1vw,18px);min-width:0;flex:none;text-decoration:none}
+.brand-logo-wrap{width:clamp(46px,6.2vh,72px);height:clamp(46px,6.2vh,72px);flex:none;border-radius:50%;overflow:hidden;background:#08130f;box-shadow:0 0 0 1px rgba(216,183,122,.68),0 5px 20px rgba(0,0,0,.55),0 0 28px rgba(216,183,122,.16);position:relative}
 .brand-logo{display:block;width:112%;height:112%;max-width:none;object-fit:cover;margin:-6%}
-.brand-name{font-family:var(--serif);font-size:clamp(17px,1.55vw,24px);font-weight:600;letter-spacing:.2em;color:#f6efdf;white-space:nowrap}
-.top-right{display:flex;align-items:center;gap:clamp(10px,1.45vw,24px);min-width:0}
+.brand-name{font-family:var(--serif);font-size:clamp(26px,2.85vw,52px);font-weight:600;letter-spacing:.16em;line-height:1;color:#f8f1e4;white-space:nowrap;text-shadow:0 2px 24px rgba(216,183,122,.14)}
+.top-right{display:flex;align-items:center;justify-self:end;gap:clamp(10px,1.2vw,20px);min-width:0}
 .status{display:flex;align-items:center;gap:8px;font-size:clamp(8.5px,.68vw,10.5px);letter-spacing:.13em;text-transform:uppercase;color:#c9bfa9;white-space:nowrap;font-weight:500}
 .status i{width:6px;height:6px;flex:none;border-radius:50%;background:#8ccfa0;box-shadow:0 0 0 4px rgba(140,207,160,.11);animation:pulse 3.2s ease-in-out infinite}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 3px rgba(140,207,160,.10)}50%{box-shadow:0 0 0 7px rgba(140,207,160,.03)}}
@@ -213,9 +214,17 @@ body{top:0!important}
 @media (max-height:880px) and (min-width:861px){
   .manifest{display:none}
 }
-@media (max-width:1330px) and (min-width:861px){
+@media (max-width:1700px) and (min-width:861px){
   .status{display:none}
   .service p{font-size:10.2px}
+}
+@media (max-width:1240px) and (min-width:861px){
+  .msgr{width:34px;height:34px;padding:0;border-radius:50%;gap:0}
+  .msgr .mlabel{display:none}
+  .msgr .mico-text{font-size:7.4px}
+}
+@media (max-height:820px) and (min-width:861px){
+  .panel-inner{padding-top:14px;padding-bottom:10px}
 }
 @media (max-width:960px) and (min-width:861px){
   .top-phone{display:none}
@@ -234,31 +243,32 @@ body{top:0!important}
   html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}
   body{background:#07120e}
   .site{height:auto;min-height:100vh;min-height:100dvh;overflow:visible}
-  .topbar{height:58px;flex:0 0 58px;padding:0 16px;position:sticky;top:0;z-index:40;gap:10px}
-  .brand-logo-wrap{width:35px;height:35px}
-  .brand{gap:9px}
-  .brand-name{font-size:16px;letter-spacing:.17em}
+  .topbar{height:104px;flex:0 0 104px;padding:8px 14px;position:relative;top:auto;z-index:40;display:grid;grid-template-columns:1fr auto 1fr;grid-template-areas:"left brand right" "msgr msgr msgr";align-content:center;row-gap:7px;column-gap:8px}
+  .top-left{grid-area:left;justify-self:start;gap:6px}
+  .brand{grid-area:brand;justify-self:center;gap:8px}
+  .top-right{grid-area:msgr;justify-self:stretch;justify-content:center;width:100%;gap:6px}
+  .brand-logo-wrap{width:clamp(38px,10.5vw,46px);height:clamp(38px,10.5vw,46px)}
+  .brand-name{display:block;font-size:clamp(21px,5.5vw,27px);letter-spacing:.14em}
   .status,.top-phone{display:none}
-  .top-right{gap:7px}
   .lang-btn{height:30px;padding:0 8px;font-size:8px;letter-spacing:.07em;gap:4px}
   .lang-btn svg{width:12px;height:12px}
   .lang-btn svg.chev{width:7px;height:7px}
-  .lang-menu{right:-40px;min-width:218px}
+  .lang-menu{right:auto;left:0;min-width:218px}
   .lang-menu button{font-size:10.5px;padding:7px 9px}
-  .messengers{gap:4px}
-  .msgr{width:30px;height:30px;padding:0;border-radius:50%;gap:0}
+  .messengers{gap:7px}
+  .msgr{width:33px;height:33px;padding:0;border-radius:50%;gap:0}
   .msgr .mlabel{display:none}
   .msgr .mico{width:14px;height:14px}
-  .msgr .mico-text{font-size:6.6px;height:14px;line-height:14px}
-  .msgr-channel{width:30px}
-  .mobile-tabs{display:flex;flex:none;gap:6px;padding:7px 12px;background:#0a1713;border-bottom:1px solid rgba(216,183,122,.2);position:sticky;top:58px;z-index:35}
+  .msgr .mico-text{font-size:7px;height:14px;line-height:14px}
+  .msgr-channel{width:33px}
+  .mobile-tabs{display:flex;flex:none;gap:6px;padding:7px 12px;background:#0a1713;border-bottom:1px solid rgba(216,183,122,.2);position:relative;top:auto;z-index:35}
   .mtab{flex:1;border:1px solid rgba(216,183,122,.25);background:rgba(255,255,255,.025);color:#c8bca7;border-radius:999px;padding:9px 4px;font-family:var(--sans);font-size:8px;font-weight:700;letter-spacing:.055em;text-transform:uppercase;cursor:pointer;white-space:nowrap;transition:all .25s}
   .mtab.active{background:linear-gradient(135deg,#eed7a5,#caa15d);color:#171106;border-color:transparent;box-shadow:0 5px 14px rgba(0,0,0,.25)}
   .split{display:block;flex:none;min-height:0;background:#07120e}
   .split::after,.center-gem{display:none}
   .panel{display:none;width:100%;min-height:0}
   .panel.active{display:flex}
-  .panel-inner{height:auto;min-height:calc(100vh - 58px - 49px);min-height:calc(100dvh - 58px - 49px);padding:17px 18px 13px}
+  .panel-inner{height:auto;min-height:calc(100vh - 104px - 49px);min-height:calc(100dvh - 104px - 49px);padding:12px 18px 10px}
   .left,.right{min-height:0}
   .left::after,.right::after{left:18px;right:18px}
   .ornament-left{right:-32%;bottom:-16%;width:115vw;opacity:.7}
@@ -270,41 +280,38 @@ body{top:0!important}
   .eyebrow{font-size:8.5px;letter-spacing:.2em;gap:8px}
   .eyebrow .num{font-size:15px}
   .eyebrow .rule{width:24px}
-  .title{margin-top:5px}
-  .title-top{font-size:8.5px;letter-spacing:.28em;margin-bottom:4px}
-  .title-main{font-size:clamp(2.55rem,11.6vw,3.3rem);line-height:.99}
-  .right .title-main{font-size:clamp(1.82rem,8.5vw,2.45rem);line-height:1.03}
-  .lead{margin-top:9px;font-size:11.8px;line-height:1.48;max-width:37em}
-  .services{grid-template-columns:1fr;column-gap:0;margin-top:10px}
-  .service{gap:9px;padding:6px 0;align-items:center}
-  .ico{width:28px;height:28px;margin-top:0}
-  .service h3{font-size:10px;letter-spacing:.08em;margin-bottom:2px}
-  .service p{font-size:10.2px;line-height:1.35}
-  .more{margin-top:7px;font-size:8px;letter-spacing:.08em;line-height:1.45;padding-left:9px}
+  .title{margin-top:4px}
+  .title-top{font-size:8.5px;letter-spacing:.28em;margin-bottom:3px}
+  .title-main{font-size:clamp(2.35rem,10.8vw,3rem);line-height:.98}
+  .right .title-main{font-size:clamp(1.75rem,8.1vw,2.32rem);line-height:1.02}
+  .lead{margin-top:7px;font-size:11.2px;line-height:1.42;max-width:37em}
+  .services{grid-template-columns:1fr;column-gap:0;margin-top:8px}
+  .service{gap:8px;padding:4.5px 0;align-items:center}
+  .ico{width:26px;height:26px;margin-top:0}
+  .service h3{font-size:9.7px;letter-spacing:.07em;margin-bottom:1px}
+  .service p{font-size:9.9px;line-height:1.32}
+  .more{margin-top:6px;font-size:7.6px;letter-spacing:.07em;line-height:1.4;padding-left:8px}
   .manifest{display:none}
-  .bottom{padding-top:10px;margin-top:auto}
-  .actions{gap:8px 10px;flex-wrap:wrap;align-items:center}
-  .btn{padding:13px 12px;font-size:9px;letter-spacing:.075em;gap:8px;flex:1 1 100%;min-width:0;white-space:nowrap;text-align:center}
+  .bottom{padding-top:8px;margin-top:auto}
+  .actions{gap:7px 10px;flex-wrap:wrap;align-items:center}
+  .btn{padding:12px 12px;font-size:8.8px;letter-spacing:.07em;gap:8px;flex:1 1 100%;min-width:0;white-space:nowrap;text-align:center}
   .btn svg{width:13px;height:13px}
-  .price{font-size:11px;flex:none;display:block;margin-left:2px}
-  .trust{margin-top:9px;font-size:7.5px;letter-spacing:.09em;gap:0}
-  .trust span+span::before{margin:0 .55em}
-  .legalbar{margin-top:6px;font-size:6.5px;letter-spacing:.03em;gap:8px}
-  .right .lead{font-size:11.5px}
-  .right .services{margin-top:10px}
-  .right .service p{font-size:10px}
-}
-@media (max-width:480px){
-  .brand-name{display:none}
+  .price{font-size:10.5px;flex:none;display:block;margin-left:2px}
+  .trust{margin-top:7px;font-size:7.2px;letter-spacing:.07em;gap:0}
+  .trust span+span::before{margin:0 .5em}
+  .legalbar{margin-top:5px;font-size:6.3px;letter-spacing:.03em;gap:8px}
+  .right .lead{font-size:10.9px}
+  .right .services{margin-top:8px}
+  .right .service p{font-size:9.7px}
 }
 @media (max-width:370px){
-  .topbar{padding:0 12px}
-  .brand-logo-wrap{width:31px;height:31px}
-  .brand{gap:8px}
-  .top-right{gap:5px}
-  .messengers{gap:3px}
-  .msgr{width:28px;height:28px}
-  .lang-btn{padding:0 7px}
+  .topbar{padding:8px 10px}
+  .brand-logo-wrap{width:36px;height:36px}
+  .brand{gap:6px}
+  .brand-name{font-size:20px;letter-spacing:.11em}
+  .messengers{gap:6px}
+  .msgr{width:31px;height:31px}
+  .lang-btn{padding:0 7px;height:29px}
 }
 @media (max-width:380px){
   .title-main{font-size:2.45rem}
@@ -370,11 +377,7 @@ body{top:0!important}
 <div class="site" data-tab="personal">
   <!-- ===== HEADER ===== -->
   <header class="topbar">
-    <a class="brand" href="/" aria-label="АССИСТЕНТ — главная">
-      <span class="brand-logo-wrap"><img class="brand-logo" src="/logo_assistant.jpg?v=20261226" alt="Логотип АССИСТЕНТ" width="48" height="48"></span>
-      <span class="brand-name notranslate" translate="no">АССИСТЕНТ</span>
-    </a>
-    <div class="top-right">
+    <div class="top-left">
       <span class="status"><i></i>Отвечаю обычно в течение часа</span>
       <div class="lang-widget notranslate" translate="no" id="langWidget">
         <button class="lang-btn" id="langBtn" type="button" aria-label="Язык сайта" aria-haspopup="true">
@@ -396,6 +399,12 @@ body{top:0!important}
         </div>
       </div>
       <a class="top-phone notranslate" translate="no" dir="ltr" href="tel:+79162227717">+7 916 222‑77‑17</a>
+    </div>
+    <a class="brand" href="/" aria-label="АССИСТЕНТ — главная">
+      <span class="brand-logo-wrap"><img class="brand-logo" src="/logo_assistant.jpg?v=20261226" alt="Логотип АССИСТЕНТ" width="72" height="72"></span>
+      <span class="brand-name notranslate" translate="no">АССИСТЕНТ</span>
+    </a>
+    <div class="top-right">
       <div class="messengers" aria-label="Мессенджеры">
         <a class="msgr" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg class="mico" aria-hidden="true"><use href="#i-wa"/></svg><span class="mlabel">WhatsApp</span></a>
         <a class="msgr" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><svg class="mico" aria-hidden="true"><use href="#i-tg"/></svg><span class="mlabel">Telegram</span></a>
