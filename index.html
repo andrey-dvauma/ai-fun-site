@@ -547,6 +547,12 @@ body{top:0!important}
 @media (min-width:861px){
   .left .title{text-align:end}
 }
+
+/* 26.12.2026: фирменные логотипы MAX и IMO (заливка currentColor) */
+.msgr .mico.mico-fill{fill:currentColor;stroke:none;width:17px;height:17px}
+@media (max-width:1000px) and (min-width:861px){.msgr .mico.mico-fill{width:15px;height:15px}}
+@media (max-width:860px){.msgr .mico.mico-fill{width:16px;height:16px}}
+
 </style>
 </head>
 <body>
@@ -554,6 +560,8 @@ body{top:0!important}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <defs>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.8 9 3.2c.5-.1 1 .2 1.2.7l1.2 3c.2.5.1 1-.3 1.4L9.8 9.6a12.5 12.5 0 0 0 4.6 4.6l1.3-1.3c.4-.4.9-.5 1.4-.3l3 1.2c.5.2.8.7.7 1.2l-.6 2.4c-.1.5-.6.9-1.1.9C10.4 18.3 5.7 13.6 5.7 4.9c0-.5.4-1 .9-1.1Z"/></symbol>
+    <symbol id="i-max" viewBox="0 0 100 100"><path fill="currentColor" d="M50.7571 0.261719C78.2929 0.261719 99.8857 22.5974 99.8857 50.1474C99.8857 77.6974 77.6071 99.4903 51.0214 99.4903C41.5857 99.4903 37.0143 98.1617 29.65 92.9474C29.1429 92.5903 28.45 92.6831 28.0214 93.1403C22.3571 99.1831 7.85 103.426 7.18571 95.176C7.18571 80.7903 0 71.4474 0 49.876C0 21.5546 23.2214 0.261719 50.7571 0.261719ZM51.5286 24.8117C38.4643 24.126 28.2643 33.1974 26.0143 47.3831C24.15 59.1332 27.45 73.4546 30.2786 74.176C31.4786 74.4832 34.3571 72.276 36.4571 70.2974C36.85 69.926 37.45 69.8617 37.9071 70.1474C41.1786 72.1474 44.8786 73.6474 48.9571 73.8617C62.3714 74.5617 74.2571 64.0617 74.9643 50.6474C75.6643 37.2331 64.9429 25.5046 51.5286 24.8046V24.8117Z"/></symbol>
+    <symbol id="i-imo" viewBox="0 0 500 500"><path fill="currentColor" d="m143.9 190.5c0 9.1-7.2 16.2-16 16.2-9.1 0-16.2-7.2-16.2-16.2 0-8.9 7.4-16 16.4-16 8.6-.1 15.8 7.3 15.8 16z"/><path fill="currentColor" d="m113.2 230.6c0-6.8.2-8.6 2-11.9 2.1-4.3 7.2-7.2 12.5-7.2 5.1 0 10.2 2.9 12.3 7.2 1.8 3.3 2 4.9 2 11.9v63.5c0 6.8-.2 8.6-2 11.9-2.1 4.3-7.2 7.2-12.3 7.2-5.3 0-10.3-2.9-12.5-7.2-1.8-3.3-2-4.9-2-11.9z"/><path fill="currentColor" d="m156.5 227.7c0-10 5.7-16.7 14.3-16.7 5.7 0 8.8 2 13.9 9.4 8-7.3 15.1-10 25.3-10 7.1 0 14.3 1.8 19.6 4.9 2.9 1.6 4.7 3.3 8 7.7 11.6-9.4 19.2-12.6 30.2-12.6 20 0 34.7 14.1 34.7 33.4v50.2c0 6.9-.2 8.6-2 12-2.2 4.3-7.3 7.3-12.4 7.3-5.3 0-10.4-2.9-12.6-7.3-1.8-3.3-2-4.9-2-12v-43.8c0-8.8-5.9-14.9-14.7-14.9s-15.1 6.1-15.1 14.9v43.8c0 6.9-.2 8.6-2 12-2.2 4.3-7.3 7.3-12.4 7.3-5.3 0-10.4-2.9-12.6-7.3-1.8-3.3-2-4.9-2-12v-41c0-11.2-5.5-17.7-14.9-17.7-8.6 0-14.9 6.3-14.9 14.9v43.8c0 6.9-.2 8.6-2 12-2.2 4.3-7.3 7.3-12.4 7.3-5.3 0-10.4-2.9-12.6-7.3-1.8-3.3-2-4.9-2-12v-66.3z"/><path fill="currentColor" d="m395.8 226.3c8.9 9.4 13.7 22.5 13.7 36.9 0 30.1-21.8 52.7-50.8 52.7-14.1 0-28-6-37.3-16-9.1-9.6-13.7-22.3-13.7-37.5 0-29.3 22.2-52.1 51-52.1 13.9 0 27.8 6 37.1 16zm-58.1 36.5c0 14.8 8.7 25.7 20.3 25.7 12 0 21.4-11.2 21.4-25.5 0-14-9.3-25.3-21.4-25.3-11.3.1-20.3 11.1-20.3 25.1z"/><path fill="currentColor" d="m254.8 486.2c-49.4 0-95.2-15.2-133.1-41.1-17.9 9.4-58.1 11.5-75.6 9.4-25.5-3-52.2-24.1-26.5-44.7 39.9-31.8 29.2-44.4 29.2-44.4-19.1-34.1-30-73.5-30-115.4 0-130.4 105.7-236.2 236.1-236.2s236.1 105.7 236.1 236.2-105.8 236.2-236.2 236.2zm0-437.8c-112.1 0-203 90.9-203 203.1 0 38.6 10.8 74.7 29.5 105.4 0 0 13.3 34.5-20.8 60.2 21.4 7.2 66.5-6 68.8-6 34.5 27.2 78.1 43.5 125.5 43.5 112.1 0 203-90.9 203-203.1s-90.9-203.1-203-203.1z"/></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.2 7.5L3.5 20.5l1.4-4.6A8.4 8.4 0 1 1 20.5 11.7Z"/><path d="M9.1 8.1c-.2.5-.2 1.2.1 1.9.6 1.9 2.3 3.5 4.2 4.1.8.3 1.5.2 2.1-.1.2-.1.4-.3.4-.5l.1-.7c0-.2 0-.3-.2-.4l-1.5-.7c-.2-.1-.3 0-.4.1l-.4.5c-.1.1-.2.1-.3 0-.7-.3-1.3-.9-1.7-1.6-.1-.1 0-.2 0-.2l.4-.4c.1-.1.1-.2.1-.3l-.5-1.5c-.1-.2-.2-.2-.4-.2h-.7c-.2 0-.4.1-.5.2Z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4.5 12h14M12.5 5.5 19 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.4 3.6 2.9 10.8c-.9.35-.85 1.6.08 1.88l4.72 1.5 1.76 5.1c.28.82 1.32.92 1.78.28l2.52-3.1 4.86 3.5c.72.52 1.72.12 1.9-.74l3.02-14.3c.2-1-.7-1.88-1.66-1.5Z" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/><path d="M8.1 14.1 17.8 6.9l-6.5 7.9-.45 4.55" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -587,8 +595,8 @@ body{top:0!important}
       <div class="messengers" aria-label="Мессенджеры">
         <a class="msgr" href="https://wa.me/79162227717" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg class="mico" aria-hidden="true"><use href="#i-wa"/></svg><span class="mlabel">WhatsApp</span></a>
         <a class="msgr" href="https://t.me/andrey22101978" target="_blank" rel="noopener" title="Telegram" aria-label="Telegram"><svg class="mico" aria-hidden="true"><use href="#i-tg"/></svg><span class="mlabel">Telegram</span></a>
-        <a class="msgr" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX"><span class="mico-text" aria-hidden="true">MAX</span><span class="mlabel">MAX</span></a>
-        <a class="msgr" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO"><span class="mico-text" aria-hidden="true">IMO</span><span class="mlabel">IMO</span></a>
+        <a class="msgr" href="https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY" target="_blank" rel="noopener" title="MAX" aria-label="MAX"><svg class="mico mico-fill" aria-hidden="true"><use href="#i-max"/></svg><span class="mlabel">MAX</span></a>
+        <a class="msgr" href="https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D" target="_blank" rel="noopener" title="IMO" aria-label="IMO"><svg class="mico mico-fill" aria-hidden="true"><use href="#i-imo"/></svg><span class="mlabel">IMO</span></a>
       </div>
       <div class="lang-widget notranslate" translate="no" id="langWidget">
         <button class="lang-btn" id="langBtn" type="button" aria-label="Язык сайта" aria-haspopup="true">
