@@ -66,7 +66,16 @@ window.AFUN_I18N={
   "Сопровождение": "Support",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "I’ll answer typical questions, book a viewing and help prepare a list of questions for the viewing",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finishing, engineering, surveying: selecting and supervising contractors",
-  "Удалённо": "Remotely"
+  "Удалённо": "Remotely",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "By budget, area, number of floors, renovation and infrastructure — I’ll compare options",
+  "Фильтры и разговорные запросы; карта": "Filters and conversational requests; map",
+  "Оценка рыночной стоимости по аналогам": "Market value estimate based on comparables",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "A home for your life: moving with children, work, budget and lifestyle",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "I’ll answer questions, book a viewing and help prepare a list of questions",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Construction, finishing, engineering, surveying: selection and supervision",
+  "Подбор по бюджету, району и параметрам": "Selection by budget, area and key parameters",
+  "Жильё под задачи: дети, работа, бюджет": "A home for your life: children, work, budget",
+  "Отвечу на вопросы, запишу на показ": "I’ll answer questions and book a viewing"
  },
  "de": {
   "АССИСТЕНТ": "ASSISTENT",
@@ -133,7 +142,16 @@ window.AFUN_I18N={
   "Сопровождение": "Begleitung",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Ich beantworte typische Fragen, vereinbare eine Besichtigung und helfe bei einer Fragenliste für die Besichtigung",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Bau, Ausbau, Technik, Vermessung: Auswahl und Kontrolle der ausführenden Firmen",
-  "Удалённо": "Remote"
+  "Удалённо": "Remote",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Nach Budget, Lage, Geschosszahl, Renovierung und Infrastruktur — ich vergleiche Optionen",
+  "Фильтры и разговорные запросы; карта": "Filter und natürliche Formulierungen; Karte",
+  "Оценка рыночной стоимости по аналогам": "Marktwertschätzung anhand vergleichbarer Objekte",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Wohnung für Ihren Alltag: Umzug mit Kindern, Arbeit, Budget und Lebensstil",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Ich beantworte Fragen, vereinbare eine Besichtigung und helfe bei der Fragenliste",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Bau, Ausbau, Technik, Vermessung: Auswahl und Kontrolle",
+  "Подбор по бюджету, району и параметрам": "Auswahl nach Budget, Lage und wichtigen Parametern",
+  "Жильё под задачи: дети, работа, бюджет": "Wohnung für Ihren Alltag: Kinder, Arbeit, Budget",
+  "Отвечу на вопросы, запишу на показ": "Ich beantworte Fragen und vereinbare eine Besichtigung"
  },
  "fr": {
   "АССИСТЕНТ": "ASSISTANT",
@@ -200,7 +218,16 @@ window.AFUN_I18N={
   "Сопровождение": "Accompagnement",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Je réponds aux questions courantes, planifie une visite et aide à préparer une liste de questions pour la visite",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construction, finitions, ingénierie, topographie : sélection et contrôle des intervenants",
-  "Удалённо": "À distance"
+  "Удалённо": "À distance",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Selon le budget, le quartier, l’étage, les travaux et les infrastructures — je compare les options",
+  "Фильтры и разговорные запросы; карта": "Filtres et demandes en langage naturel ; carte",
+  "Оценка рыночной стоимости по аналогам": "Estimation de la valeur de marché par comparables",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Un logement adapté à votre vie : déménagement avec enfants, travail, budget et mode de vie",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Je réponds aux questions, planifie une visite et aide à préparer une liste de questions",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Construction, finitions, ingénierie, topographie : sélection et contrôle",
+  "Подбор по бюджету, району и параметрам": "Sélection selon budget, quartier et critères clés",
+  "Жильё под задачи: дети, работа, бюджет": "Un logement pour votre vie : enfants, travail, budget",
+  "Отвечу на вопросы, запишу на показ": "Je réponds aux questions et planifie une visite"
  },
  "es": {
   "АССИСТЕНТ": "ASISTENTE",
@@ -267,7 +294,16 @@ window.AFUN_I18N={
   "Сопровождение": "Acompañamiento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Respondo preguntas habituales, agendo una visita y ayudo a preparar una lista de preguntas para la visita",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Construcción, reformas, ingeniería, topografía: selección y control de los ejecutores",
-  "Удалённо": "En remoto"
+  "Удалённо": "En remoto",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Por presupuesto, zona, plantas, reforma e infraestructura — comparo opciones",
+  "Фильтры и разговорные запросы; карта": "Filtros y consultas naturales; mapa",
+  "Оценка рыночной стоимости по аналогам": "Estimación del valor de mercado por comparables",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Vivienda según tu vida: mudanza con niños, trabajo, presupuesto y estilo de vida",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Respondo preguntas, agendo una visita y ayudo a preparar una lista de preguntas",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Construcción, reformas, ingeniería, topografía: selección y control",
+  "Подбор по бюджету, району и параметрам": "Selección por presupuesto, zona y parámetros clave",
+  "Жильё под задачи: дети, работа, бюджет": "Vivienda según tu vida: niños, trabajo, presupuesto",
+  "Отвечу на вопросы, запишу на показ": "Respondo preguntas y agendo una visita"
  },
  "it": {
   "АССИСТЕНТ": "ASSISTENTE",
@@ -334,7 +370,16 @@ window.AFUN_I18N={
   "Сопровождение": "Accompagnamento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Rispondo alle domande più comuni, fisso una visita e aiuto a preparare una lista di domande per la visita",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Edilizia, ristrutturazioni, impianti, topografia: selezione e controllo degli esecutori",
-  "Удалённо": "Da remoto"
+  "Удалённо": "Da remoto",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Per budget, zona, piani, ristrutturazione e infrastrutture — confronto le opzioni",
+  "Фильтры и разговорные запросы; карта": "Filtri e richieste in linguaggio naturale; mappa",
+  "Оценка рыночной стоимости по аналогам": "Stima del valore di mercato per comparabili",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Casa per la tua vita: trasloco con bambini, lavoro, budget e stile di vita",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Rispondo alle domande, fisso una visita e aiuto a preparare una lista di domande",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Edilizia, ristrutturazioni, impianti, topografia: selezione e controllo",
+  "Подбор по бюджету, району и параметрам": "Selezione per budget, zona e parametri chiave",
+  "Жильё под задачи: дети, работа, бюджет": "Casa per la tua vita: bambini, lavoro, budget",
+  "Отвечу на вопросы, запишу на показ": "Rispondo alle domande e fisso una visita"
  },
  "pt": {
   "АССИСТЕНТ": "ASSISTENTE",
@@ -401,7 +446,16 @@ window.AFUN_I18N={
   "Сопровождение": "Acompanhamento",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Respondo a dúvidas comuns, agendo uma visita e ajudo a montar uma lista de perguntas para a visita",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "Obra, acabamento, engenharia, topografia: seleção e controle dos executores",
-  "Удалённо": "Remotamente"
+  "Удалённо": "Remotamente",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Por orçamento, região, andares, reforma e infraestrutura — comparo opções",
+  "Фильтры и разговорные запросы; карта": "Filtros e pedidos em linguagem natural; mapa",
+  "Оценка рыночной стоимости по аналогам": "Estimativa do valor de mercado por comparáveis",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Moradia para a sua vida: mudança com crianças, trabalho, orçamento e estilo de vida",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Respondo a perguntas, agendo uma visita e ajudo a montar uma lista de perguntas",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "Obra, acabamento, engenharia, topografia: seleção e controle",
+  "Подбор по бюджету, району и параметрам": "Seleção por orçamento, região e parâmetros principais",
+  "Жильё под задачи: дети, работа, бюджет": "Moradia para a sua vida: filhos, trabalho, orçamento",
+  "Отвечу на вопросы, запишу на показ": "Respondo a perguntas e agendo uma visita"
  },
  "tr": {
   "АССИСТЕНТ": "ASİSTAN",
@@ -468,7 +522,16 @@ window.AFUN_I18N={
   "Сопровождение": "Refakat",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "Sık sorulan soruları yanıtlar, gösterim randevusu alır ve görüntüleme için soru listesi hazırlamaya yardımcı olurum",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "İnşaat, tadilat, mühendislik, jeodezi: yüklenicilerin seçimi ve denetimi",
-  "Удалённо": "Uzaktan"
+  "Удалённо": "Uzaktan",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "Bütçe, bölge, kat sayısı, tadilat ve altyapıya göre — seçenekleri karşılaştırırım",
+  "Фильтры и разговорные запросы; карта": "Filtreler ve doğal dille istekler; harita",
+  "Оценка рыночной стоимости по аналогам": "Benzerlere göre piyasa değeri tahmini",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "Yaşamınıza uygun konut: çocuklarla taşınma, iş, bütçe ve yaşam tarzı",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "Soruları yanıtlar, gösterim randevusu alır ve soru listesi hazırlamaya yardımcı olurum",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "İnşaat, tadilat, mühendislik, jeodezi: seçim ve denetim",
+  "Подбор по бюджету, району и параметрам": "Bütçe, bölge ve temel kriterlere göre seçim",
+  "Жильё под задачи: дети, работа, бюджет": "Yaşamınıza uygun konut: çocuklar, iş, bütçe",
+  "Отвечу на вопросы, запишу на показ": "Soruları yanıtlar, gösterim randevusu alırım"
  },
  "zh-CN": {
   "АССИСТЕНТ": "助理",
@@ -535,7 +598,16 @@ window.AFUN_I18N={
   "Сопровождение": "陪同服务",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "解答常见问题、预约看房，并帮您准备看房问题清单",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "建造、装修、工程、测绘：筛选并监督施工方",
-  "Удалённо": "远程"
+  "Удалённо": "远程",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "按预算、区域、楼层、装修和配套——为您比较方案",
+  "Фильтры и разговорные запросы; карта": "筛选条件和自然语言搜索；地图",
+  "Оценка рыночной стоимости по аналогам": "基于可比房源估算市场价值",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "契合生活的住房：带孩子搬家、工作通勤、预算与生活方式",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "解答问题、预约看房，并帮忙准备问题清单",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "建造、装修、工程、测绘：筛选与监督",
+  "Подбор по бюджету, району и параметрам": "按预算、区域和关键条件筛选",
+  "Жильё под задачи: дети, работа, бюджет": "契合生活的住房：孩子、工作、预算",
+  "Отвечу на вопросы, запишу на показ": "解答问题并预约看房"
  },
  "ar": {
   "АССИСТЕНТ": "مساعد",
@@ -602,6 +674,15 @@ window.AFUN_I18N={
   "Сопровождение": "المرافقة",
   "Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру": "أجيب عن الأسئلة الشائعة، أحجز موعد المعاينة، وأساعد في إعداد قائمة أسئلة للمعاينة",
   "Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей": "البناء والتشطيب والهندسة والمساحة: اختيار المقاولين والإشراف عليهم",
-  "Удалённо": "عن بُعد"
+  "Удалённо": "عن بُعد",
+  "По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты": "حسب الميزانية والحي والطابق والتشطيب والمرافق — أقارن الخيارات",
+  "Фильтры и разговорные запросы; карта": "الفلاتر والطلبات الطبيعية؛ الخريطة",
+  "Оценка рыночной стоимости по аналогам": "تقدير القيمة السوقية بناءً على العقارات المماثلة",
+  "Жильё под жизненные задачи: переезд с детьми, работа, бюджет, образ жизни": "سكن يناسب حياتك: الانتقال مع الأطفال، العمل، الميزانية ونمط الحياة",
+  "Отвечу на вопросы, запишу на показ, помогу составить список вопросов": "أجيب عن الأسئلة، أحجز موعد المعاينة، وأساعد في إعداد قائمة أسئلة",
+  "Стройка, отделка, инженерия, геодезия: подбор и контроль": "البناء والتشطيب والهندسة والمساحة: الاختيار والإشراف",
+  "Подбор по бюджету, району и параметрам": "اختيار حسب الميزانية والحي والمعايير الأساسية",
+  "Жильё под задачи: дети, работа, бюджет": "سكن يناسب حياتك: الأطفال، العمل، الميزانية",
+  "Отвечу на вопросы, запишу на показ": "أجيب عن الأسئلة وأحجز موعد المعاينة"
  }
 };
