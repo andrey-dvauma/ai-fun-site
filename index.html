@@ -970,6 +970,75 @@ body{top:0!important}
 .topbar::after{display:none}
 .mobile-tabs{border-bottom:0}
 
+
+/* ================= 26.12.2026 17:30: цитаты убраны — весь текст максимально крупный, пустоты заполнены ================= */
+@media (min-width:1340px) and (min-height:661px){
+  .service{padding:clamp(9px,1.35vh,16px) 0;gap:clamp(6px,.75vh,10px)}
+  .ico{width:clamp(38px,5.2vh,54px);height:clamp(38px,5.2vh,54px)}
+  .service h3{font-size:clamp(14px,1.15vw,22px);line-height:1.2;letter-spacing:.015em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(13px,1.05vw,20px);line-height:1.38}
+  .more{font-size:clamp(12px,.95vw,16px)}
+  .price{font-size:clamp(30px,2.2vw,42px)}
+  .trust{font-size:clamp(12.2px,.95vw,16px);letter-spacing:.075em}
+  .legalbar{font-size:clamp(10.5px,.82vw,13.5px)}
+}
+@media (min-width:1680px) and (min-height:661px){
+  .service{padding:clamp(11px,1.55vh,18px) 0;gap:clamp(7px,.85vh,11px)}
+  .ico{width:clamp(44px,5.8vh,62px);height:clamp(44px,5.8vh,62px)}
+  .service h3{font-size:clamp(20px,1.28vw,24px);line-height:1.2;letter-spacing:.012em;margin-bottom:clamp(3px,.5vh,7px)}
+  .service p{font-size:clamp(17px,1.16vw,22px);line-height:1.38}
+  .more{font-size:clamp(14px,1vw,18px)}
+  .price{font-size:clamp(36px,2.45vw,46px)}
+  .trust{font-size:clamp(14px,1vw,17px)}
+  .legalbar{font-size:clamp(11.5px,.86vw,14px)}
+}
+
+
+/* 26.12.2026: 1680+ на высотах 661–999 (реальные окна 1920×950 с панелями браузера) — чуть меньше пик, но всё ещё максимум без прокрутки */
+@media (min-width:1680px) and (min-height:661px) and (max-height:999px){
+  .service{padding:clamp(9px,1.25vh,14px) 0;gap:clamp(6px,.65vh,8px)}
+  .ico{width:clamp(40px,5.2vh,54px);height:clamp(40px,5.2vh,54px)}
+  .service h3{font-size:clamp(19px,1.17vw,22px);line-height:1.2;letter-spacing:.012em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(16px,1.05vw,20px);line-height:1.38}
+  .more{font-size:15px}
+  .price{font-size:clamp(32px,2.2vw,42px)}
+  .trust{font-size:15.5px}
+  .legalbar{font-size:13px}
+}
+
+
+/* 26.12.2026: заголовки услуг ограничены шириной колонки (без наездов), а описания/иконки/низ — максимально крупные */
+@media (min-width:1340px) and (max-width:1679px) and (min-height:661px){
+  .service{padding:clamp(9px,1.35vh,16px) 0;gap:clamp(6px,.75vh,10px)}
+  .ico{width:clamp(40px,5.4vh,54px);height:clamp(40px,5.4vh,54px)}
+  .service h3{font-size:clamp(11.5px,.84vw,16px);line-height:1.2;letter-spacing:.015em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(14px,1.13vw,20px);line-height:1.38}
+}
+@media (min-width:1680px) and (min-height:661px){
+  .service h3{font-size:16px;line-height:1.2;letter-spacing:.012em}
+}
+
+
+/* 26.12.2026: переводы на широких экранах — чуть компактнее, чтобы длинные строки помещались; русский — максимально крупный */
+@media (min-width:1340px) and (min-height:661px){
+  html:not([lang="ru"]) .service p{font-size:clamp(12.5px,.98vw,18px);line-height:1.36}
+  html:not([lang="ru"]) .ico{width:clamp(36px,4.9vh,52px);height:clamp(36px,4.9vh,52px)}
+  html:not([lang="ru"]) .service{padding:clamp(7px,1.05vh,14px) 0;gap:clamp(5px,.6vh,8px)}
+}
+@media (min-width:1680px) and (min-height:1000px){
+  html:not([lang="ru"]) .service p{font-size:20px;line-height:1.36}
+  html:not([lang="ru"]) .ico{width:56px;height:56px}
+  html:not([lang="ru"]) .service{padding:13px 0;gap:8px}
+}
+
+
+/* 26.12.2026: переводы 1680+ — размер по ширине, чтобы DE/FR помещались и на 1680×1050 */
+@media (min-width:1680px) and (min-height:1000px){
+  html:not([lang="ru"]) .service p{font-size:clamp(16px,1vw,19px);line-height:1.36}
+  html:not([lang="ru"]) .ico{width:clamp(42px,5vh,54px);height:clamp(42px,5vh,54px)}
+  html:not([lang="ru"]) .service{padding:clamp(9px,1.1vh,13px) 0;gap:clamp(6px,.6vh,8px)}
+}
+
 </style>
 </head>
 <body>
@@ -1123,13 +1192,6 @@ body{top:0!important}
 
         <div class="more"><b>Формат:</b> постоянное сопровождение или разовая задача</div>
 
-        <div class="manifest">
-          <span class="qm" aria-hidden="true">“</span>
-          <div>
-            <p>Пока вы заняты жизнью —<br>я держу дела в порядке.</p>
-            <small>Ваше время · моя забота</small>
-          </div>
-        </div>
 
         <div class="bottom">
           <div class="price-row"><span class="price">Цена договорная</span></div>
@@ -1217,13 +1279,6 @@ body{top:0!important}
         </div>
 
         
-        <div class="manifest">
-          <span class="qm" aria-hidden="true">“</span>
-          <div>
-            <p>Хорошая сделка начинается<br>с проверки, а не с обещаний.</p>
-            <small>Факты · расчёт · спокойствие</small>
-          </div>
-        </div>
 
         <div class="bottom">
           <div class="price-row"><span class="price">Цена договорная</span></div>
@@ -1255,7 +1310,7 @@ body{top:0!important}
   setTab('personal');
 })();
 </script>
-<script src="/i18n.js?v=20261226c"></script>
+<script src="/i18n.js?v=20261226d"></script>
 <script>
 (function(){
   var D=window.AFUN_I18N||{}, LANGS=window.AFUN_LANGS||[];
