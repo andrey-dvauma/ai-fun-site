@@ -912,6 +912,58 @@ body{top:0!important}
   .phone-ico{width:clamp(13px,1.8vh,15px);height:clamp(13px,1.8vh,15px)}
 }
 
+
+/* ================= 26.12.2026 17:00: максимум крупный текст услуг — заполняем пустое место ================= */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px){
+  .more{display:none}
+  .services{column-gap:clamp(22px,2.7vw,42px)}
+  .service{padding:clamp(6px,.9vh,10px) 0;gap:clamp(5px,.65vh,8px)}
+  .ico{width:clamp(30px,4.4vh,38px);height:clamp(30px,4.4vh,38px)}
+  .service h3{font-size:clamp(13px,1.12vw,15.5px);line-height:1.2;letter-spacing:.025em;margin-bottom:clamp(2px,.35vh,4px)}
+  .service p{font-size:clamp(12px,1vw,14px);line-height:1.36}
+  .price{font-size:clamp(26px,2.1vw,32px);margin-bottom:clamp(8px,1.35vh,12px)}
+  .trust{font-size:clamp(10.5px,.9vw,12px)}
+  .legalbar{font-size:clamp(9.8px,.8vw,11px);margin-top:clamp(6px,1.1vh,9px)}
+}
+@media (min-width:1340px) and (max-width:1600px) and (min-height:661px){
+  .service{padding:clamp(8px,1.1vh,13px) 0;gap:clamp(5px,.6vh,8px)}
+  .ico{width:clamp(32px,4.3vh,42px);height:clamp(32px,4.3vh,42px)}
+  .service h3{font-size:clamp(12.5px,.98vw,15px);line-height:1.2;letter-spacing:.018em}
+  .service p{font-size:clamp(11.8px,.93vw,14px);line-height:1.34}
+  .more{font-size:clamp(11px,.8vw,13px)}
+  .price{font-size:clamp(26px,2vw,33px)}
+  .trust{font-size:clamp(11.5px,.88vw,13.5px)}
+  .legalbar{font-size:clamp(10px,.76vw,11px)}
+}
+
+
+/* 26.12.2026: на невысоких 2-колоночных ноутбуках чуть компактнее иконки/отступы — текст услуг остаётся крупным, прокрутки нет */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px) and (max-height:740px){
+  .ico{width:clamp(27px,4vh,33px);height:clamp(27px,4vh,33px)}
+  .service{padding:clamp(5px,.72vh,8px) 0;gap:clamp(4px,.55vh,6px)}
+}
+@media (min-width:861px) and (max-width:1100px) and (min-height:661px) and (max-height:780px){
+  .ico{width:clamp(27px,3.8vh,32px);height:clamp(27px,3.8vh,32px)}
+  .service{padding:clamp(5px,.75vh,8px) 0;gap:clamp(4px,.55vh,6px)}
+}
+
+
+/* 26.12.2026: для переводов на 2-колоночных ноутбуках — чуть компактнее (русский остаётся максимально крупным) */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px){
+  html:not([lang="ru"]) .service h3{font-size:clamp(11.4px,.93vw,12.8px);line-height:1.2;letter-spacing:.02em}
+  html:not([lang="ru"]) .service p{font-size:clamp(10.5px,.84vw,11.8px);line-height:1.34}
+  html:not([lang="ru"]) .ico{width:clamp(24px,3.5vh,30px);height:clamp(24px,3.5vh,30px)}
+  html:not([lang="ru"]) .service{padding:clamp(4.5px,.72vh,8px) 0;gap:clamp(3px,.5vh,5px)}
+}
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px) and (max-height:740px){
+  html:not([lang="ru"]) .ico{width:clamp(23px,3.3vh,27px);height:clamp(23px,3.3vh,27px)}
+  html:not([lang="ru"]) .service{padding:clamp(4px,.62vh,6px) 0;gap:3px}
+}
+@media (min-width:861px) and (max-width:1100px) and (min-height:661px) and (max-height:780px){
+  html:not([lang="ru"]) .ico{width:clamp(23px,3.3vh,27px);height:clamp(23px,3.3vh,27px)}
+  html:not([lang="ru"]) .service{padding:clamp(4px,.64vh,7px) 0;gap:3.5px}
+}
+
 </style>
 </head>
 <body>
@@ -1118,23 +1170,23 @@ body{top:0!important}
         <div class="services">
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-list"/></svg></span>
-            <div><h3>Подбор объектов</h3><p>По бюджету, району, этажности, ремонту и инфраструктуре — сравню варианты и покажу аналоги</p></div>
+            <div><h3>Подбор объектов</h3><p>Подбор по бюджету, району и параметрам</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-search"/></svg></span>
-            <div><h3>Умный поиск</h3><p>Фильтры и разговорные формулировки; подберу варианты и покажу на карте</p></div>
+            <div><h3>Умный поиск</h3><p>Фильтры и разговорные запросы; карта</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-chart"/></svg></span>
-            <div><h3>Анализ цен</h3><p>Соберу данные по сопоставимым объектам и помогу оценить рыночную стоимость</p></div>
+            <div><h3>Анализ цен</h3><p>Оценка рыночной стоимости по аналогам</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-compare"/></svg></span>
-            <div><h3>Сравнение сценариев</h3><p>Подберу жильё под жизненные задачи: переезд с детьми, удалённость от работы, бюджет и образ жизни</p></div>
+            <div><h3>Сравнение сценариев</h3><p>Жильё под задачи: дети, работа, бюджет</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-chat"/></svg></span>
-            <div><h3>Сопровождение</h3><p>Отвечу на типовые вопросы, запишу на показ, помогу составить список вопросов к просмотру</p></div>
+            <div><h3>Сопровождение</h3><p>Отвечу на вопросы, запишу на показ</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-map"/></svg></span>
@@ -1150,7 +1202,7 @@ body{top:0!important}
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-tools"/></svg></span>
-            <div><h3>Подрядчики</h3><p>Стройка, отделка, инженерия, геодезия: подбор и контроль исполнителей</p></div>
+            <div><h3>Подрядчики</h3><p>Стройка, отделка, инженерия, геодезия: подбор и контроль</p></div>
           </article>
           <article class="service">
             <span class="ico" aria-hidden="true"><svg><use href="#i-key"/></svg></span>
@@ -1197,7 +1249,7 @@ body{top:0!important}
   setTab('personal');
 })();
 </script>
-<script src="/i18n.js?v=20261226b"></script>
+<script src="/i18n.js?v=20261226c"></script>
 <script>
 (function(){
   var D=window.AFUN_I18N||{}, LANGS=window.AFUN_LANGS||[];
