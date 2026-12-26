@@ -98,29 +98,29 @@ textarea{min-height:86px;resize:vertical}
 
     <div class="card">
       <h2>Оставить заявку</h2>
-      <p class="sub">Заполните поля и выберите мессенджер — откроется чат с Андреем, где уже будет готовый текст заявки. Проверьте его и нажмите «Отправить». Отвечу лично в этом же чате.</p>
+      <p class="sub">Заполните поля и нажмите «Отправить заявку» — она сразу придёт Андрею по защищённому каналу. Отвечу лично по указанному контакту. Если удобнее — можно написать напрямую в Telegram или WhatsApp.</p>
       <div id="banner" class="banner" role="status" aria-live="polite"></div>
       <form id="leadForm" novalidate>
-        <input type="hidden" name="source" value="site_lead_form_2026-12-25">
+        <input type="hidden" name="source" value="site_lead_form_2026-12-26">
+        <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;opacity:0">
 
         <div class="row2">
           <div class="field"><label for="f-name">Ваше имя *</label><input id="f-name" type="text" name="name" required maxlength="80" autocomplete="name" placeholder="Как к вам обращаться"></div>
           <div class="field"><label for="f-email">E-mail <span style="color:#8f8575;font-weight:400">(по желанию)</span></label><input id="f-email" type="email" name="email" maxlength="120" autocomplete="email" placeholder="Если удобно получить ответ на почту"></div>
         </div>
-        <div class="field"><label for="f-contact">Телефон или мессенджер</label><input id="f-contact" type="text" name="contact" maxlength="120" autocomplete="tel" placeholder="Telegram / WhatsApp / телефон — как удобнее"></div>
+        <div class="field"><label for="f-contact">Телефон или мессенджер *</label><input id="f-contact" type="text" name="contact" maxlength="120" autocomplete="tel" placeholder="Telegram / WhatsApp / телефон — как удобнее"></div>
         <div class="field"><label for="f-need">Что нужно делать?</label><textarea id="f-need" name="need" maxlength="1500" placeholder="Например: документы, встречи, поездки, покупки, календарь, переписка…"></textarea></div>
         <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" value="yes" required><span>Даю согласие на обработку моих персональных данных (имя, e-mail — если указан, контакт, описание задачи) для ответа на заявку и связи по ней. Согласие можно отозвать, написав Андрею в Telegram/WhatsApp или на <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>. <a href="/privacy.html" target="_blank" rel="noopener">Политика обработки данных</a> *</span></label>
         <div class="btn-row">
-          <a class="btn" id="tgLink" href="https://t.me/andrey22101978" target="_blank" rel="noopener">Отправить в Telegram →</a>
-          <a class="btn btn-wa" id="waLink" href="https://wa.me/79162227717" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+          <button type="submit" class="btn" id="submitLead">Отправить заявку →</button>
         </div>
-        <p class="micro">* обязательные поля. Заявка придёт Андрею в выбранный вами мессенджер — уже с вашим текстом. Без вашего нажатия «Отправить» в мессенджере ничего не уходит. E-mail необязателен и нужен только для ответа или документов — <b>в рассылку он не попадает</b>.</p>
+        <p class="micro">* обязательные поля: имя, телефон/мессенджер или e-mail, согласие. После нажатия «Отправить заявку» она сразу уйдёт Андрею и сохранится для ответа; я свяжусь с вами по указанному контакту. E-mail необязателен и нужен только для ответа или документов — <b>в рассылку он не попадает</b>.</p>
       </form>
       <div id="afterSend" class="after hide">
         <div class="banner" id="afterBanner" style="display:block"></div>
         <button type="button" class="copybtn" id="copyBtn">📋 Скопировать текст заявки</button>
-        <a id="manualLink" href="https://t.me/andrey22101978" target="_blank" rel="noopener" class="afterlink">Открыть чат ещё раз →</a>
-        <p class="micro" style="margin-top:7px">Если чат не открылся — нажмите «Открыть чат ещё раз» или напишите напрямую: Telegram @andrey22101978, WhatsApp +7 916 222-77-17.</p>
+        <a id="manualLink" href="https://t.me/andrey22101978" target="_blank" rel="noopener" class="afterlink">Написать в Telegram →</a>
+        <p class="micro" style="margin-top:7px">Заявка уже доставлена Андрею. Если хотите продублировать её в мессенджере или быстрее обсудить детали — напишите в Telegram @andrey22101978 или WhatsApp +7 916 222-77-17.</p>
       </div>
       <div class="alt">Или напишите напрямую: <a href="https://t.me/andrey22101978" target="_blank" rel="noopener">Telegram</a> · <a href="https://wa.me/79162227717" target="_blank" rel="noopener">WhatsApp</a> · <a href="tel:+79162227717">тел.</a></div>
     </div>
@@ -132,7 +132,7 @@ textarea{min-height:86px;resize:vertical}
     <div class="step"><b>3. Работа</b><span>Один ответственный на связи; отчёт о сделанном и следующий шаг.</span></div>
   </div>
 
-  <div class="foot">© 2026 АССИСТЕНТ · <a href="/">www.а.fun</a> · <a href="/privacy.html">Политика обработки персональных данных</a><br>Нажимая кнопку мессенджера, вы переходите в чат с готовым текстом заявки и сами подтверждаете отправку. Даёте согласие на обработку данных для ответа на заявку и связи по ней. Данные из этой формы не используются для рассылок. Отозвать согласие: Telegram/WhatsApp или <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>.</div>
+  <div class="foot">© 2026 АССИСТЕНТ · <a href="/">www.а.fun</a> · <a href="/privacy.html">Политика обработки персональных данных</a><br>Нажимая «Отправить заявку», вы даёте согласие на обработку данных для ответа на заявку и связи по ней. Заявка уходит Андрею по защищённому каналу и сохраняется для обработки. Данные из этой формы не используются для рассылок. Отозвать согласие: Telegram/WhatsApp или <a href="mailto:2227717@mail.ru">2227717@mail.ru</a>.</div>
 </div>
 
 <script src="/script-1.js?v=20261226"></script>
@@ -141,12 +141,12 @@ textarea{min-height:86px;resize:vertical}
 (function(){
   var goal=window.afunGoal||function(){};
   var form=document.getElementById('leadForm'), banner=document.getElementById('banner');
-  var tgLink=document.getElementById('tgLink'), waLink=document.getElementById('waLink');
+  var submitBtn=document.getElementById('submitLead');
   var afterSend=document.getElementById('afterSend'), afterBanner=document.getElementById('afterBanner');
   var manualLink=document.getElementById('manualLink'), copyBtn=document.getElementById('copyBtn');
-  var lastText='';
-  if(!form){ return; }
-  var formStarted=false;
+  var lastText='', sending=false, formStarted=false;
+  var ENDPOINT='https://lead.xn--80a.fun/api/lead';
+  if(!form || !submitBtn){ return; }
   form.addEventListener('input', function(){
     if(!formStarted){ formStarted=true; goal('lead_form_start', {}); }
   });
@@ -154,7 +154,8 @@ textarea{min-height:86px;resize:vertical}
   function validate(){
     var email=val('email');
     if(!val('name')) return 'Пожалуйста, укажите имя.';
-    if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Проверьте e-mail: нужен адрес вида name@example.ru — или оставьте поле пустым, отвечу в мессенджере.';
+    if(!val('contact') && !email) return 'Укажите телефон/мессенджер или e-mail — чтобы Андрей мог ответить.';
+    if(email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return 'Проверьте e-mail: нужен адрес вида name@example.ru — или оставьте поле пустым.';
     var c=form.querySelector('[name=consent]');
     if(!c || !c.checked) return 'Нужно согласие на обработку персональных данных — поставьте галочку.';
     return '';
@@ -173,30 +174,51 @@ textarea{min-height:86px;resize:vertical}
     if(afterSend) afterSend.classList.add('hide');
     if(banner.scrollIntoView){ try{ banner.scrollIntoView({block:'nearest',behavior:'smooth'}); }catch(e){} }
   }
-  function prepare(kind, e){
-    var msg=validate();
-    if(msg){
-      if(e) e.preventDefault();
-      showError(msg); return false;
-    }
-    banner.style.display='none'; banner.textContent='';
-    goal('lead_send_click', { channel: kind==='wa' ? 'whatsapp' : 'telegram' });
-    var text=buildMessage(); lastText=text;
-    var url=kind==='wa' ? ('https://wa.me/79162227717?text='+encodeURIComponent(text)) : ('https://t.me/andrey22101978?text='+encodeURIComponent(text));
-    var link=kind==='wa' ? waLink : tgLink;
-    link.href=url;
-    manualLink.href=url;
-    afterBanner.textContent=kind==='wa'
-      ? 'Открыли WhatsApp? Проверьте текст заявки и нажмите «Отправить» в чате — только тогда она придёт Андрею.'
-      : 'Открыли Telegram? Проверьте текст заявки и нажмите «Отправить» в чате — только тогда она придёт Андрею.';
-    afterSend.classList.remove('hide');
-    return true;
-  }
-  tgLink.addEventListener('click', function(e){ if(!prepare('tg', e)) return; });
-  waLink.addEventListener('click', function(e){ if(!prepare('wa', e)) return; });
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    if(prepare('tg', e)){ window.open(tgLink.href, '_blank'); }
+    var msg=validate();
+    if(msg){ showError(msg); return; }
+    if(sending) return;
+    sending=true;
+    var oldBtn=submitBtn.textContent;
+    submitBtn.disabled=true; submitBtn.textContent='Отправляем…';
+    banner.style.display='none'; banner.textContent=''; banner.className='banner';
+    if(afterSend) afterSend.classList.add('hide');
+    var text=buildMessage(); lastText=text;
+    var payload={
+      name: val('name'), email: val('email'), contact: val('contact'), need: val('need'),
+      consent: true, source: 'site_lead_form_2026-12-26', website: val('website'),
+      page: location.href, referrer: document.referrer||''
+    };
+    try{
+      var q=new URLSearchParams(location.search||'');
+      ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){
+        if(q.get(k)){ payload[k]=q.get(k); }
+      });
+    }catch(err){}
+    fetch(ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)})
+      .then(function(r){
+        return r.json().catch(function(){ return {}; }).then(function(j){ return {ok:r.ok, data:j||{}}; });
+      })
+      .then(function(res){
+        if(res.ok && res.data && res.data.ok){
+          goal('lead_submit', {channel:'server', lead_id: res.data.id||''});
+          banner.className='banner ok'; banner.style.display='block';
+          banner.textContent='✅ Заявка отправлена! Андрей получит её и свяжется с вами по указанному контакту.';
+          if(afterBanner) afterBanner.textContent='Заявка уже у Андрея. Можно продублировать её в Telegram или скопировать текст — так удобнее, если хотите быстрее обсудить детали.';
+          if(afterSend) afterSend.classList.remove('hide');
+          try{ form.reset(); formStarted=false; }catch(err){}
+          form.style.display='none';
+        } else {
+          showError((res.data && res.data.message) ? res.data.message : 'Не удалось отправить заявку. Попробуйте ещё раз или напишите Андрею в Telegram/WhatsApp.');
+        }
+      })
+      .catch(function(){
+        showError('Связь с сервером заявок не отвечает. Попробуйте ещё раз или напишите Андрею в Telegram/WhatsApp.');
+      })
+      .then(function(){
+        sending=false; submitBtn.disabled=false; submitBtn.textContent=oldBtn;
+      });
   });
   if(copyBtn){
     copyBtn.addEventListener('click', function(){
