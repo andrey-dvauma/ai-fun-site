@@ -545,7 +545,10 @@ body{top:0!important}
 
 /* 26.12.2026: «ЛИЧНЫЙ» ближе к центральному «АССИСТЕНТ» — правый край заголовка у центральной оси (в RTL зеркально) */
 @media (min-width:861px){
-  .left .title{text-align:end}
+  .left .title,.right .title{text-align:center}
+}
+@media (max-width:860px){
+  .left .title,.right .title{text-align:center}
 }
 
 /* 26.12.2026: фирменные логотипы MAX и IMO (заливка currentColor) */
