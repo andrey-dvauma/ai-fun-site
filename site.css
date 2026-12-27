@@ -1200,7 +1200,8 @@ body{top:0!important}
 }
 @media (max-width:860px){
   .left{
-    --title-base:clamp(1.28rem,5.4vw,1.75rem);
+    /* 27.12.2026: заголовок теперь одно слово «АССИСТЕНТ» — на телефоне можно крупнее */
+    --title-base:clamp(1.9rem,9vw,2.35rem);
     --tag-base:clamp(12.8px,3.6vw,15.5px);
     --h3-base:clamp(10.4px,3.1vw,13.4px);
     --p-base:clamp(10px,3.3vw,14.4px);
