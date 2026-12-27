@@ -32,3 +32,10 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow (Bing, Yandex, Seznam, Naver)
+        continue-on-error: true
+        run: |
+          KEY=$(cat indexnow-key.txt)
+          curl -fsS -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"www.xn--80a.fun\",\"key\":\"$KEY\",\"keyLocation\":\"https://www.xn--80a.fun/indexnow-key.txt\",\"urlList\":[\"https://www.xn--80a.fun/\",\"https://www.xn--80a.fun/lead.html\",\"https://www.xn--80a.fun/privacy.html\"]}"
