@@ -1538,3 +1538,6 @@ html[lang="ar"] .left .service{padding:var(--svc-pad) 0;gap:var(--svc-gap)}
 @media (max-width:860px){
   .left .panel-inner{padding-bottom:calc(clamp(6px,1.1vh,10px) + 56px)}
 }
+
+/* 27.12.2026: бренд в шапке — единственный H1, большой дублирующий заголовок убран */
+.brand-name{margin:0}
