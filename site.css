@@ -168,7 +168,7 @@ body{top:0!important}
 .services{animation:rise .9s .10s var(--ease) both}
 .more{animation:rise .9s .17s var(--ease) both}
 .bottom{animation:rise .9s .22s var(--ease) both}
-.ornament,.monogram{animation:fade 1.6s ease both}
+.ornament{animation:fade 1.6s ease both}
 .right .intro{animation-delay:.08s}
 .right .services{animation-delay:.18s}
 .right .more{animation-delay:.25s}
