@@ -1,5 +1,5 @@
-/* АССИСТЕНТ — переводы главной (27.12.2026): только личный ассистент на постоянной основе. */
-/* АССИСТЕНТ — переводы главной (26.12.2026). Русский — оригинал в HTML; остальные — словарь по русским строкам. */
+/* АССИСТЕНТ — переводы главной (27.12.2026): бренд АССИСТЕНТ, услуги и интерфейс. */
+/* Русский — оригинал в HTML; остальные — словарь по русским строкам. */
 window.AFUN_LANGS=[["ru", "RU", "Русский"], ["en", "EN", "English"], ["de", "DE", "Deutsch"], ["fr", "FR", "Français"], ["es", "ES", "Español"], ["it", "IT", "Italiano"], ["pt", "PT", "Português"], ["tr", "TR", "Türkçe"], ["zh-CN", "ZH", "中文"], ["ar", "AR", "العربية"]];
 window.AFUN_I18N={
  "en": {
@@ -25,13 +25,12 @@ window.AFUN_I18N={
   "Административные задачи": "Administrative tasks",
   "Отчёты, закупки, договоры, документооборот": "Reports, purchases, contracts, document flow",
   "Формат:": "Format:",
-  "постоянное сопровождение или разовая задача": "ongoing support or a one-off task",
+  "регулярное сопровождение или разовая задача": "regular support or a one-off task",
   "Цена договорная": "Price negotiable",
   "Один ответственный": "One point of contact",
   "Конфиденциально": "Confidential",
   "Удалённо": "Remotely",
   "Политика конфиденциальности": "Privacy Policy",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSONAL ON AN ONGOING BASIS",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "Your person who remembers your affairs better than you do."
  },
  "de": {
@@ -57,13 +56,12 @@ window.AFUN_I18N={
   "Административные задачи": "Administrative Aufgaben",
   "Отчёты, закупки, договоры, документооборот": "Berichte, Einkäufe, Verträge, Dokumentenablauf",
   "Формат:": "Format:",
-  "постоянное сопровождение или разовая задача": "laufende Begleitung oder Einzelaufgabe",
+  "регулярное сопровождение или разовая задача": "regelmäßige Begleitung oder Einzelaufgabe",
   "Цена договорная": "Preis nach Vereinbarung",
   "Один ответственный": "Ein Ansprechpartner",
   "Конфиденциально": "Vertraulich",
   "Удалённо": "Remote",
   "Политика конфиденциальности": "Datenschutzerklärung",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSÖNLICH AUF DAUERHAFTER BASIS",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "Ihr Mensch, der sich besser an Ihre Angelegenheiten erinnert als Sie."
  },
  "fr": {
@@ -89,13 +87,12 @@ window.AFUN_I18N={
   "Административные задачи": "Tâches administratives",
   "Отчёты, закупки, договоры, документооборот": "Rapports, achats, contrats, gestion documentaire",
   "Формат:": "Format :",
-  "постоянное сопровождение или разовая задача": "accompagnement continu ou mission ponctuelle",
+  "регулярное сопровождение или разовая задача": "accompagnement régulier ou mission ponctuelle",
   "Цена договорная": "Prix à convenir",
   "Один ответственный": "Un interlocuteur unique",
   "Конфиденциально": "Confidentiel",
   "Удалённо": "À distance",
   "Политика конфиденциальности": "Politique de confidentialité",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSONNEL EN CONTINU",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "Votre personne qui se souvient de vos affaires mieux que vous."
  },
  "es": {
@@ -121,13 +118,12 @@ window.AFUN_I18N={
   "Административные задачи": "Tareas administrativas",
   "Отчёты, закупки, договоры, документооборот": "Informes, compras, contratos, gestión documental",
   "Формат:": "Formato:",
-  "постоянное сопровождение или разовая задача": "acompañamiento continuo o encargo puntual",
+  "регулярное сопровождение или разовая задача": "acompañamiento regular o encargo puntual",
   "Цена договорная": "Precio a convenir",
   "Один ответственный": "Un solo contacto",
   "Конфиденциально": "Confidencial",
   "Удалённо": "En remoto",
   "Политика конфиденциальности": "Política de privacidad",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSONAL DE FORMA CONTINUA",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "Su persona que recuerda sus asuntos mejor que usted."
  },
  "it": {
@@ -153,13 +149,12 @@ window.AFUN_I18N={
   "Административные задачи": "Attività amministrative",
   "Отчёты, закупки, договоры, документооборот": "Report, acquisti, contratti, gestione documentale",
   "Формат:": "Formato:",
-  "постоянное сопровождение или разовая задача": "supporto continuativo o incarico singolo",
+  "регулярное сопровождение или разовая задача": "supporto regolare o incarico singolo",
   "Цена договорная": "Prezzo da concordare",
   "Один ответственный": "Un unico referente",
   "Конфиденциально": "Riservato",
   "Удалённо": "Da remoto",
   "Политика конфиденциальности": "Informativa privacy",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSONALE SU BASE CONTINUATIVA",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "La tua persona che ricorda i tuoi affari meglio di te."
  },
  "pt": {
@@ -185,13 +180,12 @@ window.AFUN_I18N={
   "Административные задачи": "Tarefas administrativas",
   "Отчёты, закупки, договоры, документооборот": "Relatórios, compras, contratos, gestão documental",
   "Формат:": "Formato:",
-  "постоянное сопровождение или разовая задача": "suporte contínuo ou tarefa pontual",
+  "регулярное сопровождение или разовая задача": "suporte regular ou tarefa pontual",
   "Цена договорная": "Preço a combinar",
   "Один ответственный": "Um único responsável",
   "Конфиденциально": "Confidencial",
   "Удалённо": "Remotamente",
   "Политика конфиденциальности": "Política de Privacidade",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "PESSOAL EM BASE CONTÍNUA",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "Sua pessoa que lembra dos seus assuntos melhor do que você."
  },
  "tr": {
@@ -217,13 +211,12 @@ window.AFUN_I18N={
   "Административные задачи": "İdari işler",
   "Отчёты, закупки, договоры, документооборот": "Raporlar, satın almalar, sözleşmeler, belge akışı",
   "Формат:": "Format:",
-  "постоянное сопровождение или разовая задача": "sürekli destek veya tek seferlik görev",
+  "регулярное сопровождение или разовая задача": "düzenli destek veya tek seferlik görev",
   "Цена договорная": "Fiyat görüşülür",
   "Один ответственный": "Tek muhatap",
   "Конфиденциально": "Gizli",
   "Удалённо": "Uzaktan",
   "Политика конфиденциальности": "Gizlilik Politikası",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "SÜREKLİ KİŞİSEL DESTEK",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "İşlerinizi sizden daha iyi hatırlayan kişi."
  },
  "zh-CN": {
@@ -249,13 +242,12 @@ window.AFUN_I18N={
   "Административные задачи": "行政事务",
   "Отчёты, закупки, договоры, документооборот": "报表、采购、合同、文档流转",
   "Формат:": "形式：",
-  "постоянное сопровождение или разовая задача": "长期协助或单次委托",
+  "регулярное сопровождение или разовая задача": "定期协助或单次委托",
   "Цена договорная": "价格面议",
   "Один ответственный": "一位负责人",
   "Конфиденциально": "严格保密",
   "Удалённо": "远程",
   "Политика конфиденциальности": "隐私政策",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "长期专属私人助理",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "那个比您更记得您事情的人。"
  },
  "ar": {
@@ -281,13 +273,12 @@ window.AFUN_I18N={
   "Административные задачи": "المهام الإدارية",
   "Отчёты, закупки, договоры, документооборот": "التقارير، المشتريات، العقود، إدارة المستندات",
   "Формат:": "الصيغة:",
-  "постоянное сопровождение или разовая задача": "دعم مستمر أو مهمة لمرة واحدة",
+  "регулярное сопровождение или разовая задача": "دعم منتظم أو مهمة لمرة واحدة",
   "Цена договорная": "السعر بالاتفاق",
   "Один ответственный": "مسؤول واحد",
   "Конфиденциально": "سرية تامة",
   "Удалённо": "عن بُعد",
   "Политика конфиденциальности": "سياسة الخصوصية",
-  "ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ": "شخصي على أساس دائم",
   "Ваш человек, который помнит о ваших делах лучше Вас.": "شخصك الذي يتذكر شؤونك أفضل منك."
  }
 };
@@ -295,121 +286,103 @@ window.AFUN_I18N={
 /* 27.12.2026: SEO — мета-теги для каждого языка и переводы новых строк */
 window.AFUN_META = {
  "ru": {
-  "title": "АССИСТЕНТ — личный ассистент на постоянной основе",
-  "description": "Личный ассистент на постоянной основе: поручения, документы, встречи, поездки, семейные заботы и быт. Один ответственный, конфиденциально, удалённо.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: поручения, документы, встречи, поездки, семейные заботы и быт. Один ответственный, конфиденциально, удалённо.",
   "og_locale": "ru_RU",
-  "h1_aria": "Личный ассистент на постоянной основе",
-  "image_alt": "АССИСТЕНТ — личный ассистент на постоянной основе"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "en": {
-  "title": "ASSISTANT — personal assistant on an ongoing basis",
-  "description": "A personal assistant on an ongoing basis: errands, documents, meetings, travel, family matters and everyday life. One accountable person, confidential, remote, fee by agreement.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: errands, documents, meetings, travel, family matters and everyday life. One accountable person, confidential, remote, fee by agreement.",
   "og_locale": "en_US",
-  "h1_aria": "Personal assistant on an ongoing basis",
-  "image_alt": "ASSISTANT — personal assistant on an ongoing basis"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "de": {
-  "title": "ASSISTENT — persönlicher Assistent auf dauerhafter Basis",
-  "description": "Ein persönlicher Assistent auf dauerhafter Basis: Erledigungen, Dokumente, Termine, Reisen, Familienangelegenheiten und Alltag. Eine verantwortliche Person, vertraulich, remote, Preis nach Vereinbarung.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: Erledigungen, Dokumente, Termine, Reisen, Familienangelegenheiten und Alltag. Eine verantwortliche Person, vertraulich, remote, Preis nach Vereinbarung.",
   "og_locale": "de_DE",
-  "h1_aria": "Persönlicher Assistent auf dauerhafter Basis",
-  "image_alt": "ASSISTENT — persönlicher Assistent auf dauerhafter Basis"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "fr": {
-  "title": "ASSISTANT — assistant personnel en continu",
-  "description": "Un assistant personnel en continu : démarches, documents, rendez-vous, voyages, affaires familiales et quotidien. Une seule personne responsable, confidentialité, à distance, prix à convenir.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ : démarches, documents, rendez-vous, voyages, affaires familiales et quotidien. Une seule personne responsable, confidentialité, à distance, prix à convenir.",
   "og_locale": "fr_FR",
-  "h1_aria": "Assistant personnel en continu",
-  "image_alt": "ASSISTANT — assistant personnel en continu"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "es": {
-  "title": "ASISTENTE — asistente personal de forma continua",
-  "description": "Un asistente personal de forma continua: encargos, documentos, citas, viajes, asuntos familiares y día a día. Una persona responsable, confidencial, en remoto, precio a convenir.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: encargos, documentos, citas, viajes, asuntos familiares y día a día. Una persona responsable, confidencial, en remoto, precio a convenir.",
   "og_locale": "es_ES",
-  "h1_aria": "Asistente personal de forma continua",
-  "image_alt": "ASISTENTE — asistente personal de forma continua"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "it": {
-  "title": "ASSISTENTE — assistente personale su base continuativa",
-  "description": "Un assistente personale su base continuativa: incarichi, documenti, appuntamenti, viaggi, questioni familiari e vita quotidiana. Una persona responsabile, riservato, da remoto, prezzo da concordare.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: incarichi, documenti, appuntamenti, viaggi, questioni familiari e vita quotidiana. Una persona responsabile, riservato, da remoto, prezzo da concordare.",
   "og_locale": "it_IT",
-  "h1_aria": "Assistente personale su base continuativa",
-  "image_alt": "ASSISTENTE — assistente personale su base continuativa"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "pt": {
-  "title": "ASSISTENTE — assistente pessoal em base contínua",
-  "description": "Um assistente pessoal em base contínua: tarefas, documentos, reuniões, viagens, assuntos familiares e dia a dia. Uma pessoa responsável, confidencial, remoto, preço a combinar.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: tarefas, documentos, reuniões, viagens, assuntos familiares e dia a dia. Uma pessoa responsável, confidencial, remoto, preço a combinar.",
   "og_locale": "pt_PT",
-  "h1_aria": "Assistente pessoal em base contínua",
-  "image_alt": "ASSISTENTE — assistente pessoal em base contínua"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "tr": {
-  "title": "ASİSTAN — sürekli kişisel asistan",
-  "description": "Sürekli kişisel asistan: işler, belgeler, toplantılar, seyahatler, aile konuları ve günlük yaşam. Tek sorumlu kişi, gizli, uzaktan, fiyat görüşülür.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: işler, belgeler, toplantılar, seyahatler, aile konuları ve günlük yaşam. Tek sorumlu kişi, gizli, uzaktan, fiyat görüşülür.",
   "og_locale": "tr_TR",
-  "h1_aria": "Sürekli kişisel asistan",
-  "image_alt": "ASİSTAN — sürekli kişisel asistan"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "zh-CN": {
-  "title": "助理 — 长期专属私人助理",
-  "description": "长期专属私人助理：个人事务、文件、会议、出行、家庭事务与日常生活。一位负责人，保密，远程，价格面议。",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ：个人事务、文件、会议、出行、家庭事务与日常生活。一位负责人，保密，远程，价格面议。",
   "og_locale": "zh_CN",
-  "h1_aria": "长期专属私人助理",
-  "image_alt": "助理 — 长期专属私人助理"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  },
  "ar": {
-  "title": "المساعد — مساعد شخصي على أساس دائم",
-  "description": "مساعد شخصي على أساس دائم: المهام، المستندات، المواعيد، السفر، شؤون الأسرة والحياة اليومية. مسؤول واحد، سرية، عن بُعد، السعر بالاتفاق.",
+  "title": "АССИСТЕНТ",
+  "description": "АССИСТЕНТ: المهام، المستندات، المواعيد، السفر، شؤون الأسرة والحياة اليومية. مسؤول واحد، سرية، عن بُعد، السعر بالاتفاق.",
   "og_locale": "ar_AR",
-  "h1_aria": "مساعد شخصي على أساس دائم",
-  "image_alt": "المساعد — مساعد شخصي على أساس دائم"
+  "h1_aria": "АССИСТЕНТ",
+  "image_alt": "АССИСТЕНТ"
  }
 };
 window.AFUN_I18N_EXTRA = {
  "en": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSONAL ASSISTANT ON AN ONGOING BASIS",
   "Оставить заявку": "Leave a request",
-  "Услуги личного ассистента на постоянной основе": "Personal assistant services on an ongoing basis"
  },
  "de": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "PERSÖNLICHER ASSISTENT AUF DAUERHAFTER BASIS",
   "Оставить заявку": "Anfrage senden",
-  "Услуги личного ассистента на постоянной основе": "Leistungen eines persönlichen Assistenten auf dauerhafter Basis"
  },
  "fr": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "ASSISTANT PERSONNEL EN CONTINU",
   "Оставить заявку": "Envoyer une demande",
-  "Услуги личного ассистента на постоянной основе": "Services d’assistant personnel en continu"
  },
  "es": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "ASISTENTE PERSONAL DE FORMA CONTINUA",
   "Оставить заявку": "Enviar una solicitud",
-  "Услуги личного ассистента на постоянной основе": "Servicios de asistente personal de forma continua"
  },
  "it": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "ASSISTENTE PERSONALE SU BASE CONTINUATIVA",
   "Оставить заявку": "Invia una richiesta",
-  "Услуги личного ассистента на постоянной основе": "Servizi di assistente personale su base continuativa"
  },
  "pt": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "ASSISTENTE PESSOAL EM BASE CONTÍNUA",
   "Оставить заявку": "Enviar uma solicitação",
-  "Услуги личного ассистента на постоянной основе": "Serviços de assistente pessoal em base contínua"
  },
  "tr": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "SÜREKLİ KİŞİSEL ASİSTAN",
   "Оставить заявку": "Talep gönderin",
-  "Услуги личного ассистента на постоянной основе": "Sürekli kişisel asistan hizmetleri"
  },
  "zh-CN": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "长期专属私人助理",
   "Оставить заявку": "提交申请",
-  "Услуги личного ассистента на постоянной основе": "长期专属私人助理服务"
  },
  "ar": {
-  "ЛИЧНЫЙ АССИСТЕНТ НА ПОСТОЯННОЙ ОСНОВЕ": "مساعد شخصي على أساس دائم",
   "Оставить заявку": "إرسال طلب",
-  "Услуги личного ассистента на постоянной основе": "خدمات المساعد الشخصي على أساس دائم"
  }
 };
 (function(){

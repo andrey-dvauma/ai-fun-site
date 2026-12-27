@@ -1,4 +1,4 @@
-# robots.txt — АССИСТЕНТ, личный ассистент на постоянной основе
+# robots.txt — АССИСТЕНТ
 # https://www.xn--80a.fun/
 User-agent: *
 Allow: /

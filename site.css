@@ -512,7 +512,7 @@ body{top:0!important}
 }
 
 
-/* 26.12.2026: «ЛИЧНЫЙ» ближе к центральному «АССИСТЕНТ» — правый край заголовка у центральной оси (в RTL зеркально) */
+/* 26.12.2026: заголовок ближе к центральному «АССИСТЕНТ» — правый край у центральной оси (в RTL зеркально) */
 @media (min-width:861px){
   .left .title,.right .title{text-align:center}
 }
@@ -1050,13 +1050,13 @@ body{top:0!important}
   .phone-ico{width:clamp(12px,1.55vh,14px);height:clamp(12px,1.55vh,14px)}
 }
 
-/* ================= 27.12.2026: единый сайт — только «Ассистент личный на постоянной основе» ================= */
+/* ================= 27.12.2026: единый сайт — бренд «АССИСТЕНТ» ================= */
 .split{grid-template-columns:1fr}
 .split::after,.center-gem{display:none}
 .left{width:100%}
 .mobile-tabs{display:none!important}
 
-/* Заголовок «ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ» — по центру под брендом «АССИСТЕНТ» */
+/* Заголовок «АССИСТЕНТ» — по центру под брендом «АССИСТЕНТ» */
 .left .title-main{font-size:clamp(2rem,3.05vw,3.45rem);line-height:1.04;letter-spacing:.012em;white-space:normal;text-wrap:balance}
 .tagline{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(17px,1.62vw,30px);line-height:1.32;letter-spacing:.004em;color:#3b2d18;text-align:center;max-width:64em;margin:clamp(10px,1.6vh,18px) auto 0}
 
