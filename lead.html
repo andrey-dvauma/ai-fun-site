@@ -145,7 +145,7 @@
 <style>
 :root{--bg:#0f0e0c;--card:#1b1814;--card2:#221e18;--gold:#e7cb84;--gold2:#d8b45c;--text:#f6f0e4;--muted:#a79d8b;--line:rgba(231,203,132,.25);--ok:#8fd18f;--err:#ff9b8a}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:auto}
 body{margin:0;min-height:100vh;background:radial-gradient(1100px 620px at 50% 0%,#2a2318 0%,var(--bg) 62%);color:var(--text);font-family:"Segoe UI",Arial,sans-serif;line-height:1.55}
 a{color:var(--gold)}
 .wrap{width:100%;max-width:1060px;margin:0 auto;padding:22px 18px 40px}
@@ -172,7 +172,7 @@ h1 em{color:var(--gold);font-style:italic}
 .card .sub{color:var(--muted);font-size:12.5px;margin:0 0 17px}
 label{display:block;font-size:12px;color:#d8cdbb;font-weight:600;margin:0 0 5px;letter-spacing:.02em}
 .field{margin-bottom:13px}
-input[type=text],input[type=email],input[type=tel],textarea{width:100%;background:#12100d;border:1px solid rgba(231,203,132,.23);border-radius:12px;color:var(--text);font:14px "Segoe UI",Arial,sans-serif;padding:11px 12px;outline:none;transition:border-color .2s,box-shadow .2s}
+input[type=text],input[type=email],input[type=tel],textarea{width:100%;background:#12100d;border:1px solid rgba(231,203,132,.23);border-radius:12px;color:var(--text);font:14px "Segoe UI",Arial,sans-serif;padding:11px 12px;outline:none}
 input:focus,textarea:focus{border-color:var(--gold2);box-shadow:0 0 0 3px rgba(216,180,92,.12)}
 textarea{min-height:86px;resize:vertical}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -180,7 +180,7 @@ textarea{min-height:86px;resize:vertical}
 .consent{display:flex;gap:9px;align-items:flex-start;margin:13px 0 15px;font-size:11.5px;color:#bfb4a2;line-height:1.5}
 .consent input{width:17px;height:17px;margin:2px 0 0;flex:0 0 auto;accent-color:var(--gold2)}
 .consent a{color:var(--gold)}
-.btn{display:block;width:100%;border:0;border-radius:999px;padding:14px 18px;background:linear-gradient(180deg,#f0d998,#d8b45c);color:#1b1408;font:700 14px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;cursor:pointer;transition:filter .2s,transform .2s;text-decoration:none;text-align:center}
+.btn{display:block;width:100%;border:0;border-radius:999px;padding:14px 18px;background:linear-gradient(180deg,#f0d998,#d8b45c);color:#1b1408;font:700 14px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;cursor:pointer;text-decoration:none;text-align:center}
 .btn:hover{filter:brightness(1.07)}
 .btn:active{transform:translateY(1px)}
 .btn:disabled{opacity:.6;cursor:wait}
@@ -314,7 +314,7 @@ textarea{min-height:86px;resize:vertical}
   function showError(msg){
     banner.className='banner err'; banner.style.display='block'; banner.textContent=msg;
     if(afterSend) afterSend.classList.add('hide');
-    if(banner.scrollIntoView){ try{ banner.scrollIntoView({block:'nearest',behavior:'smooth'}); }catch(e){} }
+    if(banner.scrollIntoView){ try{ banner.scrollIntoView({block:'nearest',behavior:'auto'}); }catch(e){} }
   }
   form.addEventListener('submit', function(e){
     e.preventDefault();
