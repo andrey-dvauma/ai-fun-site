@@ -1,3 +1,6 @@
+# robots.txt — АССИСТЕНТ, личный ассистент на постоянной основе
+# https://www.xn--80a.fun/
 User-agent: *
 Allow: /
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&yclid&ysclid /
 Sitemap: https://www.xn--80a.fun/sitemap.xml
