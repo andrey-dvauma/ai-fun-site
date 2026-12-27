@@ -1,0 +1,196 @@
+
+.top-phone:hover{color:#f2d59f}
+.phone-ico{width:clamp(19px,1.55vw,26px);height:clamp(19px,1.55vw,26px);stroke-width:1.6}
+@media (max-width:860px){
+  .top-phone{font-size:clamp(12.5px,1.9vh,16px);font-weight:600;letter-spacing:.008em;gap:5px;line-height:1.15}
+  .phone-ico{width:clamp(13px,1.8vh,15px);height:clamp(13px,1.8vh,15px)}
+}
+
+
+/* ================= 26.12.2026 17:00: максимум крупный текст услуг — заполняем пустое место ================= */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px){
+  .more{display:none}
+  .services{column-gap:clamp(22px,2.7vw,42px)}
+  .service{padding:clamp(6px,.9vh,10px) 0;gap:clamp(5px,.65vh,8px)}
+  .ico{width:clamp(30px,4.4vh,38px);height:clamp(30px,4.4vh,38px)}
+  .service h3{font-size:clamp(13px,1.12vw,15.5px);line-height:1.2;letter-spacing:.025em;margin-bottom:clamp(2px,.35vh,4px)}
+  .service p{font-size:clamp(12px,1vw,14px);line-height:1.36}
+  .price{font-size:clamp(26px,2.1vw,32px);margin-bottom:clamp(8px,1.35vh,12px)}
+  .trust{font-size:clamp(10.5px,.9vw,12px)}
+  .legalbar{font-size:clamp(9.8px,.8vw,11px);margin-top:clamp(6px,1.1vh,9px)}
+}
+@media (min-width:1340px) and (max-width:1600px) and (min-height:661px){
+  .service{padding:clamp(8px,1.1vh,13px) 0;gap:clamp(5px,.6vh,8px)}
+  .ico{width:clamp(32px,4.3vh,42px);height:clamp(32px,4.3vh,42px)}
+  .service h3{font-size:clamp(12.5px,.98vw,15px);line-height:1.2;letter-spacing:.018em}
+  .service p{font-size:clamp(11.8px,.93vw,14px);line-height:1.34}
+  .more{font-size:clamp(11px,.8vw,13px)}
+  .price{font-size:clamp(26px,2vw,33px)}
+  .trust{font-size:clamp(11.5px,.88vw,13.5px)}
+  .legalbar{font-size:clamp(10px,.76vw,11px)}
+}
+
+
+/* 26.12.2026: на невысоких 2-колоночных ноутбуках чуть компактнее иконки/отступы — текст услуг остаётся крупным, прокрутки нет */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px) and (max-height:740px){
+  .ico{width:clamp(27px,4vh,33px);height:clamp(27px,4vh,33px)}
+  .service{padding:clamp(5px,.72vh,8px) 0;gap:clamp(4px,.55vh,6px)}
+}
+@media (min-width:861px) and (max-width:1100px) and (min-height:661px) and (max-height:780px){
+  .ico{width:clamp(27px,3.8vh,32px);height:clamp(27px,3.8vh,32px)}
+  .service{padding:clamp(5px,.75vh,8px) 0;gap:clamp(4px,.55vh,6px)}
+}
+
+
+/* 26.12.2026: для переводов на 2-колоночных ноутбуках — чуть компактнее (русский остаётся максимально крупным) */
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px){
+  html:not([lang="ru"]) .service h3{font-size:clamp(11.4px,.93vw,12.8px);line-height:1.2;letter-spacing:.02em}
+  html:not([lang="ru"]) .service p{font-size:clamp(10.5px,.84vw,11.8px);line-height:1.34}
+  html:not([lang="ru"]) .ico{width:clamp(24px,3.5vh,30px);height:clamp(24px,3.5vh,30px)}
+  html:not([lang="ru"]) .service{padding:clamp(4.5px,.72vh,8px) 0;gap:clamp(3px,.5vh,5px)}
+}
+@media (min-width:861px) and (max-width:1339px) and (min-height:661px) and (max-height:740px){
+  html:not([lang="ru"]) .ico{width:clamp(23px,3.3vh,27px);height:clamp(23px,3.3vh,27px)}
+  html:not([lang="ru"]) .service{padding:clamp(4px,.62vh,6px) 0;gap:3px}
+}
+@media (min-width:861px) and (max-width:1100px) and (min-height:661px) and (max-height:780px){
+  html:not([lang="ru"]) .ico{width:clamp(23px,3.3vh,27px);height:clamp(23px,3.3vh,27px)}
+  html:not([lang="ru"]) .service{padding:clamp(4px,.64vh,7px) 0;gap:3.5px}
+}
+
+
+/* ================= 26.12.2026 17:25: убрана золотая полоса под шапкой ================= */
+.topbar{border-bottom:0}
+.topbar::after{display:none}
+.mobile-tabs{border-bottom:0}
+
+
+/* ================= 26.12.2026 17:30: цитаты убраны — весь текст максимально крупный, пустоты заполнены ================= */
+@media (min-width:1340px) and (min-height:661px){
+  .service{padding:clamp(9px,1.35vh,16px) 0;gap:clamp(6px,.75vh,10px)}
+  .ico{width:clamp(38px,5.2vh,54px);height:clamp(38px,5.2vh,54px)}
+  .service h3{font-size:clamp(14px,1.15vw,22px);line-height:1.2;letter-spacing:.015em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(13px,1.05vw,20px);line-height:1.38}
+  .more{font-size:clamp(12px,.95vw,16px)}
+  .price{font-size:clamp(30px,2.2vw,42px)}
+  .trust{font-size:clamp(12.2px,.95vw,16px);letter-spacing:.075em}
+  .legalbar{font-size:clamp(10.5px,.82vw,13.5px)}
+}
+@media (min-width:1680px) and (min-height:661px){
+  .service{padding:clamp(11px,1.55vh,18px) 0;gap:clamp(7px,.85vh,11px)}
+  .ico{width:clamp(44px,5.8vh,62px);height:clamp(44px,5.8vh,62px)}
+  .service h3{font-size:clamp(20px,1.28vw,24px);line-height:1.2;letter-spacing:.012em;margin-bottom:clamp(3px,.5vh,7px)}
+  .service p{font-size:clamp(17px,1.16vw,22px);line-height:1.38}
+  .more{font-size:clamp(14px,1vw,18px)}
+  .price{font-size:clamp(36px,2.45vw,46px)}
+  .trust{font-size:clamp(14px,1vw,17px)}
+  .legalbar{font-size:clamp(11.5px,.86vw,14px)}
+}
+
+
+/* 26.12.2026: 1680+ на высотах 661–999 (реальные окна 1920×950 с панелями браузера) — чуть меньше пик, но всё ещё максимум без прокрутки */
+@media (min-width:1680px) and (min-height:661px) and (max-height:999px){
+  .service{padding:clamp(9px,1.25vh,14px) 0;gap:clamp(6px,.65vh,8px)}
+  .ico{width:clamp(40px,5.2vh,54px);height:clamp(40px,5.2vh,54px)}
+  .service h3{font-size:clamp(19px,1.17vw,22px);line-height:1.2;letter-spacing:.012em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(16px,1.05vw,20px);line-height:1.38}
+  .more{font-size:15px}
+  .price{font-size:clamp(32px,2.2vw,42px)}
+  .trust{font-size:15.5px}
+  .legalbar{font-size:13px}
+}
+
+
+/* 26.12.2026: заголовки услуг ограничены шириной колонки (без наездов), а описания/иконки/низ — максимально крупные */
+@media (min-width:1340px) and (max-width:1679px) and (min-height:661px){
+  .service{padding:clamp(9px,1.35vh,16px) 0;gap:clamp(6px,.75vh,10px)}
+  .ico{width:clamp(40px,5.4vh,54px);height:clamp(40px,5.4vh,54px)}
+  .service h3{font-size:clamp(11.5px,.84vw,16px);line-height:1.2;letter-spacing:.015em;margin-bottom:clamp(3px,.45vh,6px)}
+  .service p{font-size:clamp(14px,1.13vw,20px);line-height:1.38}
+}
+@media (min-width:1680px) and (min-height:661px){
+  .service h3{font-size:16px;line-height:1.2;letter-spacing:.012em}
+}
+
+
+/* 26.12.2026: переводы на широких экранах — чуть компактнее, чтобы длинные строки помещались; русский — максимально крупный */
+@media (min-width:1340px) and (min-height:661px){
+  html:not([lang="ru"]) .service p{font-size:clamp(12.5px,.98vw,18px);line-height:1.36}
+  html:not([lang="ru"]) .ico{width:clamp(36px,4.9vh,52px);height:clamp(36px,4.9vh,52px)}
+  html:not([lang="ru"]) .service{padding:clamp(7px,1.05vh,14px) 0;gap:clamp(5px,.6vh,8px)}
+}
+@media (min-width:1680px) and (min-height:1000px){
+  html:not([lang="ru"]) .service p{font-size:20px;line-height:1.36}
+  html:not([lang="ru"]) .ico{width:56px;height:56px}
+  html:not([lang="ru"]) .service{padding:13px 0;gap:8px}
+}
+
+
+/* 26.12.2026: переводы 1680+ — размер по ширине, чтобы DE/FR помещались и на 1680×1050 */
+@media (min-width:1680px) and (min-height:1000px){
+  html:not([lang="ru"]) .service p{font-size:clamp(16px,1vw,19px);line-height:1.36}
+  html:not([lang="ru"]) .ico{width:clamp(42px,5vh,54px);height:clamp(42px,5vh,54px)}
+  html:not([lang="ru"]) .service{padding:clamp(9px,1.1vh,13px) 0;gap:clamp(6px,.6vh,8px)}
+}
+
+
+/* ================= 26.12.2026 17:50: широкие, но низкие окна (масштаб 150% / 1268×526) — 5 колонок × 2 ряда, крупный текст ================= */
+@media (min-width:1150px) and (max-width:1339px) and (max-height:660px){
+  .services{grid-template-columns:repeat(5,1fr);column-gap:clamp(8px,1vw,14px)}
+  .service{padding:clamp(4px,.85vh,8px) 0;gap:clamp(3px,.6vh,6px)}
+  .ico{width:clamp(24px,4.8vh,32px);height:clamp(24px,4.8vh,32px)}
+  .service h3{font-size:clamp(9.8px,.86vw,11.5px);line-height:1.18;letter-spacing:.01em;margin-bottom:2px}
+  .service p{font-size:clamp(10.8px,.95vw,12.5px);line-height:1.32}
+  .more,.manifest{display:none}
+}
+
+
+/* 26.12.2026: короткие широкие окна (526px) — поджимаем низ на пару пикселей и даём запас переводам */
+@media (min-width:1150px) and (max-width:1339px) and (max-height:660px){
+  html:not([lang="ru"]) .service p{font-size:clamp(10px,.82vw,11.2px);line-height:1.28}
+  html:not([lang="ru"]) .ico{width:clamp(22px,4.2vh,28px);height:clamp(22px,4.2vh,28px)}
+  html:not([lang="ru"]) .service{padding:clamp(3px,.65vh,6px) 0;gap:clamp(2.5px,.45vh,4px)}
+  html:not([lang="ru"]) .service h3{font-size:clamp(9.4px,.8vw,10.8px);line-height:1.16}
+}
+@media (min-width:1150px) and (max-width:1339px) and (max-height:560px){
+  .price{margin-bottom:2px}
+  .legalbar{margin-top:2px}
+  .panel-inner{padding-bottom:4px}
+  html:not([lang="ru"]) .service{padding:2.5px 0;gap:2.5px}
+  html:not([lang="ru"]) .ico{width:22px;height:22px}
+}
+
+
+/* 26.12.2026: короткие широкие окна — снимаем старый min-height:480px у .split, иначе панель ниже шапки не влезает в 526px */
+@media (min-width:1150px) and (max-width:1339px) and (max-height:660px){
+  .split{min-height:0}
+}
+
+
+/* ================= 26.12.2026 18:10: телефон в шапке меньше и спокойнее (не бросается в глаза) ================= */
+.top-phone{font-size:clamp(19px,1.65vw,28px);gap:clamp(7px,.65vw,10px)}
+.phone-ico{width:clamp(17px,1.28vw,22px);height:clamp(17px,1.28vw,22px);stroke-width:1.65}
+@media (max-width:860px){
+  .top-phone{font-size:clamp(11.5px,1.7vh,14px);gap:4px}
+  .phone-ico{width:clamp(12px,1.55vh,14px);height:clamp(12px,1.55vh,14px)}
+}
+
+/* ================= 27.12.2026: единый сайт — только «Ассистент личный на постоянной основе» ================= */
+.split{grid-template-columns:1fr}
+.split::after,.center-gem{display:none}
+.left{width:100%}
+.mobile-tabs{display:none!important}
+
+/* Заголовок «ЛИЧНЫЙ НА ПОСТОЯННОЙ ОСНОВЕ» — по центру под брендом «АССИСТЕНТ» */
+.left .title-main{font-size:clamp(2rem,3.05vw,3.45rem);line-height:1.04;letter-spacing:.012em;white-space:normal;text-wrap:balance}
+.tagline{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(17px,1.62vw,30px);line-height:1.32;letter-spacing:.004em;color:#3b2d18;text-align:center;max-width:64em;margin:clamp(10px,1.6vh,18px) auto 0}
+
+/* Полноширинная раскладка: 5×2 на десктопе, 2×5 на телефоне */
+@media (min-width:861px) and (max-width:1339px){
+  .services{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:clamp(16px,2vw,30px)}
+}
+@media (max-width:860px){
+  .left .title-main{font-size:clamp(1.28rem,5.35vw,1.95rem);line-height:1.06;letter-spacing:.008em}
+  .tagline{font-size:clamp(13px,3.55vw,17px);line-height:1.35;margin-top:6px;max-width:100%}
+  .panel-inner{padding-top:clamp(6px,1.5vh,13px)}
+}

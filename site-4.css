@@ -1,0 +1,241 @@
+
+@media (max-width:1700px) and (min-width:861px){
+  .msgr{width:36px;height:36px;padding:0;border-radius:50%;gap:0}
+  .msgr .mlabel{display:none}
+  .msgr .mico-text{font-size:7.8px}
+  .right-zone{gap:7px}
+}
+@media (min-width:1701px){
+  .right-zone{flex-direction:column;align-items:flex-end;gap:5px}
+  .lang-widget{order:2}
+}
+@media (max-width:1000px) and (min-width:861px){
+  .msgr{width:32px;height:32px}
+  .msgr .mico{width:13px;height:13px}
+  .msgr .mico-text{font-size:7px}
+  .lang-btn{height:32px;padding:0 8px;font-size:10px;gap:5px}
+  .lang-btn svg{width:13px;height:13px}
+  .right-zone{gap:6px}
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width:860px){
+  .topbar{height:108px;flex:0 0 108px;display:block;padding:0;position:relative;top:auto;z-index:40}
+  .top-left{position:absolute;left:14px;bottom:11px;display:flex;align-items:center;gap:0;justify-self:auto}
+  [dir="rtl"] .top-left{left:auto;right:14px}
+  .status{display:none}
+  .brand{position:absolute;left:50%;top:11px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;justify-self:auto;grid-column:auto}
+  .brand-logo-wrap{width:clamp(38px,10.5vw,46px);height:clamp(38px,10.5vw,46px)}
+  .brand-name{display:block;font-size:clamp(21px,5.5vw,27px);letter-spacing:.14em}
+  .top-phone{display:inline-flex;font-size:clamp(12.5px,3.45vw,15px);gap:5px;letter-spacing:.005em}
+  .phone-ico{width:14px;height:14px}
+  .right-zone{display:contents}
+  .messengers{position:absolute;right:14px;bottom:11px;display:flex;align-items:center;gap:6px}
+  [dir="rtl"] .messengers{right:auto;left:14px}
+  .msgr{width:34px;height:34px;padding:0;border-radius:50%;gap:0}
+  .msgr .mlabel{display:none}
+  .msgr .mico{width:14px;height:14px}
+  .msgr .mico-text{font-size:7.1px;height:14px;line-height:14px}
+  .lang-widget{position:absolute;right:14px;top:16px;flex:none}
+  [dir="rtl"] .lang-widget{right:auto;left:14px}
+  .lang-btn{height:30px;padding:0 8px;font-size:8.5px;letter-spacing:.06em;gap:4px}
+  .lang-btn svg{width:12px;height:12px}
+  .lang-btn svg.chev{width:7px;height:7px}
+  .lang-menu{right:0;left:auto;top:calc(100% + 8px);min-width:218px}
+  [dir="rtl"] .lang-menu{left:0;right:auto}
+  .mobile-tabs{position:relative;top:auto}
+  .panel-inner{min-height:calc(100vh - 108px - 49px);min-height:calc(100dvh - 108px - 49px);padding:14px 18px 11px}
+  .title-main{font-size:clamp(1.72rem,7.9vw,2.3rem);line-height:.99}
+  .right .title-main{font-size:clamp(1.72rem,7.9vw,2.3rem);line-height:1.01}
+  .lead{font-size:clamp(12px,3.4vw,14px);line-height:1.48;margin-top:9px}
+  .right .lead{font-size:clamp(11.6px,3.3vw,13.5px)}
+  .services{margin-top:11px}
+  .right .services{margin-top:11px}
+  .service{gap:10px;padding:7px 0;align-items:center}
+  .ico{width:31px;height:31px;margin-top:0}
+  .service h3{font-size:clamp(10.5px,2.95vw,12.5px);letter-spacing:.06em;margin-bottom:2px}
+  .right .service h3{letter-spacing:.05em}
+  .service p{font-size:clamp(10.2px,2.9vw,12px);line-height:1.38}
+  .right .service p{font-size:clamp(10px,2.82vw,11.6px)}
+  .more{font-size:clamp(8.6px,2.35vw,10px);letter-spacing:.055em;line-height:1.45;margin-top:8px;padding-left:9px}
+  .manifest{display:none}
+  .bottom{padding-top:10px;margin-top:auto}
+  .bottom::before{width:38px;margin-bottom:7px}
+  .price{font-size:clamp(19px,5.3vw,24px);margin-bottom:8px}
+  .trust{font-size:clamp(8px,2.2vw,9.5px);letter-spacing:.06em;margin-top:0}
+  .trust span+span::before{margin:0 .5em}
+  .legalbar{font-size:clamp(7px,1.9vw,8.5px);letter-spacing:.02em;margin-top:6px;gap:8px}
+  .actions{display:none}
+}
+@media (max-width:380px){
+  .title-main,.right .title-main{font-size:clamp(1.58rem,7.7vw,2rem)}
+  .brand-logo-wrap{width:36px;height:36px}
+  .brand-name{font-size:20px;letter-spacing:.11em}
+  .messengers{gap:5px}
+  .msgr{width:32px;height:32px}
+  .top-phone{font-size:12.5px}
+  .service p{font-size:9.9px}
+  .right .service p{font-size:9.7px}
+  .lead{font-size:11.6px}
+  .trust{font-size:7.6px;letter-spacing:.04em}
+}
+
+
+/* ===== 26.12.2026 final: balanced vertical rhythm + bigger readable text + messengers far right ===== */
+@media (min-width:861px){
+  .panel-inner{justify-content:space-between}
+  .services{margin-top:0}
+  .more{margin-top:0}
+  .manifest{margin-top:0}
+  .bottom{margin-top:0;padding-top:0}
+  .lead{font-size:clamp(14.5px,1.1vw,18.5px);line-height:1.55;margin-top:clamp(13px,2.1vh,22px);max-width:35em}
+  .services{column-gap:clamp(20px,2.4vw,38px)}
+  .service{gap:clamp(11px,1vw,15px);padding:clamp(9px,1.45vh,16px) 0}
+  .ico{width:clamp(36px,4.2vh,46px);height:clamp(36px,4.2vh,46px)}
+  .service h3{font-size:clamp(12.3px,.98vw,15px);letter-spacing:.085em;margin-bottom:4px}
+  .service p{font-size:clamp(12px,.92vw,14.5px);line-height:1.46}
+  .more{font-size:clamp(10.2px,.8vw,12.5px);padding-left:13px;line-height:1.5;letter-spacing:.1em}
+  .manifest{padding-top:clamp(14px,2.3vh,24px)}
+  .manifest p{font-size:clamp(21px,1.9vw,32px);line-height:1.27}
+  .manifest small{font-size:clamp(9.5px,.76vw,11.5px);margin-top:clamp(8px,1.2vh,12px);letter-spacing:.18em}
+  .bottom::before{margin-bottom:clamp(11px,1.7vh,17px)}
+  .price{font-size:clamp(21px,1.7vw,29px);margin-bottom:clamp(10px,1.6vh,15px)}
+  .trust{font-size:clamp(10px,.82vw,12.5px);letter-spacing:.115em}
+  .legalbar{font-size:clamp(9px,.7vw,10.5px);margin-top:clamp(9px,1.4vh,12px)}
+}
+@media (max-height:940px) and (min-width:861px){
+  .manifest{display:none}
+}
+@media (max-width:860px){
+  .panel-inner{min-height:calc(100vh - 108px - 49px);min-height:calc(100dvh - 108px - 49px);justify-content:space-between;padding:14px 18px 11px}
+  .services,.right .services{margin-top:0}
+  .more{margin-top:0}
+  .bottom{margin-top:0;padding-top:0}
+  .lead{font-size:clamp(12.5px,3.55vw,14.5px);line-height:1.48;margin-top:9px}
+  .right .lead{font-size:clamp(12px,3.4vw,14px)}
+  .service{gap:10px;padding:7px 0}
+  .ico{width:32px;height:32px}
+  .service h3{font-size:clamp(11px,3.05vw,13px);letter-spacing:.055em;margin-bottom:2px}
+  .service p{font-size:clamp(10.7px,3vw,12.5px);line-height:1.38}
+  .right .service p{font-size:clamp(10.4px,2.9vw,12.1px)}
+  .more{font-size:clamp(9.2px,2.5vw,10.5px);letter-spacing:.05em;line-height:1.45;padding-left:9px}
+  .price{font-size:clamp(20px,5.5vw,25px);margin-bottom:8px}
+  .trust{font-size:clamp(8.7px,2.35vw,10px);letter-spacing:.05em}
+  .legalbar{font-size:clamp(7.6px,2.05vw,9px);letter-spacing:.02em;margin-top:6px}
+  .bottom::before{width:38px;margin-bottom:7px}
+}
+@media (max-width:380px){
+  .lead{font-size:12px}
+  .right .lead{font-size:11.6px}
+  .service h3{font-size:10.5px}
+  .service p,.right .service p{font-size:10px}
+  .more{font-size:8.8px}
+  .price{font-size:19px}
+  .trust{font-size:8px;letter-spacing:.035em}
+  .legalbar{font-size:7px}
+  .ico{width:30px;height:30px}
+}
+
+
+/* 26.12.2026: «ЛИЧНЫЙ» ближе к центральному «АССИСТЕНТ» — правый край заголовка у центральной оси (в RTL зеркально) */
+@media (min-width:861px){
+  .left .title,.right .title{text-align:center}
+}
+@media (max-width:860px){
+  .left .title,.right .title{text-align:center}
+}
+
+/* 26.12.2026: фирменные логотипы MAX и IMO (заливка currentColor) */
+.msgr .mico.mico-fill{fill:currentColor;stroke:none;width:17px;height:17px}
+@media (max-width:1000px) and (min-width:861px){.msgr .mico.mico-fill{width:15px;height:15px}}
+@media (max-width:860px){.msgr .mico.mico-fill{width:16px;height:16px}}
+
+
+/* ================= 26.12.2026 14:50: весь текст под заголовками — по центру своих половин ================= */
+.intro{text-align:center}
+.lead{text-align:center;margin-left:auto;margin-right:auto}
+.services{column-gap:clamp(24px,3vw,48px)}
+.service{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:clamp(6px,.65vw,9px);padding:clamp(8px,1.15vh,13px) 0}
+.service>div{text-align:center;max-width:100%}
+.ico{margin-top:0}
+.service h3{margin-left:auto;margin-right:auto}
+.more{text-align:center;border-left:0;border-right:0;padding-left:0;padding-right:0;letter-spacing:.09em}
+.right .more{border-right:0}
+.manifest{display:block;text-align:center;max-width:34em;margin-left:auto;margin-right:auto;border-top:0;padding-top:0}
+.manifest::before{content:"";display:block;width:46px;height:1px;margin:0 auto clamp(11px,1.9vh,17px);background:linear-gradient(90deg,rgba(150,112,58,0),rgba(150,112,58,.78),rgba(150,112,58,0))}
+.right .manifest::before{background:linear-gradient(90deg,rgba(216,183,122,0),rgba(216,183,122,.85),rgba(216,183,122,0))}
+.manifest .qm{display:block;margin:0 auto 2px;font-size:clamp(30px,2.7vw,44px);line-height:.62;opacity:.5}
+.right .manifest .qm{color:#d8b77a}
+.manifest p{text-align:center}
+.manifest small{text-align:center}
+.bottom{text-align:center}
+.bottom::before{margin-left:auto;margin-right:auto;background:linear-gradient(90deg,rgba(150,112,58,0),rgba(150,112,58,.78),rgba(150,112,58,0))}
+.right .bottom::before{background:linear-gradient(90deg,rgba(216,183,122,0),rgba(216,183,122,.85),rgba(216,183,122,0))}
+.price-row{text-align:center}
+.price{text-align:center}
+.trust{justify-content:center;text-align:center}
+.legalbar{justify-content:center;text-align:center;gap:clamp(10px,1vw,16px);flex-wrap:wrap}
+
+@media (max-width:860px){
+  .lead{margin-top:9px}
+  .services{column-gap:0}
+  .service{flex-direction:column;align-items:center;gap:3px;padding:4px 0;text-align:center}
+  .ico{width:26px;height:26px}
+  .service h3{font-size:clamp(10.5px,2.95vw,12.5px);margin-bottom:1px}
+  .service p,.right .service p{font-size:clamp(10px,2.85vw,12px);line-height:1.35}
+  .more{margin-top:0;font-size:clamp(9px,2.45vw,10.5px);padding-left:0;padding-right:0}
+  .bottom{padding-top:0}
+  .price{margin-bottom:7px}
+  .trust{gap:0}
+  .legalbar{gap:10px}
+  .manifest{display:none}
+}
+@media (max-width:380px){
+  .service{gap:2px;padding:3px 0}
+  .ico{width:24px;height:24px}
+  .service h3{font-size:10.4px}
+  .service p,.right .service p{font-size:9.9px}
+  .more{font-size:8.8px}
+  .lead{font-size:11.8px}
+}
+
+
+/* 26.12.2026: на невысоких десктопах манифест скрыт — центрированный контент должен помещаться */
+@media (max-height:940px) and (min-width:861px){ .manifest{display:none} }
+
+
+/* ================= 26.12.2026 15:05: 10 услуг в каждом разделе; 5 столбиков на широких экранах ================= */
+@media (min-width:1340px){
+  .services{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:clamp(8px,.9vw,20px);row-gap:0}
+  .service{padding:clamp(7px,1vh,12px) 0;gap:clamp(4px,.55vw,8px)}
+  .ico{width:clamp(30px,3.1vh,40px);height:clamp(30px,3.1vh,40px)}
+  .service h3{font-size:clamp(9.9px,.7vw,13.2px);letter-spacing:.022em;line-height:1.22;margin-bottom:3px}
+  .service p{font-size:clamp(9.8px,.65vw,12.6px);line-height:1.38}
+  .more{font-size:clamp(9.6px,.72vw,11.5px);letter-spacing:.075em}
+}
+@media (min-width:861px) and (max-width:1339px){
+  .services{grid-template-columns:1fr 1fr;column-gap:clamp(18px,2.4vw,36px);row-gap:0}
+  .service{padding:clamp(5px,.8vh,8px) 0;gap:4px}
+  .ico{width:clamp(26px,3.6vh,32px);height:clamp(26px,3.6vh,32px)}
+  .service h3{font-size:clamp(11px,.95vw,13px);letter-spacing:.06em;line-height:1.22;margin-bottom:2px}
+  .service p{font-size:clamp(10.4px,.9vw,12.2px);line-height:1.36}
+  .more{font-size:clamp(9px,.72vw,10.5px);margin-top:6px}
+}
+@media (max-width:860px){
+  .services{grid-template-columns:1fr 1fr;column-gap:10px;row-gap:0}
+  .service{flex-direction:column;align-items:center;gap:3px;padding:3px 0}
+  .ico{width:25px;height:25px}
+  .service h3{font-size:clamp(9.8px,2.75vw,11.5px);letter-spacing:.035em;line-height:1.2;margin-bottom:1px}
+  .service p,.right .service p{font-size:clamp(9.4px,2.6vw,10.8px);line-height:1.32}
+  .more{margin-top:0;font-size:clamp(8.6px,2.35vw,10px);letter-spacing:.04em}
+  .bottom{padding-top:0}
+  .legalbar{gap:8px}
+}
+@media (max-width:380px){
+  .service{gap:2px;padding:2px 0}
+  .ico{width:22px;height:22px}
+  .service h3{font-size:9.4px;letter-spacing:.015em}
+  .service p,.right .service p{font-size:9px;line-height:1.28}
+  .more{font-size:8.2px}
+  .lead{font-size:11.8px}
+}
