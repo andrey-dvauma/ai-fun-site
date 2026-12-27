@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="afun-version" content="20261227-1">
 <title>АССИСТЕНТ — личный ассистент и ассистент по недвижимости</title>
 <meta name="description" content="АССИСТЕНТ ЛИЧНЫЙ — дела, документы, встречи, поездки и семейные заботы. АССИСТЕНТ ПО НЕДВИЖИМОСТИ — подбор объектов, умный поиск, анализ цен, сравнение сценариев, земля и жильё, проверка документов, подрядчики и сопровождение до ключей. Один ответственный, конфиденциально, удалённо. Цена договорная.">
 <meta name="keywords" content="личный ассистент, ассистент руководителя, помощник по недвижимости, ассистент по недвижимости, подбор объектов, умный поиск, анализ цен, сравнение сценариев, земля и участки, подбор жилья, проверка документов, подрядчики, сопровождение до ключей">
@@ -1405,5 +1409,19 @@ body{top:0!important}
 </script>
 <script src="/script-1.js?v=20261226"></script>
 <script src="/metrika-goals.js?v=20261226"></script>
+
+
+<!-- 27.12.2026: Service Worker — при F5 всегда свежая страница мимо кэша (Яндекс.Браузер и др.) -->
+<script>
+(function(){
+  if (!('serviceWorker' in navigator)) return;
+  window.addEventListener('load', function(){
+    navigator.serviceWorker.register('/sw.js', {scope: '/', updateViaCache: 'none'}).then(function(reg){
+      try { reg.update(); } catch(e) {}
+    }).catch(function(){});
+  });
+})();
+</script>
+
 </body>
 </html>
