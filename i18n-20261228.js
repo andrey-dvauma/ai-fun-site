@@ -1,4 +1,4 @@
-/* АССИСТЕНТ — переводы главной (27.12.2026): бренд АССИСТЕНТ, услуги и интерфейс. */
+/* АУДИТОР — переводы главной (27.12.2026): бренд АУДИТОР, услуги и интерфейс. */
 /* Русский — оригинал в HTML; остальные — словарь по русским строкам. */
 window.AFUN_LANGS=[["ru", "RU", "Русский"], ["en", "EN", "English"], ["de", "DE", "Deutsch"], ["fr", "FR", "Français"], ["es", "ES", "Español"], ["it", "IT", "Italiano"], ["pt", "PT", "Português"], ["tr", "TR", "Türkçe"], ["zh-CN", "ZH", "中文"], ["ar", "AR", "العربية"]];
 window.AFUN_I18N = {
@@ -53,7 +53,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "New acquaintance check",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Public profile, reputation and red flags of a new person in your life",
   "Аудит выбора": "Choice check",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Compare options, facts, risks and questions before deciding"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Compare options, facts, risks and questions before deciding",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "FACTS FIRST — THEN DECISIONS!"
  },
  "de": {
   "Отвечаю обычно в течение часа": "Ich antworte in der Regel innerhalb einer Stunde",
@@ -106,7 +107,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Prüfung neuer Bekanntschaften",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Öffentliches Profil, Ruf und Warnsignale einer neuen Person in Ihrem Leben",
   "Аудит выбора": "Prüfung der Optionen",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Optionen, Fakten, Risiken und Fragen vor der Entscheidung vergleichen"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Optionen, Fakten, Risiken und Fragen vor der Entscheidung vergleichen",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "ERST DIE FAKTEN — DANN DIE ENTSCHEIDUNG!"
  },
  "fr": {
   "Отвечаю обычно в течение часа": "Je réponds généralement en moins d’une heure",
@@ -159,7 +161,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Audit d'une nouvelle connaissance",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Profil public, réputation et signaux d'alerte d'une nouvelle personne dans votre vie",
   "Аудит выбора": "Audit du choix",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparer options, faits, risques et questions avant de décider"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparer options, faits, risques et questions avant de décider",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "D'ABORD LES FAITS — ENSUITE LA DÉCISION !"
  },
  "es": {
   "Отвечаю обычно в течение часа": "Suelo responder en menos de una hora",
@@ -212,7 +215,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Auditoría de nuevos conocidos",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Perfil público, reputación y señales de alerta de una nueva persona en su vida",
   "Аудит выбора": "Auditoría de opciones",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opciones, hechos, riesgos y preguntas antes de decidir"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opciones, hechos, riesgos y preguntas antes de decidir",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "PRIMERO LOS HECHOS — DESPUÉS LA DECISIÓN."
  },
  "it": {
   "Отвечаю обычно в течение часа": "Di solito rispondo entro un’ora",
@@ -265,7 +269,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Audit di una nuova conoscenza",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Profilo pubblico, reputazione e segnali d'allarme di una nuova persona nella tua vita",
   "Аудит выбора": "Audit delle opzioni",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Confrontare opzioni, fatti, rischi e domande prima di decidere"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Confrontare opzioni, fatti, rischi e domande prima di decidere",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "PRIMA I FATTI — POI LA DECISIONE!"
  },
  "pt": {
   "Отвечаю обычно в течение часа": "Costumo responder em até uma hora",
@@ -318,7 +323,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Auditoria de novo conhecido",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Perfil público, reputação e sinais de alerta de uma nova pessoa na sua vida",
   "Аудит выбора": "Auditoria de opções",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opções, factos, riscos e perguntas antes de decidir"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opções, factos, riscos e perguntas antes de decidir",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "PRIMEIRO OS FACTOS — DEPOIS A DECISÃO!"
  },
  "tr": {
   "Отвечаю обычно в течение часа": "Genellikle bir saat içinde yanıtlarım",
@@ -371,7 +377,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "Yeni tanışma denetimi",
   "Публичный профиль, репутация и «красные флаги» нового человека": "Yeni bir kişinin herkese açık profili, itibarı ve kırmızı bayrakları",
   "Аудит выбора": "Seçenek denetimi",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "Karar öncesi seçenekleri, gerçekleri, riskleri ve soruları karşılaştırma"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Karar öncesi seçenekleri, gerçekleri, riskleri ve soruları karşılaştırma",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "ÖNCE GERÇEKER — SONRA KARAR!"
  },
  "zh-CN": {
   "Отвечаю обычно в течение часа": "通常一小时内回复",
@@ -424,7 +431,8 @@ window.AFUN_I18N = {
   "Аудит знакомства": "新相识审核",
   "Публичный профиль, репутация и «красные флаги» нового человека": "新认识之人的公开资料、口碑与危险信号",
   "Аудит выбора": "选择审核",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "决定前比较选项、事实、风险与需要问的问题"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "决定前比较选项、事实、风险与需要问的问题",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "先核实事实——再做决定！"
  },
  "ar": {
   "Отвечаю обычно в течение часа": "أرد عادةً خلال ساعة",
@@ -477,80 +485,81 @@ window.AFUN_I18N = {
   "Аудит знакомства": "تدقيق التعارف",
   "Публичный профиль, репутация и «красные флаги» нового человека": "الملف العام والسمعة وعلامات التحذير لشخص تعرفت عليه حديثًا",
   "Аудит выбора": "تدقيق الاختيار",
-  "Сравнение вариантов, факты, риски и вопросы перед решением": "مقارنة الخيارات والحقائق والمخاطر والأسئلة قبل القرار"
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "مقارنة الخيارات والحقائق والمخاطر والأسئلة قبل القرار",
+  "СНАЧАЛА ФАКТЫ — ПОТОМ РЕШЕНИЕ!": "الحقائق أولًا — ثم القرار!"
  }
 };
 
 window.AFUN_META = {
  "ru": {
-  "title": "Аудит информации — проверка фактов, людей и компаний | АССИСТЕНТ",
+  "title": "Аудит информации — проверка фактов, людей и компаний | АУДИТОР",
   "description": "Аудит информации по открытым источникам: проверка продавца, работодателя, жилья, специалиста, инвестиций и фактов до решения. Отчёт с источниками, рисками и выводами. Конфиденциально.",
   "og_locale": "ru_RU",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — аудит информации"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — аудит информации"
  },
  "en": {
-  "title": "Information Audit — Verify Facts, People and Companies | АССИСТЕНТ",
+  "title": "Information Audit — Verify Facts, People and Companies | АУДИТОР",
   "description": "Information audit using open sources: check a seller, employer, property, specialist, investment or facts before you decide. A report with sources and risks. Confidential.",
   "og_locale": "en_US",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — information audit"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — information audit"
  },
  "de": {
-  "title": "Informationsaudit — Fakten, Personen und Firmen prüfen | АССИСТЕНТ",
+  "title": "Informationsaudit — Fakten, Personen und Firmen prüfen | АУДИТОР",
   "description": "Informationsaudit anhand offener Quellen: Verkäufer, Arbeitgeber, Immobilie, Fachleute, Investitionen oder Fakten vor Ihrer Entscheidung prüfen. Bericht mit Quellen und Risiken. Vertraulich.",
   "og_locale": "de_DE",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — Informationsaudit"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — Informationsaudit"
  },
  "fr": {
-  "title": "Audit de l'information — vérifier faits, personnes et entreprises | АССИСТЕНТ",
+  "title": "Audit de l'information — vérifier faits, personnes et entreprises | АУДИТОР",
   "description": "Audit de l'information à partir de sources ouvertes : vérifier un vendeur, un employeur, un logement, un spécialiste, un investissement ou des faits avant de décider. Rapport avec sources et risques. Confidentiel.",
   "og_locale": "fr_FR",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — audit de l'information"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — audit de l'information"
  },
  "es": {
-  "title": "Auditoría de información — verificar hechos, personas y empresas | АССИСТЕНТ",
+  "title": "Auditoría de información — verificar hechos, personas y empresas | АУДИТОР",
   "description": "Auditoría de información en fuentes abiertas: verifique vendedor, empleador, vivienda, especialista, inversión o hechos antes de decidir. Informe con fuentes y riesgos. Confidencial.",
   "og_locale": "es_ES",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — auditoría de información"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — auditoría de información"
  },
  "it": {
-  "title": "Audit delle informazioni — verificare fatti, persone e aziende | АССИСТЕНТ",
+  "title": "Audit delle informazioni — verificare fatti, persone e aziende | АУДИТОР",
   "description": "Audit delle informazioni da fonti aperte: verifica venditore, datore di lavoro, immobile, professionista, investimento o fatti prima di decidere. Report con fonti e rischi. Riservato.",
   "og_locale": "it_IT",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — audit delle informazioni"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — audit delle informazioni"
  },
  "pt": {
-  "title": "Auditoria de informação — verificar factos, pessoas e empresas | АССИСТЕНТ",
+  "title": "Auditoria de informação — verificar factos, pessoas e empresas | АУДИТОР",
   "description": "Auditoria de informação em fontes abertas: verifique vendedor, empregador, imóvel, especialista, investimento ou factos antes de decidir. Relatório com fontes e riscos. Confidencial.",
   "og_locale": "pt_PT",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — auditoria de informação"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — auditoria de informação"
  },
  "tr": {
-  "title": "Bilgi denetimi — gerçekleri, kişileri ve şirketleri doğrulayın | АССИСТЕНТ",
+  "title": "Bilgi denetimi — gerçekleri, kişileri ve şirketleri doğrulayın | АУДИТОР",
   "description": "Açık kaynaklardan bilgi denetimi: karar vermeden önce satıcı, işveren, konut, uzman, yatırım veya gerçekleri kontrol edin. Kaynaklar ve risklerle rapor. Gizli.",
   "og_locale": "tr_TR",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — bilgi denetimi"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — bilgi denetimi"
  },
  "zh-CN": {
-  "title": "信息审核——核实事实、人物与公司 | АССИСТЕНТ",
+  "title": "信息审核——核实事实、人物与公司 | АУДИТОР",
   "description": "基于公开来源的信息审核：在决定前核查卖家、雇主、住房、专业人士、投资或事实。提供含来源与风险的报告。保密。",
   "og_locale": "zh_CN",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — 信息审核"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — 信息审核"
  },
  "ar": {
-  "title": "تدقيق المعلومات — التحقق من الحقائق والأشخاص والشركات | АССИСТЕНТ",
+  "title": "تدقيق المعلومات — التحقق من الحقائق والأشخاص والشركات | АУДИТОР",
   "description": "تدقيق المعلومات من المصادر المفتوحة: تحقق من البائع أو جهة العمل أو السكن أو المتخصص أو الاستثمار أو الحقائق قبل القرار. تقرير بالمصادر والمخاطر. سري.",
   "og_locale": "ar_AR",
-  "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ — تدقيق المعلومات"
+  "h1_aria": "АУДИТОР",
+  "image_alt": "АУДИТОР — تدقيق المعلومات"
  }
 };
 window.AFUN_I18N_EXTRA = {
