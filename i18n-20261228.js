@@ -492,70 +492,70 @@ window.AFUN_I18N = {
 
 window.AFUN_META = {
  "ru": {
-  "title": "Аудит информации — проверка фактов, людей и компаний | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Аудит информации по открытым источникам: проверка продавца, работодателя, жилья, специалиста, инвестиций и фактов до решения. Отчёт с источниками, рисками и выводами. Конфиденциально.",
   "og_locale": "ru_RU",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — аудит информации"
  },
  "en": {
-  "title": "Information Audit — Verify Facts, People and Companies | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Information audit using open sources: check a seller, employer, property, specialist, investment or facts before you decide. A report with sources and risks. Confidential.",
   "og_locale": "en_US",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — information audit"
  },
  "de": {
-  "title": "Informationsaudit — Fakten, Personen und Firmen prüfen | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Informationsaudit anhand offener Quellen: Verkäufer, Arbeitgeber, Immobilie, Fachleute, Investitionen oder Fakten vor Ihrer Entscheidung prüfen. Bericht mit Quellen und Risiken. Vertraulich.",
   "og_locale": "de_DE",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — Informationsaudit"
  },
  "fr": {
-  "title": "Audit de l'information — vérifier faits, personnes et entreprises | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Audit de l'information à partir de sources ouvertes : vérifier un vendeur, un employeur, un logement, un spécialiste, un investissement ou des faits avant de décider. Rapport avec sources et risques. Confidentiel.",
   "og_locale": "fr_FR",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — audit de l'information"
  },
  "es": {
-  "title": "Auditoría de información — verificar hechos, personas y empresas | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Auditoría de información en fuentes abiertas: verifique vendedor, empleador, vivienda, especialista, inversión o hechos antes de decidir. Informe con fuentes y riesgos. Confidencial.",
   "og_locale": "es_ES",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — auditoría de información"
  },
  "it": {
-  "title": "Audit delle informazioni — verificare fatti, persone e aziende | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Audit delle informazioni da fonti aperte: verifica venditore, datore di lavoro, immobile, professionista, investimento o fatti prima di decidere. Report con fonti e rischi. Riservato.",
   "og_locale": "it_IT",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — audit delle informazioni"
  },
  "pt": {
-  "title": "Auditoria de informação — verificar factos, pessoas e empresas | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Auditoria de informação em fontes abertas: verifique vendedor, empregador, imóvel, especialista, investimento ou factos antes de decidir. Relatório com fontes e riscos. Confidencial.",
   "og_locale": "pt_PT",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — auditoria de informação"
  },
  "tr": {
-  "title": "Bilgi denetimi — gerçekleri, kişileri ve şirketleri doğrulayın | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "Açık kaynaklardan bilgi denetimi: karar vermeden önce satıcı, işveren, konut, uzman, yatırım veya gerçekleri kontrol edin. Kaynaklar ve risklerle rapor. Gizli.",
   "og_locale": "tr_TR",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — bilgi denetimi"
  },
  "zh-CN": {
-  "title": "信息审核——核实事实、人物与公司 | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "基于公开来源的信息审核：在决定前核查卖家、雇主、住房、专业人士、投资或事实。提供含来源与风险的报告。保密。",
   "og_locale": "zh_CN",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
   "image_alt": "АУДИТ ИНФОРМАЦИИ — 信息审核"
  },
  "ar": {
-  "title": "تدقيق المعلومات — التحقق من الحقائق والأشخاص والشركات | АУДИТ ИНФОРМАЦИИ",
+  "title": "АУДИТ ИНФОРМАЦИИ",
   "description": "تدقيق المعلومات من المصادر المفتوحة: تحقق من البائع أو جهة العمل أو السكن أو المتخصص أو الاستثمار أو الحقائق قبل القرار. تقرير بالمصادر والمخاطر. سري.",
   "og_locale": "ar_AR",
   "h1_aria": "АУДИТ ИНФОРМАЦИИ",
