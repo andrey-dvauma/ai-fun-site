@@ -31,7 +31,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidential",
   "Удалённо": "Remotely",
   "Политика конфиденциальности": "Privacy Policy",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "Your person who remembers your affairs better than you do."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Your person who remembers your affairs better than you do."
  },
  "de": {
   "Отвечаю обычно в течение часа": "Ich antworte in der Regel innerhalb einer Stunde",
@@ -62,7 +62,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Vertraulich",
   "Удалённо": "Remote",
   "Политика конфиденциальности": "Datenschutzerklärung",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "Ihr Mensch, der sich besser an Ihre Angelegenheiten erinnert als Sie."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Ihr Mensch, der sich besser an Ihre Angelegenheiten erinnert als Sie."
  },
  "fr": {
   "Отвечаю обычно в течение часа": "Je réponds généralement en moins d’une heure",
@@ -93,7 +93,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidentiel",
   "Удалённо": "À distance",
   "Политика конфиденциальности": "Politique de confidentialité",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "Votre personne qui se souvient de vos affaires mieux que vous."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Votre personne qui se souvient de vos affaires mieux que vous."
  },
  "es": {
   "Отвечаю обычно в течение часа": "Suelo responder en menos de una hora",
@@ -124,7 +124,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidencial",
   "Удалённо": "En remoto",
   "Политика конфиденциальности": "Política de privacidad",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "Su persona que recuerda sus asuntos mejor que usted."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Su persona que recuerda sus asuntos mejor que usted."
  },
  "it": {
   "Отвечаю обычно в течение часа": "Di solito rispondo entro un’ora",
@@ -155,7 +155,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Riservato",
   "Удалённо": "Da remoto",
   "Политика конфиденциальности": "Informativa privacy",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "La tua persona che ricorda i tuoi affari meglio di te."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "La tua persona che ricorda i tuoi affari meglio di te."
  },
  "pt": {
   "Отвечаю обычно в течение часа": "Costumo responder em até uma hora",
@@ -186,7 +186,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidencial",
   "Удалённо": "Remotamente",
   "Политика конфиденциальности": "Política de Privacidade",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "Sua pessoa que lembra dos seus assuntos melhor do que você."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Sua pessoa que lembra dos seus assuntos melhor do que você."
  },
  "tr": {
   "Отвечаю обычно в течение часа": "Genellikle bir saat içinde yanıtlarım",
@@ -217,7 +217,7 @@ window.AFUN_I18N={
   "Конфиденциально": "Gizli",
   "Удалённо": "Uzaktan",
   "Политика конфиденциальности": "Gizlilik Politikası",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "İşlerinizi sizden daha iyi hatırlayan kişi."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "İşlerinizi sizden daha iyi hatırlayan kişi."
  },
  "zh-CN": {
   "Отвечаю обычно в течение часа": "通常一小时内回复",
@@ -248,7 +248,7 @@ window.AFUN_I18N={
   "Конфиденциально": "严格保密",
   "Удалённо": "远程",
   "Политика конфиденциальности": "隐私政策",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "那个比您更记得您事情的人。"
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "那个比您更记得您事情的人。"
  },
  "ar": {
   "Отвечаю обычно в течение часа": "أرد عادةً خلال ساعة",
@@ -279,7 +279,7 @@ window.AFUN_I18N={
   "Конфиденциально": "سرية تامة",
   "Удалённо": "عن بُعد",
   "Политика конфиденциальности": "سياسة الخصوصية",
-  "Ваш человек, который помнит о ваших делах лучше Вас.": "شخصك الذي يتذكر شؤونك أفضل منك."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "شخصك الذي يتذكر شؤونك أفضل منك."
  }
 };
 
