@@ -1,7 +1,7 @@
 /* АССИСТЕНТ — переводы главной (27.12.2026): бренд АССИСТЕНТ, услуги и интерфейс. */
 /* Русский — оригинал в HTML; остальные — словарь по русским строкам. */
 window.AFUN_LANGS=[["ru", "RU", "Русский"], ["en", "EN", "English"], ["de", "DE", "Deutsch"], ["fr", "FR", "Français"], ["es", "ES", "Español"], ["it", "IT", "Italiano"], ["pt", "PT", "Português"], ["tr", "TR", "Türkçe"], ["zh-CN", "ZH", "中文"], ["ar", "AR", "العربية"]];
-window.AFUN_I18N={
+window.AFUN_I18N = {
  "en": {
   "Отвечаю обычно в течение часа": "I usually reply within an hour",
   "Личные поручения": "Personal errands",
@@ -31,7 +31,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidential",
   "Удалённо": "Remotely",
   "Политика конфиденциальности": "Privacy Policy",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "Your person who remembers your affairs better than you do."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Your person who remembers your affairs better than you do.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Information audit using open sources — before you decide.",
+  "разовая проверка, сопровождение или мониторинг": "one-off check, ongoing support or monitoring",
+  "Аудит покупки": "Purchase check",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Seller, listing, reviews and red flags before you pay",
+  "Аудит работодателя": "Employer check",
+  "Компания, отзывы, публичные споры и риски до оффера": "Company, reviews, public disputes and risks before you accept an offer",
+  "Аудит жилья": "Housing check",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Seller, listing and public data about the property before a deposit",
+  "Аудит специалиста": "Specialist check",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Experience, education, reviews and reputation of a doctor, lawyer or tradesperson",
+  "Аудит помощника": "Caregiver check",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Nanny, caregiver, housekeeper: reputation and digital footprint",
+  "Аудит инвестиций": "Investment check",
+  "Проект, платформа, обещания доходности и признаки скама": "Project, platform, promised returns and signs of a scam",
+  "Аудит фактов": "Fact check",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Numbers, quotes, dates and advertising claims: what checks out",
+  "Аудит цифрового следа": "Digital footprint check",
+  "Что о вас и семье видно в интернете и как снизить заметность": "What is visible about you and your family online — and how to reduce exposure",
+  "Аудит знакомства": "New acquaintance check",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Public profile, reputation and red flags of a new person in your life",
+  "Аудит выбора": "Choice check",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Compare options, facts, risks and questions before deciding"
  },
  "de": {
   "Отвечаю обычно в течение часа": "Ich antworte in der Regel innerhalb einer Stunde",
@@ -62,7 +84,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Vertraulich",
   "Удалённо": "Remote",
   "Политика конфиденциальности": "Datenschutzerklärung",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "Ihr Mensch, der sich besser an Ihre Angelegenheiten erinnert als Sie."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Ihr Mensch, der sich besser an Ihre Angelegenheiten erinnert als Sie.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Informationsaudit anhand offener Quellen — bevor Sie entscheiden.",
+  "разовая проверка, сопровождение или мониторинг": "Einzelprüfung, Begleitung oder Monitoring",
+  "Аудит покупки": "Kaufprüfung",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Verkäufer, Anzeige, Bewertungen und Warnsignale vor der Zahlung",
+  "Аудит работодателя": "Arbeitgeberprüfung",
+  "Компания, отзывы, публичные споры и риски до оффера": "Firma, Bewertungen, öffentliche Streitigkeiten und Risiken vor dem Angebot",
+  "Аудит жилья": "Immobilienprüfung",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Verkäufer, Anzeige und öffentliche Daten zum Objekt vor der Anzahlung",
+  "Аудит специалиста": "Prüfung von Fachleuten",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Erfahrung, Ausbildung, Bewertungen und Ruf von Arzt, Anwalt oder Handwerker",
+  "Аудит помощника": "Prüfung von Haushaltshilfen",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Nanny, Pflegekraft, Haushaltshilfe: Ruf und digitale Spur",
+  "Аудит инвестиций": "Anlageprüfung",
+  "Проект, платформа, обещания доходности и признаки скама": "Projekt, Plattform, Renditeversprechen und Anzeichen von Betrug",
+  "Аудит фактов": "Faktenprüfung",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Zahlen, Zitate, Daten und Werbeversprechen: Was bestätigt werden kann",
+  "Аудит цифрового следа": "Prüfung des digitalen Fußabdrucks",
+  "Что о вас и семье видно в интернете и как снизить заметность": "Was über Sie und Ihre Familie im Internet sichtbar ist — und wie Sie die Sichtbarkeit reduzieren",
+  "Аудит знакомства": "Prüfung neuer Bekanntschaften",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Öffentliches Profil, Ruf und Warnsignale einer neuen Person in Ihrem Leben",
+  "Аудит выбора": "Prüfung der Optionen",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Optionen, Fakten, Risiken und Fragen vor der Entscheidung vergleichen"
  },
  "fr": {
   "Отвечаю обычно в течение часа": "Je réponds généralement en moins d’une heure",
@@ -93,7 +137,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidentiel",
   "Удалённо": "À distance",
   "Политика конфиденциальности": "Politique de confidentialité",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "Votre personne qui se souvient de vos affaires mieux que vous."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Votre personne qui se souvient de vos affaires mieux que vous.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Audit de l'information à partir de sources ouvertes — avant votre décision.",
+  "разовая проверка, сопровождение или мониторинг": "vérification ponctuelle, accompagnement ou veille",
+  "Аудит покупки": "Audit d'achat",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Vendeur, annonce, avis et signaux d'alerte avant le paiement",
+  "Аудит работодателя": "Audit de l'employeur",
+  "Компания, отзывы, публичные споры и риски до оффера": "Entreprise, avis, litiges publics et risques avant l'offre",
+  "Аудит жилья": "Audit du logement",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Vendeur, annonce et données publiques sur le bien avant l'acompte",
+  "Аудит специалиста": "Audit d'un spécialiste",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Expérience, formation, avis et réputation d'un médecin, avocat ou artisan",
+  "Аудит помощника": "Audit des aides à domicile",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Nounou, aide-soignante, femme de ménage : réputation et empreinte numérique",
+  "Аудит инвестиций": "Audit d'investissement",
+  "Проект, платформа, обещания доходности и признаки скама": "Projet, plateforme, promesses de rendement et signes d'arnaque",
+  "Аудит фактов": "Vérification des faits",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Chiffres, citations, dates et promesses publicitaires : ce qui est confirmé",
+  "Аудит цифрового следа": "Audit de l'empreinte numérique",
+  "Что о вас и семье видно в интернете и как снизить заметность": "Ce que l'on voit de vous et de votre famille en ligne — et comment réduire cette visibilité",
+  "Аудит знакомства": "Audit d'une nouvelle connaissance",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Profil public, réputation et signaux d'alerte d'une nouvelle personne dans votre vie",
+  "Аудит выбора": "Audit du choix",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparer options, faits, risques et questions avant de décider"
  },
  "es": {
   "Отвечаю обычно в течение часа": "Suelo responder en menos de una hora",
@@ -124,7 +190,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidencial",
   "Удалённо": "En remoto",
   "Политика конфиденциальности": "Política de privacidad",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "Su persona que recuerda sus asuntos mejor que usted."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Su persona que recuerda sus asuntos mejor que usted.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Auditoría de información en fuentes abiertas — antes de su decisión.",
+  "разовая проверка, сопровождение или мониторинг": "verificación puntual, acompañamiento o monitoreo",
+  "Аудит покупки": "Auditoría de compra",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Vendedor, anuncio, reseñas y señales de alerta antes de pagar",
+  "Аудит работодателя": "Auditoría del empleador",
+  "Компания, отзывы, публичные споры и риски до оффера": "Empresa, reseñas, disputas públicas y riesgos antes de aceptar la oferta",
+  "Аудит жилья": "Auditoría de vivienda",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Vendedor, anuncio y datos públicos del inmueble antes de la señal",
+  "Аудит специалиста": "Auditoría de especialista",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Experiencia, formación, reseñas y reputación de médico, abogado o técnico",
+  "Аудит помощника": "Auditoría de cuidadores",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Niñera, cuidadora, empleada del hogar: reputación y huella digital",
+  "Аудит инвестиций": "Auditoría de inversiones",
+  "Проект, платформа, обещания доходности и признаки скама": "Proyecto, plataforma, promesas de rentabilidad y señales de estafa",
+  "Аудит фактов": "Verificación de hechos",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Cifras, citas, fechas y promesas publicitarias: qué se confirma",
+  "Аудит цифрового следа": "Auditoría de la huella digital",
+  "Что о вас и семье видно в интернете и как снизить заметность": "Qué se ve de usted y su familia en internet — y cómo reducir la exposición",
+  "Аудит знакомства": "Auditoría de nuevos conocidos",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Perfil público, reputación y señales de alerta de una nueva persona en su vida",
+  "Аудит выбора": "Auditoría de opciones",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opciones, hechos, riesgos y preguntas antes de decidir"
  },
  "it": {
   "Отвечаю обычно в течение часа": "Di solito rispondo entro un’ora",
@@ -155,7 +243,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Riservato",
   "Удалённо": "Da remoto",
   "Политика конфиденциальности": "Informativa privacy",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "La tua persona che ricorda i tuoi affari meglio di te."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "La tua persona che ricorda i tuoi affari meglio di te.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Audit delle informazioni da fonti aperte — prima della tua decisione.",
+  "разовая проверка, сопровождение или мониторинг": "verifica una tantum, accompagnamento o monitoraggio",
+  "Аудит покупки": "Audit dell'acquisto",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Venditore, annuncio, recensioni e segnali d'allarme prima del pagamento",
+  "Аудит работодателя": "Audit del datore di lavoro",
+  "Компания, отзывы, публичные споры и риски до оффера": "Azienda, recensioni, controversie pubbliche e rischi prima dell'offerta",
+  "Аудит жилья": "Audit dell'immobile",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Venditore, annuncio e dati pubblici sull'immobile prima dell'acconto",
+  "Аудит специалиста": "Audit di un professionista",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Esperienza, formazione, recensioni e reputazione di medico, avvocato o artigiano",
+  "Аудит помощника": "Audit dei collaboratori domestici",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Baby-sitter, badante, colf: reputazione e impronta digitale",
+  "Аудит инвестиций": "Audit degli investimenti",
+  "Проект, платформа, обещания доходности и признаки скама": "Progetto, piattaforma, promesse di rendimento e segnali di truffa",
+  "Аудит фактов": "Verifica dei fatti",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Numeri, citazioni, date e promesse pubblicitarie: cosa è confermato",
+  "Аудит цифрового следа": "Audit dell'impronta digitale",
+  "Что о вас и семье видно в интернете и как снизить заметность": "Cosa si vede di te e della tua famiglia online — e come ridurre l'esposizione",
+  "Аудит знакомства": "Audit di una nuova conoscenza",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Profilo pubblico, reputazione e segnali d'allarme di una nuova persona nella tua vita",
+  "Аудит выбора": "Audit delle opzioni",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Confrontare opzioni, fatti, rischi e domande prima di decidere"
  },
  "pt": {
   "Отвечаю обычно в течение часа": "Costumo responder em até uma hora",
@@ -186,7 +296,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Confidencial",
   "Удалённо": "Remotamente",
   "Политика конфиденциальности": "Política de Privacidade",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "Sua pessoa que lembra dos seus assuntos melhor do que você."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "Sua pessoa que lembra dos seus assuntos melhor do que você.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Auditoria de informação em fontes abertas — antes da sua decisão.",
+  "разовая проверка, сопровождение или мониторинг": "verificação pontual, acompanhamento ou monitorização",
+  "Аудит покупки": "Auditoria de compra",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Vendedor, anúncio, avaliações e sinais de alerta antes do pagamento",
+  "Аудит работодателя": "Auditoria do empregador",
+  "Компания, отзывы, публичные споры и риски до оффера": "Empresa, avaliações, litígios públicos e riscos antes da oferta",
+  "Аудит жилья": "Auditoria de imóvel",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Vendedor, anúncio e dados públicos do imóvel antes do sinal",
+  "Аудит специалиста": "Auditoria de especialista",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Experiência, formação, avaliações e reputação de médico, advogado ou técnico",
+  "Аудит помощника": "Auditoria de ajudantes domésticos",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Ama, cuidador, empregada doméstica: reputação e pegada digital",
+  "Аудит инвестиций": "Auditoria de investimentos",
+  "Проект, платформа, обещания доходности и признаки скама": "Projeto, plataforma, promessas de rentabilidade e sinais de fraude",
+  "Аудит фактов": "Verificação de factos",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Números, citações, datas e promessas publicitárias: o que se confirma",
+  "Аудит цифрового следа": "Auditoria da pegada digital",
+  "Что о вас и семье видно в интернете и как снизить заметность": "O que se vê sobre si e a sua família na internet — e como reduzir a exposição",
+  "Аудит знакомства": "Auditoria de novo conhecido",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Perfil público, reputação e sinais de alerta de uma nova pessoa na sua vida",
+  "Аудит выбора": "Auditoria de opções",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Comparar opções, factos, riscos e perguntas antes de decidir"
  },
  "tr": {
   "Отвечаю обычно в течение часа": "Genellikle bir saat içinde yanıtlarım",
@@ -217,7 +349,29 @@ window.AFUN_I18N={
   "Конфиденциально": "Gizli",
   "Удалённо": "Uzaktan",
   "Политика конфиденциальности": "Gizlilik Politikası",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "İşlerinizi sizden daha iyi hatırlayan kişi."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "İşlerinizi sizden daha iyi hatırlayan kişi.",
+  "Аудит информации по открытым источникам — до вашего решения.": "Açık kaynaklardan bilgi denetimi — kararınızdan önce.",
+  "разовая проверка, сопровождение или мониторинг": "tek seferlik kontrol, eşlik veya izleme",
+  "Аудит покупки": "Satın alma denetimi",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "Ödeme öncesi satıcı, ilan, yorumlar ve kırmızı bayraklar",
+  "Аудит работодателя": "İşveren denetimi",
+  "Компания, отзывы, публичные споры и риски до оффера": "Teklif öncesi şirket, yorumlar, kamuya açık uyuşmazlıklar ve riskler",
+  "Аудит жилья": "Konut denetimi",
+  "Продавец, объявление и открытые данные об объекте до задатка": "Kapora öncesi satıcı, ilan ve mülk hakkında açık veriler",
+  "Аудит специалиста": "Uzman denetimi",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "Doktor, avukat veya ustanın deneyimi, eğitimi, yorumları ve itibarı",
+  "Аудит помощника": "Yardımcı denetimi",
+  "Няня, сиделка, домработница: репутация и цифровой след": "Bakıcı, hasta bakıcı, temizlikçi: itibar ve dijital iz",
+  "Аудит инвестиций": "Yatırım denetimi",
+  "Проект, платформа, обещания доходности и признаки скама": "Proje, platform, getiri vaatleri ve dolandırıcılık işaretleri",
+  "Аудит фактов": "Bilgi doğrulama",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "Rakamlar, alıntılar, tarihler ve reklam vaatleri: hangileri doğru",
+  "Аудит цифрового следа": "Dijital iz denetimi",
+  "Что о вас и семье видно в интернете и как снизить заметность": "İnternette sizin ve aileniz hakkında neler görünüyor — ve görünürlüğü nasıl azaltırsınız",
+  "Аудит знакомства": "Yeni tanışma denetimi",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "Yeni bir kişinin herkese açık profili, itibarı ve kırmızı bayrakları",
+  "Аудит выбора": "Seçenek denetimi",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "Karar öncesi seçenekleri, gerçekleri, riskleri ve soruları karşılaştırma"
  },
  "zh-CN": {
   "Отвечаю обычно в течение часа": "通常一小时内回复",
@@ -248,7 +402,29 @@ window.AFUN_I18N={
   "Конфиденциально": "严格保密",
   "Удалённо": "远程",
   "Политика конфиденциальности": "隐私政策",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "那个比您更记得您事情的人。"
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "那个比您更记得您事情的人。",
+  "Аудит информации по открытым источникам — до вашего решения.": "基于公开来源的信息审核——在您做决定之前。",
+  "разовая проверка, сопровождение или мониторинг": "单次核查、长期协助或持续监测",
+  "Аудит покупки": "购物审核",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "付款前核查卖家、商品信息、评价与危险信号",
+  "Аудит работодателя": "雇主审核",
+  "Компания, отзывы, публичные споры и риски до оффера": "接受录用前核查公司、评价、公开纠纷与风险",
+  "Аудит жилья": "住房审核",
+  "Продавец, объявление и открытые данные об объекте до задатка": "支付定金前核查卖家、房源信息和公开资料",
+  "Аудит специалиста": "专业人士审核",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "核查医生、律师或技师的经验、资质、评价与口碑",
+  "Аудит помощника": "家政人员审核",
+  "Няня, сиделка, домработница: репутация и цифровой след": "保姆、护工、家政：口碑与数字足迹",
+  "Аудит инвестиций": "投资审核",
+  "Проект, платформа, обещания доходности и признаки скама": "核查项目、平台、收益承诺与诈骗迹象",
+  "Аудит фактов": "事实核查",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "数字、引语、日期和广告承诺：哪些属实",
+  "Аудит цифрового следа": "数字足迹审核",
+  "Что о вас и семье видно в интернете и как снизить заметность": "网上能看到关于您和家人的哪些信息，以及如何减少曝光",
+  "Аудит знакомства": "新相识审核",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "新认识之人的公开资料、口碑与危险信号",
+  "Аудит выбора": "选择审核",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "决定前比较选项、事实、风险与需要问的问题"
  },
  "ar": {
   "Отвечаю обычно в течение часа": "أرد عادةً خلال ساعة",
@@ -279,81 +455,102 @@ window.AFUN_I18N={
   "Конфиденциально": "سرية تامة",
   "Удалённо": "عن بُعد",
   "Политика конфиденциальности": "سياسة الخصوصية",
-  "Ваш человек - который помнит о ваших делах лучше Вас!": "شخصك الذي يتذكر شؤونك أفضل منك."
+  "Ваш человек - который помнит о ваших делах лучше Вас!": "شخصك الذي يتذكر شؤونك أفضل منك.",
+  "Аудит информации по открытым источникам — до вашего решения.": "تدقيق المعلومات من المصادر المفتوحة — قبل قرارك.",
+  "разовая проверка, сопровождение или мониторинг": "فحص لمرة واحدة، أو مرافقة، أو مراقبة",
+  "Аудит покупки": "تدقيق الشراء",
+  "Продавец, объявление, отзывы и «красные флаги» до оплаты": "البائع والإعلان والتقييمات وعلامات التحذير قبل الدفع",
+  "Аудит работодателя": "تدقيق جهة العمل",
+  "Компания, отзывы, публичные споры и риски до оффера": "الشركة والتقييمات والنزاعات العلنية والمخاطر قبل العرض",
+  "Аудит жилья": "تدقيق السكن",
+  "Продавец, объявление и открытые данные об объекте до задатка": "البائع والإعلان والبيانات العامة عن العقار قبل العربون",
+  "Аудит специалиста": "تدقيق المتخصص",
+  "Опыт, образование, отзывы и репутация врача, юриста, мастера": "خبرة الطبيب أو المحامي أو الفني وتعليمه وتقييماته وسمعته",
+  "Аудит помощника": "تدقيق المساعد المنزلي",
+  "Няня, сиделка, домработница: репутация и цифровой след": "المربية أو مقدمة الرعاية أو العاملة المنزلية: السمعة والبصمة الرقمية",
+  "Аудит инвестиций": "تدقيق الاستثمار",
+  "Проект, платформа, обещания доходности и признаки скама": "المشروع والمنصة ووعود العائد وعلامات الاحتيال",
+  "Аудит фактов": "تدقيق الحقائق",
+  "Цифры, цитаты, даты и рекламные обещания: что подтверждается": "الأرقام والاقتباسات والتواريخ والوعود الإعلانية: ما يمكن تأكيده",
+  "Аудит цифрового следа": "تدقيق البصمة الرقمية",
+  "Что о вас и семье видно в интернете и как снизить заметность": "ما يظهر عنك وعن عائلتك على الإنترنت — وكيف تقلل الظهور",
+  "Аудит знакомства": "تدقيق التعارف",
+  "Публичный профиль, репутация и «красные флаги» нового человека": "الملف العام والسمعة وعلامات التحذير لشخص تعرفت عليه حديثًا",
+  "Аудит выбора": "تدقيق الاختيار",
+  "Сравнение вариантов, факты, риски и вопросы перед решением": "مقارنة الخيارات والحقائق والمخاطر والأسئلة قبل القرار"
  }
 };
 
-/* 27.12.2026: SEO — мета-теги для каждого языка и переводы новых строк */
 window.AFUN_META = {
  "ru": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: поручения, документы, встречи, поездки, семейные заботы и быт. Один ответственный, конфиденциально, удалённо.",
+  "title": "Аудит информации — проверка фактов, людей и компаний | АССИСТЕНТ",
+  "description": "Аудит информации по открытым источникам: проверка продавца, работодателя, жилья, специалиста, инвестиций и фактов до решения. Отчёт с источниками, рисками и выводами. Конфиденциально.",
   "og_locale": "ru_RU",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — аудит информации"
  },
  "en": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: errands, documents, meetings, travel, family matters and everyday life. One accountable person, confidential, remote, fee by agreement.",
+  "title": "Information Audit — Verify Facts, People and Companies | АССИСТЕНТ",
+  "description": "Information audit using open sources: check a seller, employer, property, specialist, investment or facts before you decide. A report with sources and risks. Confidential.",
   "og_locale": "en_US",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — information audit"
  },
  "de": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: Erledigungen, Dokumente, Termine, Reisen, Familienangelegenheiten und Alltag. Eine verantwortliche Person, vertraulich, remote, Preis nach Vereinbarung.",
+  "title": "Informationsaudit — Fakten, Personen und Firmen prüfen | АССИСТЕНТ",
+  "description": "Informationsaudit anhand offener Quellen: Verkäufer, Arbeitgeber, Immobilie, Fachleute, Investitionen oder Fakten vor Ihrer Entscheidung prüfen. Bericht mit Quellen und Risiken. Vertraulich.",
   "og_locale": "de_DE",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — Informationsaudit"
  },
  "fr": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ : démarches, documents, rendez-vous, voyages, affaires familiales et quotidien. Une seule personne responsable, confidentialité, à distance, prix à convenir.",
+  "title": "Audit de l'information — vérifier faits, personnes et entreprises | АССИСТЕНТ",
+  "description": "Audit de l'information à partir de sources ouvertes : vérifier un vendeur, un employeur, un logement, un spécialiste, un investissement ou des faits avant de décider. Rapport avec sources et risques. Confidentiel.",
   "og_locale": "fr_FR",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — audit de l'information"
  },
  "es": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: encargos, documentos, citas, viajes, asuntos familiares y día a día. Una persona responsable, confidencial, en remoto, precio a convenir.",
+  "title": "Auditoría de información — verificar hechos, personas y empresas | АССИСТЕНТ",
+  "description": "Auditoría de información en fuentes abiertas: verifique vendedor, empleador, vivienda, especialista, inversión o hechos antes de decidir. Informe con fuentes y riesgos. Confidencial.",
   "og_locale": "es_ES",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — auditoría de información"
  },
  "it": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: incarichi, documenti, appuntamenti, viaggi, questioni familiari e vita quotidiana. Una persona responsabile, riservato, da remoto, prezzo da concordare.",
+  "title": "Audit delle informazioni — verificare fatti, persone e aziende | АССИСТЕНТ",
+  "description": "Audit delle informazioni da fonti aperte: verifica venditore, datore di lavoro, immobile, professionista, investimento o fatti prima di decidere. Report con fonti e rischi. Riservato.",
   "og_locale": "it_IT",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — audit delle informazioni"
  },
  "pt": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: tarefas, documentos, reuniões, viagens, assuntos familiares e dia a dia. Uma pessoa responsável, confidencial, remoto, preço a combinar.",
+  "title": "Auditoria de informação — verificar factos, pessoas e empresas | АССИСТЕНТ",
+  "description": "Auditoria de informação em fontes abertas: verifique vendedor, empregador, imóvel, especialista, investimento ou factos antes de decidir. Relatório com fontes e riscos. Confidencial.",
   "og_locale": "pt_PT",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — auditoria de informação"
  },
  "tr": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: işler, belgeler, toplantılar, seyahatler, aile konuları ve günlük yaşam. Tek sorumlu kişi, gizli, uzaktan, fiyat görüşülür.",
+  "title": "Bilgi denetimi — gerçekleri, kişileri ve şirketleri doğrulayın | АССИСТЕНТ",
+  "description": "Açık kaynaklardan bilgi denetimi: karar vermeden önce satıcı, işveren, konut, uzman, yatırım veya gerçekleri kontrol edin. Kaynaklar ve risklerle rapor. Gizli.",
   "og_locale": "tr_TR",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — bilgi denetimi"
  },
  "zh-CN": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ：个人事务、文件、会议、出行、家庭事务与日常生活。一位负责人，保密，远程，价格面议。",
+  "title": "信息审核——核实事实、人物与公司 | АССИСТЕНТ",
+  "description": "基于公开来源的信息审核：在决定前核查卖家、雇主、住房、专业人士、投资或事实。提供含来源与风险的报告。保密。",
   "og_locale": "zh_CN",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — 信息审核"
  },
  "ar": {
-  "title": "АССИСТЕНТ",
-  "description": "АССИСТЕНТ: المهام، المستندات، المواعيد، السفر، شؤون الأسرة والحياة اليومية. مسؤول واحد، سرية، عن بُعد، السعر بالاتفاق.",
+  "title": "تدقيق المعلومات — التحقق من الحقائق والأشخاص والشركات | АССИСТЕНТ",
+  "description": "تدقيق المعلومات من المصادر المفتوحة: تحقق من البائع أو جهة العمل أو السكن أو المتخصص أو الاستثمار أو الحقائق قبل القرار. تقرير بالمصادر والمخاطر. سري.",
   "og_locale": "ar_AR",
   "h1_aria": "АССИСТЕНТ",
-  "image_alt": "АССИСТЕНТ"
+  "image_alt": "АССИСТЕНТ — تدقيق المعلومات"
  }
 };
 window.AFUN_I18N_EXTRA = {

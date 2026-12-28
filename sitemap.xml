@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.xn--80a.fun/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://cdn.jsdelivr.net/gh/andrey-dvauma/ai-fun-site@main/og_assistant.jpg?v=20261228-1</image:loc>
-      <image:title>АССИСТЕНТ</image:title>
+      <image:title>АССИСТЕНТ — аудит информации</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://www.xn--80a.fun/lead.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
