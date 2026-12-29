@@ -17,7 +17,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="yandex-verification" content="fbe07c120c87251a">
 <meta name="google-site-verification" content="zWsyvn8GsUUWddA0tHehCj_yohA1X8r1E6NZ53cEHcQ">
-<meta name="afun-version" content="aviaas-search-20261229-6">
+<meta name="afun-version" content="aviaas-search-20261229-7">
 <link rel="preconnect" href="https://mc.yandex.ru" crossorigin>
 <link rel="dns-prefetch" href="https://mc.yandex.ru">
 <link rel="preload" href="/fonts/Playfair-subset.woff2" as="font" type="font/woff2" crossorigin>
@@ -728,7 +728,6 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
     field.addEventListener('click', function (e) {
       if (input.disabled) return;
       if (beforeOpen) beforeOpen();
-      if (e.target === input) return; // нативный клик по самому input
       if (typeof input.showPicker !== 'function') return; // мобильный/старый браузер: сработает label
       e.preventDefault();
       try { input.focus({ preventScroll: true }); } catch (err) { try { input.focus(); } catch (e2) {} }
