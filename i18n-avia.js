@@ -99,7 +99,18 @@ window.AVIA_I18N = {
     "form.error.city": "Please enter a city or country.",
     "form.error.date_start": "Please choose a start date.",
     "form.error.date_end": "Please choose an end date.",
-    "form.error.date_order": "The end date cannot be earlier than the start date."
+    "form.error.date_order": "The end date cannot be earlier than the start date.",
+    "partners.label": "Or search yourself",
+    "partners.ad": "ad",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "de": {
     "meta.title": "AVIAAS — Flüge, Unterkünfte und Reiseversicherung",
@@ -187,7 +198,18 @@ window.AVIA_I18N = {
     "form.error.city": "Bitte geben Sie eine Stadt oder ein Land an.",
     "form.error.date_start": "Bitte wählen Sie ein Startdatum.",
     "form.error.date_end": "Bitte wählen Sie ein Enddatum.",
-    "form.error.date_order": "Das Enddatum darf nicht vor dem Startdatum liegen."
+    "form.error.date_order": "Das Enddatum darf nicht vor dem Startdatum liegen.",
+    "partners.label": "Oder selbst suchen",
+    "partners.ad": "Anzeige",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "fr": {
     "meta.title": "AVIAAS — vols, hébergements et assurance voyage",
@@ -275,7 +297,18 @@ window.AVIA_I18N = {
     "form.error.city": "Indiquez une ville ou un pays.",
     "form.error.date_start": "Choisissez une date de début.",
     "form.error.date_end": "Choisissez une date de fin.",
-    "form.error.date_order": "La date de fin ne peut pas précéder la date de début."
+    "form.error.date_order": "La date de fin ne peut pas précéder la date de début.",
+    "partners.label": "Ou cherchez vous-même",
+    "partners.ad": "publicité",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "es": {
     "meta.title": "AVIAAS — vuelos, alojamiento y seguro de viaje",
@@ -363,7 +396,18 @@ window.AVIA_I18N = {
     "form.error.city": "Indica una ciudad o un país.",
     "form.error.date_start": "Elige una fecha de inicio.",
     "form.error.date_end": "Elige una fecha de fin.",
-    "form.error.date_order": "La fecha de fin no puede ser anterior a la de inicio."
+    "form.error.date_order": "La fecha de fin no puede ser anterior a la de inicio.",
+    "partners.label": "O busca por tu cuenta",
+    "partners.ad": "publicidad",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "it": {
     "meta.title": "AVIAAS — voli, alloggio e assicurazione di viaggio",
@@ -451,7 +495,18 @@ window.AVIA_I18N = {
     "form.error.city": "Indica una città o un paese.",
     "form.error.date_start": "Scegli una data di inizio.",
     "form.error.date_end": "Scegli una data di fine.",
-    "form.error.date_order": "La data di fine non può precedere quella di inizio."
+    "form.error.date_order": "La data di fine non può precedere quella di inizio.",
+    "partners.label": "Oppure cerca da solo",
+    "partners.ad": "pubblicità",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "pt": {
     "meta.title": "AVIAAS — voos, hospedagem e seguro de viagem",
@@ -539,7 +594,18 @@ window.AVIA_I18N = {
     "form.error.city": "Informe uma cidade ou país.",
     "form.error.date_start": "Escolha uma data de início.",
     "form.error.date_end": "Escolha uma data de término.",
-    "form.error.date_order": "A data de término não pode ser anterior à de início."
+    "form.error.date_order": "A data de término não pode ser anterior à de início.",
+    "partners.label": "Ou pesquise por conta própria",
+    "partners.ad": "publicidade",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "tr": {
     "meta.title": "AVIAAS — uçak bileti, konaklama ve seyahat sigortası",
@@ -627,7 +693,18 @@ window.AVIA_I18N = {
     "form.error.city": "Bir şehir veya ülke belirtin.",
     "form.error.date_start": "Başlangıç tarihini seçin.",
     "form.error.date_end": "Bitiş tarihini seçin.",
-    "form.error.date_order": "Bitiş tarihi başlangıç tarihinden önce olamaz."
+    "form.error.date_order": "Bitiş tarihi başlangıç tarihinden önce olamaz.",
+    "partners.label": "Veya kendiniz arayın",
+    "partners.ad": "reklam",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "zh-CN": {
     "meta.title": "AVIAAS — 机票、住宿与旅行保险",
@@ -715,7 +792,18 @@ window.AVIA_I18N = {
     "form.error.city": "请输入城市或国家。",
     "form.error.date_start": "请选择开始日期。",
     "form.error.date_end": "请选择结束日期。",
-    "form.error.date_order": "结束日期不能早于开始日期。"
+    "form.error.date_order": "结束日期不能早于开始日期。",
+    "partners.label": "或自行搜索",
+    "partners.ad": "广告",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   },
   "ar": {
     "meta.title": "AVIAAS — تذاكر الطيران والإقامة وتأمين السفر",
@@ -803,6 +891,17 @@ window.AVIA_I18N = {
     "form.error.city": "يرجى إدخال مدينة أو دولة.",
     "form.error.date_start": "يرجى اختيار تاريخ البدء.",
     "form.error.date_end": "يرجى اختيار تاريخ الانتهاء.",
-    "form.error.date_order": "لا يمكن أن يسبق تاريخ الانتهاء تاريخ البدء."
+    "form.error.date_order": "لا يمكن أن يسبق تاريخ الانتهاء تاريخ البدء.",
+    "partners.label": "أو ابحث بنفسك",
+    "partners.ad": "إعلان",
+    "partners.aviasales": "Aviasales",
+    "partners.tutu": "Tutu",
+    "partners.airhelp": "AirHelp",
+    "partners.yandex": "Yandex Travel",
+    "partners.ostrovok": "Ostrovok",
+    "partners.sutochno": "Sutochno",
+    "partners.cherehapa": "Cherehapa",
+    "partners.tripinsurance": "Tripinsurance",
+    "partners.sravni": "Sravni"
   }
 };
