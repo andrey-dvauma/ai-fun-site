@@ -1213,3 +1213,313 @@ button { color: inherit; }
     scroll-behavior: auto !important;
   }
 }
+
+/* ============================================================
+   ТРИ ФОРМЫ В ОДИН РЯД: АВИАБИЛЕТЫ · ЖИЛЬЁ · СТРАХОВКА
+   ============================================================ */
+
+.search-hero { max-width: 1320px; }
+.hero-head { margin-bottom: clamp(13px, 2vh, 20px); }
+
+.mobile-tabs { display: none; }
+
+.search-forms {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(10px, 1.2vw, 18px);
+  align-items: stretch;
+}
+
+.search-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(16px, 1.65vw, 22px);
+}
+
+.card-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  margin-bottom: clamp(10px, 1.4vh, 13px);
+}
+
+.card-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border: 1px solid rgba(216, 179, 109, 0.35);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(216, 179, 109, 0.2), rgba(216, 179, 109, 0.06));
+  color: var(--gold-2);
+  box-shadow: 0 8px 22px -10px rgba(216, 179, 109, 0.35), 0 1px 0 rgba(255, 255, 255, 0.14) inset;
+}
+.card-badge svg { width: 19px; height: 19px; }
+.search-card--stay .card-badge {
+  border-color: rgba(154, 204, 182, 0.35);
+  background: linear-gradient(145deg, rgba(154, 204, 182, 0.18), rgba(154, 204, 182, 0.05));
+  color: #cfe6da;
+  box-shadow: 0 8px 22px -10px rgba(154, 204, 182, 0.3), 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+}
+.search-card--insurance .card-badge {
+  border-color: rgba(213, 140, 99, 0.4);
+  background: linear-gradient(145deg, rgba(213, 140, 99, 0.2), rgba(213, 140, 99, 0.05));
+  color: #f3cfb7;
+  box-shadow: 0 8px 22px -10px rgba(213, 140, 99, 0.32), 0 1px 0 rgba(255, 255, 255, 0.12) inset;
+}
+
+.card-heading { flex: 1 1 auto; min-width: 0; }
+.card-heading h2 {
+  margin: 0;
+  color: #f8f0df;
+  font-family: var(--serif);
+  font-size: clamp(20px, 1.55vw, 24px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.005em;
+}
+.card-sub {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: clamp(9.5px, 0.76vw, 11px);
+  line-height: 1.3;
+  letter-spacing: 0.012em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card-step {
+  flex: none;
+  align-self: flex-start;
+  margin-top: 1px;
+  color: rgba(216, 179, 109, 0.45);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.16em;
+}
+
+.travel-form {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+}
+
+.search-card .search-top { margin-bottom: clamp(7px, 0.9vh, 9px); }
+.search-card .trip-toggle { padding: 3px; }
+.search-card .trip-option span { padding: 6px 11px; font-size: 10.5px; }
+
+.search-card .form-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(5px, 0.55vw, 8px);
+  margin-bottom: clamp(7px, 0.9vh, 9px);
+}
+.search-card .form-row--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.search-card .route-row {
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 6px;
+  margin-bottom: clamp(7px, 0.9vh, 9px);
+}
+
+.search-card .field {
+  gap: 4px;
+  min-height: 64px;
+  padding: 9px 12px;
+  border-radius: 13px;
+}
+.search-card .field-route { min-height: 68px; padding: 10px 13px; }
+.search-card .field-route input { font-size: clamp(18px, 1.45vw, 22px); }
+.search-card .field-full { min-height: 68px; padding: 10px 13px; }
+.search-card .field-full input[type='text'] {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff8ea;
+  font-family: var(--sans);
+  font-size: clamp(18px, 1.45vw, 22px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+.search-card .field-full input[type='text']::placeholder { color: rgba(246, 236, 216, 0.3); opacity: 1; }
+.search-card .field-label { gap: 5px; font-size: clamp(9px, 0.72vw, 10px); letter-spacing: 0.09em; }
+.search-card .field-label svg { width: 12px; height: 12px; }
+.search-card .field-date,
+.search-card .field-pax,
+.search-card .field-class,
+.search-card .field-select { min-height: 64px; }
+.search-card .field input[type='date'],
+.search-card .field select { font-size: 14.5px; }
+.search-card .field select { padding-right: 16px; background-size: 10px 10px; }
+.search-card .pax-pair { gap: 8px; }
+.search-card .pax-sub { font-size: 9px; letter-spacing: 0; }
+.search-card .pax-item select { padding-right: 12px; background-size: 8px 8px; }
+.search-card .field input[type='date']::-webkit-calendar-picker-indicator { width: 14px; height: 14px; opacity: 0.65; }
+
+.search-card .swap-btn {
+  width: 32px;
+  height: 32px;
+  margin: 0 -3px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+.search-card .swap-btn svg { width: 15px; height: 15px; }
+
+.search-card .form-actions { display: flex; margin-top: auto; padding-top: 2px; }
+.search-card .search-submit {
+  min-height: 52px;
+  padding: 10px 14px;
+  gap: 8px;
+  border-radius: 15px;
+  font-size: clamp(14px, 1.05vw, 16px);
+}
+.search-card .search-submit svg { width: 17px; height: 17px; }
+.search-card .search-error { margin: 8px 2px 0; font-size: 12px; line-height: 1.4; }
+
+/* Планшет и телефон: три вкладки, одна форма на экране — без прокрутки */
+@media (max-width: 900px) {
+  .search-hero { max-width: 640px; }
+  /* Все три формы лежат в одной ячейке: высота ряда не прыгает при смене вкладки. */
+  .search-forms { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .search-card {
+    grid-area: 1 / 1;
+    width: 100%;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .search-card.is-active { visibility: visible; opacity: 1; pointer-events: auto; }
+
+  .mobile-tabs {
+    display: flex;
+    gap: 4px;
+    max-width: 560px;
+    margin: 0 auto clamp(10px, 1.6vh, 14px);
+    padding: 4px;
+    border: 1px solid rgba(216, 179, 109, 0.2);
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.25);
+  }
+  .mobile-tab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1 1 0;
+    gap: 6px;
+    min-width: 0;
+    padding: 8px 9px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: clamp(10px, 1.35vw, 12px);
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .mobile-tab svg { width: 14px; height: 14px; flex: none; }
+  .mobile-tab:hover { color: var(--gold-2); }
+  .mobile-tab.is-active {
+    background: linear-gradient(135deg, #f4dfb4 0%, #dfb96f 100%);
+    color: #071710;
+    box-shadow: 0 6px 16px rgba(216, 179, 109, 0.22);
+  }
+}
+
+@media (max-width: 760px) {
+  .search-hero { max-width: 100%; }
+  .hero-head { margin-bottom: 10px; }
+  .mobile-tabs { margin-bottom: 9px; }
+  .mobile-tab { gap: 5px; padding: 8px 6px; font-size: 10.5px; }
+  .mobile-tab svg { width: 13px; height: 13px; }
+
+  .search-card { padding: 12px 12px 11px; border-radius: 22px; }
+  .card-head { gap: 9px; margin-bottom: 9px; }
+  .card-badge { width: 32px; height: 32px; border-radius: 10px; }
+  .card-badge svg { width: 17px; height: 17px; }
+  .card-heading h2 { font-size: 20px; }
+  .card-sub { margin-top: 2px; font-size: 9.5px; }
+  .card-step { font-size: 8px; }
+
+  .search-card .search-top { margin-bottom: 8px; }
+  .search-card .trip-option span { padding: 6px 12px; font-size: 11px; }
+  .search-card .form-row { gap: 5px; margin-bottom: 7px; }
+  .search-card .route-row { gap: 5px; margin-bottom: 7px; }
+  .search-card .field { min-height: 60px; padding: 8px 11px; border-radius: 13px; }
+  .search-card .field-route { min-height: 64px; padding: 9px 12px; }
+  .search-card .field-route input { font-size: 18px; }
+  .search-card .field-date,
+  .search-card .field-pax,
+  .search-card .field-class,
+  .search-card .field-select { min-height: 60px; padding: 8px 10px; }
+  .search-card .field input[type='date'],
+  .search-card .field select { font-size: 13.5px; }
+  .search-card .field-label { font-size: 9px; letter-spacing: 0.07em; gap: 4px; }
+  .search-card .field-label svg { width: 11px; height: 11px; }
+  .search-card .swap-btn { width: 30px; height: 30px; margin: 0 -4px; }
+  .search-card .swap-btn svg { width: 14px; height: 14px; }
+  .search-card .pax-pair { gap: 8px; }
+  .search-card .pax-sub { font-size: 8.5px; }
+  .search-card .search-submit { min-height: 50px; font-size: 15px; border-radius: 14px; }
+  .search-card .search-error { margin-top: 7px; font-size: 11.5px; }
+}
+
+@media (max-width: 380px) {
+  .mobile-tab { font-size: 10px; gap: 4px; padding: 7px 4px; }
+  .mobile-tab svg { width: 12px; height: 12px; }
+  .search-card { padding: 11px 10px 10px; }
+  .card-heading h2 { font-size: 19px; }
+  .card-badge { width: 30px; height: 30px; }
+  .search-card .field-route input { font-size: 17px; }
+}
+
+@media (min-width: 901px) and (max-height: 840px) {
+  .hero-head { margin-bottom: 12px; }
+  .search-card { padding: 14px 16px; }
+  .card-head { margin-bottom: 9px; }
+  .card-badge { width: 32px; height: 32px; }
+  .card-badge svg { width: 17px; height: 17px; }
+  .card-heading h2 { font-size: clamp(19px, 1.5vw, 22px); }
+  .card-sub { font-size: 9.5px; }
+  .search-card .search-top { margin-bottom: 7px; }
+  .search-card .trip-option span { padding: 5px 10px; font-size: 10px; }
+  .search-card .form-row,
+  .search-card .route-row { margin-bottom: 7px; }
+  .search-card .field { min-height: 58px; padding: 7px 11px; }
+  .search-card .field-route { min-height: 62px; padding: 9px 12px; }
+  .search-card .field-date,
+  .search-card .field-pax,
+  .search-card .field-class,
+  .search-card .field-select { min-height: 58px; }
+  .search-card .search-submit { min-height: 46px; font-size: 14.5px; }
+}
+
+@media (min-width: 901px) and (max-height: 700px) {
+  .search-card { padding: 12px 14px; }
+  .card-head { margin-bottom: 7px; }
+  .card-badge { width: 30px; height: 30px; }
+  .card-sub { display: none; }
+  .search-card .search-top { margin-bottom: 6px; }
+  .search-card .trip-option span { padding: 4px 9px; font-size: 9.5px; }
+  .search-card .form-row,
+  .search-card .route-row { margin-bottom: 6px; }
+  .search-card .field { min-height: 54px; padding: 6px 10px; }
+  .search-card .field-route { min-height: 58px; padding: 8px 11px; }
+  .search-card .field-date,
+  .search-card .field-pax,
+  .search-card .field-class,
+  .search-card .field-select { min-height: 54px; }
+  .search-card .search-submit { min-height: 44px; font-size: 14px; }
+}
