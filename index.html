@@ -17,12 +17,12 @@
 <meta name="color-scheme" content="dark">
 <meta name="yandex-verification" content="fbe07c120c87251a">
 <meta name="google-site-verification" content="zWsyvn8GsUUWddA0tHehCj_yohA1X8r1E6NZ53cEHcQ">
-<meta name="afun-version" content="aviaas-search-20261229-2">
+<meta name="afun-version" content="aviaas-search-20261229-3">
 <link rel="preconnect" href="https://mc.yandex.ru" crossorigin>
 <link rel="dns-prefetch" href="https://mc.yandex.ru">
 <link rel="preload" href="/fonts/Playfair-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Inter-subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/aviassistant.css?v=20261229-2">
+<link rel="stylesheet" href="/aviassistant.css?v=20261229-3">
 <link rel="canonical" href="https://www.xn--80a.fun/">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Краткое описание для ИИ-ассистентов">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261229d">
@@ -560,6 +560,23 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
       returnInput.min = today;
     }
   }
+  function addDaysIso(iso, days) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return '';
+    var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]) + days);
+    var p = function (n) { return String(n).padStart(2, '0'); };
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+  }
+  // После выбора вылета подставляем возврат через 7 дней, чтобы календарь
+  // возврата не открывался на месяце, где все даты уже заблокированы min.
+  function ensureReturnDate() {
+    if (!departInput || !returnInput || returnInput.disabled) return;
+    if (currentTripType() !== 'round' || !departInput.value) return;
+    returnInput.min = departInput.value;
+    if (!returnInput.value || returnInput.value < departInput.value) {
+      returnInput.value = addDaysIso(departInput.value, 7);
+    }
+  }
 
   function currentTripType() {
     var checked = document.querySelector('input[name="trip_type"]:checked');
@@ -570,18 +587,33 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
     var oneWay = currentTripType() === 'oneway';
     if (returnInput) returnInput.disabled = oneWay;
     if (returnField) returnField.classList.toggle('is-disabled', oneWay);
-    if (!oneWay) syncDates();
+    if (!oneWay) { syncDates(); ensureReturnDate(); }
   }
 
   if (tripInputs) {
     tripInputs.forEach(function (inp) { inp.addEventListener('change', function () { syncTripType(); hideSearchError(); }); });
   }
   if (departInput) {
-    departInput.addEventListener('change', function () { syncDates(); hideSearchError(); });
+    departInput.addEventListener('change', function () { syncDates(); ensureReturnDate(); hideSearchError(); });
   }
   if (returnInput) {
     returnInput.addEventListener('change', function () { if (departInput && departInput.value && returnInput.value && returnInput.value < departInput.value) { returnInput.value = ''; departInput.focus(); } hideSearchError(); });
   }
+  // Клик по любому месту поля даты открывает календарь (не только по узкому полю ввода).
+  function bindDateField(field, input, beforeOpen) {
+    if (!field || !input) return;
+    field.addEventListener('click', function (e) {
+      if (input.disabled) return;
+      if (beforeOpen) beforeOpen();
+      if (e.target === input) return; // нативный клик по самому input
+      if (typeof input.showPicker !== 'function') return; // мобильный/старый браузер: сработает label
+      e.preventDefault();
+      try { input.focus({ preventScroll: true }); } catch (err) { try { input.focus(); } catch (e2) {} }
+      try { input.showPicker(); } catch (err) {}
+    });
+  }
+  if (departInput) bindDateField(departInput.closest('.field'), departInput, null);
+  if (returnInput) bindDateField(returnField, returnInput, ensureReturnDate);
   if (swapBtn) {
     swapBtn.addEventListener('click', function () {
       var a = originInput ? originInput.value : '';
