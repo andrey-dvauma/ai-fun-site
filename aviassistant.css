@@ -754,7 +754,7 @@ button { color: inherit; }
   flex-wrap: wrap;
   gap: 4px 10px;
   margin-top: clamp(6px, 1vh, 10px);
-  color: #7f9087;
+  color: #8c8270;
   font-size: 11px;
   line-height: 1.45;
 }

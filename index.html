@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>АВИААС — авиабилеты, жильё и страховка</title>
-<meta name="description" content="АВИААС — личный ассистент по путешествиям. Выберите направление — подберу авиабилеты, жильё или страховку под вашу поездку. Или позвоните: +7 916 222-77-17.">
-<meta name="keywords" content="АВИААС, авиабилеты, поиск авиабилетов, подбор авиабилетов, личный помощник, отель, страховка">
+<title>АВИААС — подбор авиабилетов, жилья и страховки</title>
+<meta name="description" content="АВИААС — личный ассистент по путешествиям. Подберу авиабилеты, жильё и страховку под вашу поездку, помогу сравнить варианты. Москва и Россия. +7 916 222-77-17.">
+<meta name="keywords" content="АВИААС, авиабилеты, подбор авиабилетов, подбор отелей, жильё, туристическая страховка, личный ассистент по путешествиям, помощник в планировании поездки, Москва, Россия">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="АВИААС">
 <meta name="publisher" content="АВИААС">
@@ -22,8 +22,10 @@
 <link rel="dns-prefetch" href="https://mc.yandex.ru">
 <link rel="preload" href="/fonts/Playfair-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Inter-subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/aviassistant.css?v=20261230-10">
+<link rel="stylesheet" href="/aviassistant.css?v=20261230-11">
 <link rel="canonical" href="https://www.xn--80a.fun/">
+<link rel="alternate" hreflang="ru" href="https://www.xn--80a.fun/">
+<link rel="alternate" hreflang="x-default" href="https://www.xn--80a.fun/">
 <link rel="alternate" type="text/plain" href="/llms.txt" title="Краткое описание для ИИ-ассистентов">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261229e">
 <link rel="icon" href="/favicon.ico?v=20261229e" sizes="any">
@@ -32,8 +34,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="АВИААС">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="АВИААС — авиабилеты, жильё и страховка">
-<meta property="og:description" content="Выберите направление — подберу авиабилеты, жильё или страховку под вашу поездку. Или позвоните: +7 916 222-77-17.">
+<meta property="og:title" content="АВИААС — подбор авиабилетов, жилья и страховки">
+<meta property="og:description" content="АВИААС — личный ассистент по путешествиям. Подберу авиабилеты, жильё и страховку под вашу поездку, помогу сравнить варианты. Москва и Россия. +7 916 222-77-17.">
 <meta property="og:url" content="https://www.xn--80a.fun/">
 <meta property="og:image" content="https://www.xn--80a.fun/og_assistant_new.jpg?v=20261230b">
 <meta property="og:image:secure_url" content="https://www.xn--80a.fun/og_assistant_new.jpg?v=20261230b">
@@ -42,8 +44,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="АВИААС — личный помощник по авиабилетам. Летите. Остальное — моя забота.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="АВИААС — авиабилеты, жильё и страховка">
-<meta name="twitter:description" content="Выберите направление — подберу авиабилеты, жильё или страховку под вашу поездку.">
+<meta name="twitter:title" content="АВИААС — подбор авиабилетов, жилья и страховки">
+<meta name="twitter:description" content="АВИААС — личный ассистент по путешествиям. Подберу авиабилеты, жильё и страховку под вашу поездку, помогу сравнить варианты. Москва и Россия. +7 916 222-77-17.">
 <meta name="twitter:image" content="https://www.xn--80a.fun/og_assistant_new.jpg?v=20261230b">
 <script type="application/ld+json">
 {
@@ -54,7 +56,7 @@
       "@id": "https://www.xn--80a.fun/#organization",
       "name": "АВИААС",
       "alternateName": ["а.fun", "AVIAAS"],
-      "description": "Личный помощник по путешествиям: подбор авиабилетов, жилья и страховки под вашу поездку.",
+      "description": "Личный ассистент по путешествиям: подбор авиабилетов, жилья и страховки под вашу поездку.",
       "slogan": "Летите. Остальное — моя забота. Подберу авиабилеты, отель и страховку под вашу поездку для комфортного путешествия.",
       "url": "https://www.xn--80a.fun/",
       "logo": {
@@ -66,12 +68,29 @@
       "image": "https://www.xn--80a.fun/og_assistant_new.jpg",
       "telephone": "+79162227717",
       "email": "2227717@mail.ru",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Россия"
-      },
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+79162227717",
+          "email": "2227717@mail.ru",
+          "availableLanguage": ["Русский"],
+          "areaServed": "RU"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Россия"
+        },
+        {
+          "@type": "City",
+          "name": "Москва"
+        }
+      ],
       "sameAs": [
         "https://t.me/andrey22101978",
+        "https://t.me/avuaac",
         "https://wa.me/79162227717",
         "https://max.ru/u/f9LHodD0cOJNoT2OFpgMOcGeZj06HTBYUvhBB8HILzFQ9vAUD7OlPcx-zoY",
         "https://profile.imo.im/profileshare/shr.AAAAAAAAAAAAAAAAAAAAAJK2_A7HvWgRWn5QXckcIo2rwCDe9wNoP_D4H1jW9D5D"
@@ -83,7 +102,7 @@
       "url": "https://www.xn--80a.fun/",
       "name": "АВИААС",
       "alternateName": ["а.fun", "AVIAAS"],
-      "description": "Поиск и подбор авиабилетов, жилья и страховки под вашу поездку.",
+      "description": "Подбор авиабилетов, жилья и страховки под вашу поездку. Личный ассистент АВИААС.",
       "inLanguage": "ru-RU",
       "publisher": {
         "@id": "https://www.xn--80a.fun/#organization"
@@ -93,8 +112,8 @@
       "@type": "WebPage",
       "@id": "https://www.xn--80a.fun/#webpage",
       "url": "https://www.xn--80a.fun/",
-      "name": "АВИААС — поиск и подбор авиабилетов",
-      "description": "Выберите направление — подберу авиабилеты, жильё или страховку под вашу поездку. Или позвоните: +7 916 222-77-17.",
+      "name": "АВИААС — подбор авиабилетов, жилья и страховки",
+      "description": "АВИААС — личный ассистент по путешествиям. Подберу авиабилеты, жильё и страховку под вашу поездку, помогу сравнить варианты. Москва и Россия. +7 916 222-77-17.",
       "inLanguage": "ru-RU",
       "isPartOf": {
         "@id": "https://www.xn--80a.fun/#website"
@@ -106,8 +125,39 @@
         "@type": "ImageObject",
         "url": "https://www.xn--80a.fun/og_assistant_new.jpg"
       },
+      "mainEntity": {
+        "@id": "https://www.xn--80a.fun/#service"
+      },
       "datePublished": "2026-12-29",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-30"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.xn--80a.fun/#service",
+      "name": "Подбор авиабилетов, жилья и страховки",
+      "serviceType": "Персональный подбор авиабилетов, жилья и страховки",
+      "description": "Индивидуальный подбор авиабилетов, отелей и туристической страховки под поездку: поиск и сравнение вариантов, помощь с выбором.",
+      "provider": {
+        "@id": "https://www.xn--80a.fun/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Россия"
+        },
+        {
+          "@type": "City",
+          "name": "Москва"
+        }
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://www.xn--80a.fun/",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+79162227717"
+        }
+      }
     }
   ]
 }
@@ -466,6 +516,8 @@
       <span class="foot-sep" aria-hidden="true">·</span>
       <span data-i18n="legal.note">Не авиакомпания и не турагентство.</span>
       <span class="foot-sep" aria-hidden="true">·</span>
+      <a href="/about.html" data-i18n="legal.about">О сервисе</a>
+      <span class="foot-sep" aria-hidden="true">·</span>
       <a href="/privacy.html" target="_blank" rel="noopener" data-i18n="legal.privacy">Политика обработки данных</a>
       <span class="ad-disclosure-wrap">
         <span class="foot-sep" aria-hidden="true">·</span>
@@ -551,7 +603,7 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/115037848" style="position:absolute; left:-9999px;" alt=""></div></noscript>
 
- <script src="/i18n-avia.js?v=20261230-4"></script>
+ <script src="/i18n-avia.js?v=20261230-5"></script>
 <script>
 (function () {
   'use strict';
