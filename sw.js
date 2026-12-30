@@ -2,7 +2,7 @@
 // АВИААС: свежая HTML-страница при каждом обновлении (F5), мимо кэша браузера.
 // GitHub Pages отдаёт index.html с Cache-Control: max-age=600; этот SW запрашивает
 // навигацию с cache:'reload', поэтому браузер не показывает старую копию до 10 минут.
-const SW_VERSION = 'aviassistant-nav-20261230-5';
+const SW_VERSION = 'aviassistant-nav-20261230-6';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

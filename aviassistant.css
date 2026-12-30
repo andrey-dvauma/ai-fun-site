@@ -1212,7 +1212,7 @@ button { color: inherit; }
   .footer-legal { margin-top: 5px; }
 }
 
-@media (min-width: 761px) and (max-height: 700px) {
+@media (min-width: 761px) and (max-height: 720px) {
   .topbar { padding-top: 8px; }
   .brand-logo { width: clamp(36px, 3.4vw, 46px); }
   .brand-name { font-size: clamp(32px, 3.05vw, 41px); }
@@ -1622,7 +1622,7 @@ button { color: inherit; }
   .search-card .search-submit { min-height: 46px; font-size: 14.5px; }
 }
 
-@media (min-width: 901px) and (max-height: 700px) {
+@media (min-width: 901px) and (max-height: 720px) {
   .search-card { padding: 12px 14px; }
   .card-head { margin-bottom: 7px; }
   .card-badge { width: 30px; height: 30px; }
@@ -1638,4 +1638,66 @@ button { color: inherit; }
   .search-card .field-class,
   .search-card .field-select { min-height: 54px; }
   .search-card .search-submit { min-height: 44px; font-size: 14px; }
+}
+
+/* Очень низкие окна: масштаб 150% на 1920×1080 даёт около 1277×581 CSS-пикселей.
+   Уплотняем шапку, заголовок, карточки и контакты, чтобы подвал и юридическая
+   строка оставались в одном экране без вертикальной прокрутки. */
+@media (min-width: 901px) and (max-height: 640px) {
+  .topbar { padding: 4px 0 3px; }
+  .brand-logo { width: clamp(34px, 3vw, 40px); }
+  .brand-name { font-size: clamp(29px, 2.75vw, 36px); }
+  .lang-btn,
+  .top-phone { height: 34px; }
+  .msgr { width: 32px; height: 32px; }
+
+  .main { padding-top: 2px; padding-bottom: 2px; }
+  .hero-head { margin-bottom: 7px; }
+  .hero-head h1 { font-size: clamp(32px, 3.6vw, 44px); line-height: 1; }
+  .hero-lead { margin-top: 3px; font-size: 12px; line-height: 18px; }
+
+  .search-card { padding: 9px 12px; }
+  .card-head { margin-bottom: 5px; }
+  .card-badge { width: 28px; height: 28px; border-radius: 9px; }
+  .card-badge svg { width: 15px; height: 15px; }
+  .card-heading h2 { font-size: clamp(18px, 1.45vw, 21px); }
+  .search-card .search-top { margin-bottom: 4px; }
+  .search-card .trip-toggle { padding: 2px; }
+  .search-card .trip-option span { padding: 4px 9px; font-size: 9.5px; }
+  .search-card .form-row,
+  .search-card .route-row { margin-bottom: 4px; }
+  .search-card .field { min-height: 46px; padding: 5px 9px; gap: 2px; border-radius: 11px; }
+  .search-card .field-route { min-height: 50px; padding: 5px 10px; }
+  .search-card .field-route input { font-size: 17px; }
+  .search-card .field-full { min-height: 50px; padding: 5px 10px; }
+  .search-card .field-full input[type='text'] { font-size: 17px; }
+  .search-card .field-date,
+  .search-card .field-pax,
+  .search-card .field-class,
+  .search-card .field-select { min-height: 46px; padding: 5px 9px; }
+  .search-card .field-label { font-size: 8.5px; gap: 4px; }
+  .search-card .field-label svg { width: 10px; height: 10px; }
+  .search-card .field input[type='date'],
+  .search-card .field select { font-size: 13px; }
+  .search-card .pax-sub { font-size: 8px; }
+  .search-card .swap-btn { width: 28px; height: 28px; }
+  .search-card .form-actions { padding-top: 1px; }
+  .search-card .search-submit { min-height: 38px; padding: 7px 12px; font-size: 13.5px; }
+  .search-card .search-submit svg { width: 15px; height: 15px; }
+  .search-card .search-error { margin-top: 4px; font-size: 11px; }
+  .partner-links { margin-top: 4px; padding-top: 4px; }
+  .partner-links-head { margin-bottom: 3px; }
+  .partner-links-label { font-size: 8.5px; }
+  .partner-ad { font-size: 7.5px; }
+  .partner-links-list { gap: 3px 4px; }
+  .partner-link { min-height: 20px; padding: 2px 7px; font-size: 9.5px; }
+
+  .quick-contact { margin-top: 5px; gap: 4px 12px; }
+  .qc-label { font-size: 10px; }
+  .qc-phone { padding: 5px 2px; font-size: 14px; }
+  .qc-msg { height: 30px; }
+
+  .site-footer { padding-top: 3px; padding-bottom: 5px; }
+  .footer-slogan { font-size: clamp(12px, 1.15vw, 15px); line-height: 1.4; }
+  .footer-legal { margin-top: 2px; font-size: 10.5px; line-height: 1.35; }
 }
