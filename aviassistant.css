@@ -753,7 +753,7 @@ button { color: inherit; }
   justify-content: center;
   flex-wrap: wrap;
   gap: 4px 10px;
-  margin-bottom: clamp(6px, 1vh, 10px);
+  margin-top: clamp(6px, 1vh, 10px);
   color: #7f9087;
   font-size: 11px;
   line-height: 1.45;
@@ -1113,7 +1113,7 @@ button { color: inherit; }
   .qc-msg svg { width: 16px; height: 16px; }
 
   .site-footer { padding: 2px 12px 10px; }
-  .footer-legal { font-size: 9.5px; gap: 2px 7px; margin-bottom: 6px; line-height: 1.45; }
+  .footer-legal { font-size: 9.5px; gap: 2px 7px; margin-top: 6px; line-height: 1.45; }
   .footer-slogan { font-size: 12px; line-height: 1.55; white-space: normal; padding: 0 2px; letter-spacing: 0.005em; }
 }
 
@@ -1154,7 +1154,7 @@ button { color: inherit; }
   .swap-btn { width: 40px; height: 40px; }
   .quick-contact { margin-top: 11px; }
   .site-footer { padding-bottom: 11px; }
-  .footer-legal { margin-bottom: 5px; }
+  .footer-legal { margin-top: 5px; }
 }
 
 @media (min-width: 761px) and (max-height: 700px) {
@@ -1177,7 +1177,7 @@ button { color: inherit; }
   .quick-contact { margin-top: 8px; }
   .qc-msg { height: 32px; }
   .site-footer { padding-bottom: 7px; }
-  .footer-legal { margin-bottom: 3px; }
+  .footer-legal { margin-top: 3px; }
 }
 
 /* ---------- RTL ---------- */
