@@ -110,7 +110,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Advertising"
   },
   "de": {
     "meta.title": "AVIAAS — Flüge, Unterkünfte und Reiseversicherung",
@@ -209,7 +210,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Werbung"
   },
   "fr": {
     "meta.title": "AVIAAS — vols, hébergements et assurance voyage",
@@ -308,7 +310,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Publicité"
   },
   "es": {
     "meta.title": "AVIAAS — vuelos, alojamiento y seguro de viaje",
@@ -407,7 +410,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Publicidad"
   },
   "it": {
     "meta.title": "AVIAAS — voli, alloggio e assicurazione di viaggio",
@@ -506,7 +510,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Pubblicità"
   },
   "pt": {
     "meta.title": "AVIAAS — voos, hospedagem e seguro de viagem",
@@ -605,7 +610,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Publicidade"
   },
   "tr": {
     "meta.title": "AVIAAS — uçak bileti, konaklama ve seyahat sigortası",
@@ -704,7 +710,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "Reklam"
   },
   "zh-CN": {
     "meta.title": "AVIAAS — 机票、住宿与旅行保险",
@@ -803,7 +810,8 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "广告"
   },
   "ar": {
     "meta.title": "AVIAAS — تذاكر الطيران والإقامة وتأمين السفر",
@@ -902,6 +910,7 @@ window.AVIA_I18N = {
     "partners.sutochno": "Sutochno",
     "partners.cherehapa": "Cherehapa",
     "partners.tripinsurance": "Tripinsurance",
-    "partners.sravni": "Sravni"
+    "partners.sravni": "Sravni",
+    "legal.ad": "إعلان"
   }
 };

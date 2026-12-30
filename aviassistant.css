@@ -768,6 +768,61 @@ button { color: inherit; }
 .footer-legal a:hover { color: var(--gold-2); border-color: var(--gold-2); }
 .foot-sep { opacity: 0.45; }
 
+/* Реквизиты рекламодателей Travelpayouts Drive: компактная ссылка + всплывающая панель,
+   чтобы длинный блок не выталкивал подвал и не создавал прокрутку */
+.ad-disclosure-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.ad-disclosure-wrap:not(:has(.tp-advertiser-info > *)) { display: none; }
+.ad-disclosure { position: relative; }
+.ad-disclosure summary {
+  list-style: none;
+  cursor: pointer;
+  color: #b8aa8c;
+  font: inherit;
+  line-height: inherit;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(216, 179, 109, 0.25);
+  padding-bottom: 1px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.ad-disclosure summary::-webkit-details-marker { display: none; }
+.ad-disclosure summary:hover,
+.ad-disclosure[open] summary { color: var(--gold-2); border-color: var(--gold-2); }
+.ad-disclosure summary:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+.tp-advertiser-info {
+  position: fixed;
+  left: 50%;
+  bottom: clamp(84px, 12vh, 120px);
+  transform: translateX(-50%);
+  z-index: 100;
+  width: min(680px, calc(100vw - 24px));
+  max-height: min(62vh, 430px);
+  overflow: auto;
+  margin: 0;
+  padding: 13px 16px;
+  border: 1px solid rgba(216, 179, 109, 0.35);
+  border-radius: 12px;
+  background: #0b2119;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0;
+  text-align: left;
+  white-space: normal;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
+}
+.tp-advertiser-info > div + div { margin-top: 4px; }
+.tp-advertiser-info > div:first-child {
+  color: var(--gold-2);
+  font-weight: 600;
+}
+[dir='rtl'] .tp-advertiser-info { text-align: right; }
+
 .footer-slogan {
   margin: 0;
   color: var(--gold-2);
