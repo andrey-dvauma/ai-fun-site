@@ -220,12 +220,8 @@ button { color: inherit; }
   line-height: 0.9;
   letter-spacing: 0.045em;
   white-space: nowrap;
-  color: var(--gold-2);
-  background: linear-gradient(180deg, #fff2d6 0%, #efd39b 42%, #c99b52 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 5px 18px rgba(216, 179, 109, 0.16));
+  color: #ffffff;
+  filter: drop-shadow(0 5px 18px rgba(255, 255, 255, 0.10));
 }
 .brand-sub {
   margin-top: 5px;
