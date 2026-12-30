@@ -1448,13 +1448,15 @@ button { color: inherit; }
   min-width: 0;
 }
 .partner-links-head {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: baseline;
-  justify-content: space-between;
   gap: 8px;
   margin-bottom: 5px;
 }
 .partner-links-label {
+  grid-column: 2;
+  justify-self: center;
   color: var(--muted-2);
   font-size: 9px;
   font-weight: 600;
@@ -1463,6 +1465,8 @@ button { color: inherit; }
   white-space: nowrap;
 }
 .partner-ad {
+  grid-column: 3;
+  justify-self: end;
   flex: none;
   color: rgba(182, 170, 146, 0.62);
   font-size: 8px;
