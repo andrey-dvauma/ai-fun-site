@@ -143,7 +143,15 @@ button{color:inherit}
 .orbit-route--faint{stroke:rgba(201,163,92,.4);stroke-width:1;stroke-dasharray:2 10;animation-duration:36s}
 .orbit-dot{fill:var(--gold-2);filter:drop-shadow(0 0 8px rgba(229,201,143,.85))}
 .orbit-dot--big{fill:#fff0cb}
-.orbit-label{font-family:'Inter',sans-serif;font-size:9.5px;letter-spacing:.22em;fill:rgba(244,238,228,.58);font-weight:500}
+.orbit-ring--faint2{stroke:rgba(201,163,92,.07)}
+.orbit-star{fill:rgba(244,238,228,.6);animation:starTwinkle 6.5s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.orbit-comet{transform-origin:400px 400px;animation:orbitSpin 46s linear infinite}
+.orbit-comet circle{fill:#fff0cb;filter:drop-shadow(0 0 6px rgba(255,240,203,.85))}
+.orbit-comet--alt{animation-duration:64s;animation-direction:reverse}
+.orbit-comet--soft{animation-duration:84s;opacity:.65}
+.orbit-city .orbit-dot{transform-box:fill-box;transform-origin:center;animation:cityPulse 5.5s ease-in-out infinite;animation-delay:var(--d,0s)}
+.orbit-city .orbit-label{animation:cityTwinkle 8s ease-in-out infinite;animation-delay:var(--d,0s)}
+.orbit-label{font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:.18em;fill:rgba(244,238,228,.68);font-weight:500;direction:ltr}
 .hero-medallion{position:absolute;inset:0;margin:auto;width:38%;aspect-ratio:1;display:grid;place-items:center;border-radius:50%}
 .hero-medallion img{width:100%;height:auto;filter:drop-shadow(0 20px 48px rgba(0,0,0,.55)) drop-shadow(0 0 28px rgba(201,163,92,.28));animation:medallionFloat 7s ease-in-out infinite alternate;border-radius:50%}
 .hero-medallion-ring{position:absolute;inset:-9%;border:1px solid rgba(201,163,92,.38);border-radius:50%;pointer-events:none}
@@ -364,6 +372,9 @@ button{color:inherit}
 @keyframes routeDash{to{stroke-dashoffset:-130}}
 @keyframes medallionFloat{0%{transform:translateY(-6px)}100%{transform:translateY(9px)}}
 @keyframes glowPulse{0%{opacity:.65;transform:scale(.96)}100%{opacity:1;transform:scale(1.05)}}
+@keyframes starTwinkle{0%{opacity:.22}100%{opacity:.8}}
+@keyframes cityPulse{0%,100%{opacity:.55;transform:scale(.82)}50%{opacity:1;transform:scale(1.18)}}
+@keyframes cityTwinkle{0%,100%{opacity:.62}50%{opacity:.96}}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @keyframes scrollPulse{0%,100%{transform:scaleX(.45);transform-origin:left;opacity:.5}50%{transform:scaleX(1);transform-origin:left;opacity:1}}
 
@@ -465,7 +476,8 @@ button{color:inherit}
   .hero-coords{display:none}
   .scroll-hint{font-size:9px;letter-spacing:.1em}
   .hero-art-caption{font-size:8px;letter-spacing:.16em}
-  .orbit-label{font-size:11px;letter-spacing:.16em}
+  .orbit-label{font-size:9px;letter-spacing:.14em}
+  .orbit-city--minor{display:none}
   .marquee{padding:14px 0}
   .section{padding-block:clamp(64px,13vw,94px)}
   .section-head h2{font-size:clamp(31px,8.8vw,46px);line-height:1.06}
