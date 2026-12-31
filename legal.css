@@ -44,3 +44,47 @@ h1{margin:20px 0 7px;font-family:var(--serif);font-size:clamp(2rem,4.5vw,3.1rem)
 .btn-ghost{border-color:rgba(216,179,109,.4);color:var(--cream)}
 .btn-ghost:hover{background:rgba(216,179,109,.12)}
 @media(max-width:600px){.legal-header{padding:12px 16px}.brand{gap:9px}.brand img{width:38px;height:38px}.brand-name{font-size:32px}.brand-sub{font-size:.49rem;letter-spacing:.08em}.head-phone{font-size:.78rem}.legal-main{padding:24px 16px 44px}.card{padding:20px 16px;border-radius:18px}.card h2{font-size:1.18rem}.notfound{padding:44px 16px}}
+
+/* Крупный читаемый текст на всех юридических страницах и «О сервисе» */
+body{font-size:20px;line-height:1.65}
+.legal-header .brand img{width:58px;height:58px}
+.brand-name{font-size:clamp(40px,4vw,50px)}
+.brand-sub{margin-top:6px;font-size:16px;letter-spacing:.1em}
+.head-phone{font-size:21px}
+.legal-main{padding:38px 24px 72px}
+.back{font-size:20px;gap:8px}
+h1{margin:22px 0 8px;font-size:clamp(46px,4.8vw,68px);line-height:1.1}
+.meta{font-size:19px}
+.card{margin-top:28px;padding:clamp(24px,3.4vw,40px);border-radius:26px}
+.card h2{margin:30px 0 10px;font-size:36px;line-height:1.25}
+.card h3{margin:26px 0 7px;font-size:29px;line-height:1.3}
+.card p,.card li{font-size:23px;line-height:1.72}
+.card p+p{margin-top:11px}
+.card ul{padding-left:26px}
+.card li+li{margin-top:7px}
+.note{margin-top:26px;padding-top:18px;font-size:20px;line-height:1.65}
+.legal-foot{margin-top:26px;gap:10px 20px;font-size:19px}
+.notfound{padding:72px 24px}
+.notfound .eyebrow{font-size:17px}
+.notfound p{font-size:22px;line-height:1.65}
+.notfound-actions{margin-top:28px;gap:12px}
+.btn{padding:14px 24px;font-size:20px;gap:10px}
+@media(max-width:600px){
+  body{font-size:19px}
+  .legal-header{padding:14px 16px}
+  .legal-header .brand img{width:46px;height:46px}
+  .brand-name{font-size:40px}
+  .brand-sub{font-size:14px;letter-spacing:.08em}
+  .head-phone{font-size:19px}
+  .legal-main{padding:26px 16px 50px}
+  h1{font-size:clamp(36px,9vw,46px)}
+  .card{padding:22px 18px;border-radius:20px}
+  .card h2{font-size:30px}
+  .card h3{font-size:25px}
+  .card p,.card li{font-size:20px;line-height:1.68}
+  .note{font-size:18px}
+  .legal-foot{font-size:17px}
+  .notfound{padding:48px 16px}
+  .notfound p{font-size:20px}
+  .btn{font-size:18px;padding:13px 20px}
+}
