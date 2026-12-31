@@ -152,7 +152,7 @@ button{color:inherit}
 .orbit-city .orbit-dot{transform-box:fill-box;transform-origin:center;animation:cityPulse 5.5s ease-in-out infinite;animation-delay:var(--d,0s)}
 .orbit-city .orbit-label{animation:cityTwinkle 8s ease-in-out infinite;animation-delay:var(--d,0s)}
 .orbit-label{font-family:'Inter',sans-serif;font-size:10.5px;letter-spacing:.18em;fill:rgba(244,238,228,.68);font-weight:500;direction:ltr}
-.hero-medallion{position:absolute;inset:0;margin:auto;width:38%;aspect-ratio:1;display:grid;place-items:center;border-radius:50%}
+.hero-medallion{position:absolute;inset:0;margin:auto;width:34%;aspect-ratio:1;display:grid;place-items:center;border-radius:50%}
 .hero-medallion img{width:100%;height:auto;filter:drop-shadow(0 20px 48px rgba(0,0,0,.55)) drop-shadow(0 0 28px rgba(201,163,92,.28));animation:medallionFloat 7s ease-in-out infinite alternate;border-radius:50%}
 .hero-medallion-ring{position:absolute;inset:-9%;border:1px solid rgba(201,163,92,.38);border-radius:50%;pointer-events:none}
 .hero-medallion-ring::before{content:"";position:absolute;inset:-9%;border:1px dashed rgba(201,163,92,.2);border-radius:50%}
