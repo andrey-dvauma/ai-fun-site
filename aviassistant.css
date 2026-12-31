@@ -332,36 +332,32 @@ button{color:inherit}
 .lead-success .btn{margin-top:4px}
 
 /* Footer */
-.site-footer{background:radial-gradient(90% 80% at 82% 0%,rgba(201,163,92,.07),transparent 58%),linear-gradient(180deg,#090908,#0c0b09);border-top:1px solid var(--line);padding:clamp(46px,5vw,70px) 0 24px;color:var(--body);position:relative}
-.footer-top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.72fr) minmax(0,.9fr);gap:clamp(32px,4.5vw,64px);align-items:start}
-.brand--footer .brand-logo{width:48px;height:48px}
-.brand--footer .brand-name{font-size:24px;letter-spacing:.05em}
-.brand--footer .brand-sub{font-size:8.5px;letter-spacing:.14em;color:var(--muted)}
-.footer-rule{font-family:var(--serif);font-size:clamp(17px,1.35vw,20px);line-height:1.55;color:var(--gold-2);max-width:340px;margin:22px 0 0;letter-spacing:.005em;text-wrap:balance}
-.footer-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px 26px;align-content:start}
-.footer-nav a{display:inline-flex;align-items:center;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--body);padding:6px 0;transition:color .25s}
-.footer-nav a:hover{color:var(--gold-2)}
-.footer-contacts{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.footer-phone{font-family:var(--serif);font-size:clamp(25px,2vw,30px);line-height:1.1;color:var(--title);white-space:nowrap;transition:color .25s}
-.footer-phone:hover{color:var(--gold-2)}
-.footer-msgr{display:flex;flex-wrap:wrap;gap:7px;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--body)}
-.footer-msgr a{display:inline-flex;align-items:center;padding:6px 11px;border:1px solid rgba(201,163,92,.24);border-radius:999px;background:rgba(201,163,92,.04);transition:border-color .25s,color .25s,background .25s}
-.footer-msgr a:hover{color:var(--gold-2);border-color:var(--line-2);background:rgba(201,163,92,.08)}
-.footer-email{font-size:12.5px;color:var(--gold-2);border-bottom:1px solid var(--line-2);padding-bottom:2px}
-.footer-legal-info{margin-top:clamp(30px,3.4vw,44px);border-top:1px solid var(--line);padding-top:24px}
-.footer-legal-info h2{font-family:var(--sans);font-size:9.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;display:flex;align-items:center;gap:14px}
-.footer-legal-info h2::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.site-footer{background:linear-gradient(180deg,#090908,#0c0b09);border-top:1px solid var(--line);padding:14px 0 14px;color:var(--body)}
+.footer-bar{display:flex;align-items:center;flex-wrap:wrap;gap:10px 26px;min-height:44px}
+.brand--footer{gap:10px}
+.brand--footer .brand-logo{width:38px;height:38px}
+.brand--footer .brand-name{font-size:21px;letter-spacing:.05em}
+.brand--footer .brand-sub{font-size:7.5px;letter-spacing:.12em;color:var(--muted)}
+.footer-mini-nav{display:flex;align-items:center;flex-wrap:wrap;gap:5px 20px;margin-inline:auto}
+.footer-mini-nav a{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--body);padding:5px 0;transition:color .25s;white-space:nowrap}
+.footer-mini-nav a:hover{color:var(--gold-2)}
+.footer-mini-contacts{display:flex;align-items:center;flex-wrap:wrap;gap:5px 16px;margin-inline-start:auto}
+.footer-mini-phone{font-family:var(--serif);font-size:20px;line-height:1.1;color:var(--title);white-space:nowrap;transition:color .25s}
+.footer-mini-phone:hover{color:var(--gold-2)}
+.footer-mini-email{font-size:11px;color:var(--gold-2);border-bottom:1px solid var(--line-2);padding-bottom:1px;white-space:nowrap}
+.footer-fine{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px;margin-top:9px;padding-top:9px;border-top:1px solid rgba(201,163,92,.12);font-size:9px;line-height:1.55;letter-spacing:.03em;color:var(--muted-2)}
+.footer-fine-legal{flex:1;min-width:220px}
+.footer-adv{margin-inline-start:auto}
+.footer-adv summary{list-style:none;cursor:pointer;color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;transition:color .25s}
+.footer-adv summary::-webkit-details-marker{display:none}
+.footer-adv summary::after{content:" +";color:var(--gold)}
+.footer-adv[open] summary::after{content:" −"}
+.footer-adv summary:hover{color:var(--gold-2)}
+.footer-adv[open]{flex-basis:100%;width:100%;margin-inline-start:0}
 .footer-advertisers{min-width:0}
-/* Блок «Реклама. … ИНН …», который вставляет Travelpayouts. По умолчанию — аккуратная сетка;
-   скрипт на странице переносит его внутрь подвала в секцию «Реклама партнёров». */
-.tp-advertiser-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 36px;max-width:1240px;margin:0 auto;padding:26px 28px;color:var(--muted);font-size:11px;line-height:1.6;letter-spacing:.015em}
-.tp-advertiser-info>div{min-width:0;overflow-wrap:break-word}
-.footer-advertisers .tp-advertiser-info{max-width:none;margin:0;padding:0}
-.footer-bottom{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px 32px;border-top:1px solid var(--line);margin-top:clamp(28px,3.2vw,40px);padding-top:20px;font-size:10px;line-height:1.7;letter-spacing:.03em;color:var(--muted-2)}
-.footer-legal{max-width:640px;text-align:left;justify-self:center}
-.footer-links{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);white-space:nowrap}
-.footer-links a{transition:color .25s}
-.footer-links a:hover{color:var(--gold-2)}
+.footer-advertisers .tp-advertiser-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 28px;max-width:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid rgba(201,163,92,.14);color:var(--muted-2);font-size:9px;line-height:1.55;letter-spacing:.015em}
+.footer-advertisers .tp-advertiser-info>div{min-width:0;overflow-wrap:break-word}
+
 
 /* Reveal */
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--delay,0s)}
@@ -566,6 +562,31 @@ html[dir="rtl"] .word-card::before{transform-origin:right}
 html[dir="rtl"] .faq-item p{padding:0 0 24px 54px}
 html[dir="rtl"] .site-nav a::after{transform-origin:right}
 @media (max-width:760px){html[dir="rtl"] .hero::after{right:14px;left:auto}html[dir="rtl"] .faq-item p{padding:0 0 21px}}
+
+/* Компактный подвал: адаптив */
+@media (max-width:1020px){
+  .footer-bar{gap:8px 16px}
+  .footer-mini-nav{order:3;flex-basis:100%;margin-inline:0;gap:5px 18px;padding-top:6px;border-top:1px solid rgba(201,163,92,.12)}
+  .footer-mini-contacts{margin-inline-start:auto}
+  .footer-fine{gap:4px 12px}
+}
+@media (max-width:760px){
+  .site-footer{padding:12px 0 12px}
+  .brand--footer .brand-logo{width:34px;height:34px}
+  .brand--footer .brand-name{font-size:19px}
+  .footer-mini-phone{font-size:17px}
+  .footer-mini-email{font-size:10.5px}
+  .footer-mini-nav{gap:4px 14px}
+  .footer-mini-nav a{font-size:8.5px;letter-spacing:.1em}
+  .footer-fine{font-size:8.5px;gap:4px 10px}
+  .footer-fine-legal{flex-basis:100%;order:3;min-width:0}
+  .footer-adv{margin-inline-start:0;order:2}
+  .footer-adv summary{font-size:8.5px}
+  .footer-advertisers .tp-advertiser-info{grid-template-columns:1fr;gap:3px;font-size:8.5px}
+  html[dir="rtl"] .footer-adv[open]{margin-inline-start:0}
+}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1!important;transform:none!important}}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
