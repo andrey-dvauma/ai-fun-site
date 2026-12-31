@@ -17,13 +17,13 @@
 <meta name="color-scheme" content="dark">
 <meta name="yandex-verification" content="fbe07c120c87251a">
 <meta name="google-site-verification" content="zWsyvn8GsUUWddA0tHehCj_yohA1X8r1E6NZ53cEHcQ">
-<meta name="afun-version" content="aviaas-individual-20261231-1">
+<meta name="afun-version" content="aviaas-individual-20261231-2">
 <script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://mc.yandex.ru" crossorigin>
 <link rel="dns-prefetch" href="https://mc.yandex.ru">
 <link rel="preload" href="/fonts/Playfair-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/Inter-subset.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/aviassistant.css?v=20261231-15">
+<link rel="stylesheet" href="/aviassistant.css?v=20261231-16">
 <link rel="canonical" href="https://www.xn--80a.fun/">
 <link rel="alternate" hreflang="ru" href="https://www.xn--80a.fun/">
 <link rel="alternate" hreflang="x-default" href="https://www.xn--80a.fun/">
@@ -610,6 +610,10 @@
         <a class="footer-email" href="mailto:2227717@mail.ru">2227717@mail.ru</a>
       </div>
     </div>
+    <section class="footer-legal-info" id="footerLegal" hidden aria-labelledby="footerLegalTitle">
+      <h2 id="footerLegalTitle" data-i18n="footer.advertisers">Реклама партнёров</h2>
+      <div class="footer-advertisers" id="footerAdvertisers"></div>
+    </section>
     <div class="footer-bottom">
       <span data-i18n="footer.copy">© 2026 АВИААС</span>
       <span class="footer-legal" data-i18n="footer.legal">АВИААС — персональный travel-дизайнер. Не авиакомпания и не туроператор. Партнёрские ссылки помечены словом «реклама».</span>
@@ -629,7 +633,7 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
 </script>
 <noscript><div><img src="https://mc.yandex.ru/watch/115037848" style="position:absolute; left:-9999px;" alt=""></div></noscript>
 
-<script src="/i18n-avia.js?v=20261231-8"></script>
+<script src="/i18n-avia.js?v=20261231-9"></script>
 <script>
 (function () {
   'use strict';
@@ -881,6 +885,29 @@ ym(115037848, 'init', { ssr: true, webvisor: false, clickmap: true, ecommerce: '
   // Год в подвале
   var copy = document.querySelector('[data-i18n="footer.copy"]');
   if (copy) { var y = new Date().getFullYear(); copy.textContent = copy.textContent.replace(/\d{4}/, y); }
+
+  // Юридическая информация партнёров: Travelpayouts вставляет блок .tp-advertiser-info
+  // после основного контента. Переносим его внутрь подвала, чтобы он был частью
+  // аккуратной секции «Реклама партнёров», а не отдельной простынёй над футером.
+  function placeAdvertiserInfo() {
+    var host = document.getElementById('footerAdvertisers');
+    var box = document.querySelector('.tp-advertiser-info');
+    if (!host || !box) return;
+    if (box.parentNode !== host) {
+      host.appendChild(box);
+      box.classList.add('is-in-footer');
+    }
+    var legal = document.getElementById('footerLegal');
+    if (legal) legal.hidden = false;
+  }
+  if ('MutationObserver' in window) {
+    var advObserver = new MutationObserver(function () {
+      var box = document.querySelector('.tp-advertiser-info');
+      if (box && box.parentNode !== document.getElementById('footerAdvertisers')) placeAdvertiserInfo();
+    });
+    advObserver.observe(document.body, { childList: true, subtree: true });
+  }
+  [0, 600, 1800, 3500, 6500, 10000, 15000].forEach(function (ms) { setTimeout(placeAdvertiserInfo, ms); });
 
   // Service Worker
   if ('serviceWorker' in navigator) {

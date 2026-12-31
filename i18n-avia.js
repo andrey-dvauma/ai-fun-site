@@ -196,7 +196,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Couldn’t send your request. Please try again or message me in a messenger.",
     "lead.error.timeout": "The server is taking too long to respond. Please try again or message me in a messenger.",
     "lead.error.network": "No connection to the server. Please try again or message me in a messenger.",
-    "lead.sending": "Sending…"
+    "lead.sending": "Sending…",
+    "footer.advertisers": "Partner advertising"
   },
   "de": {
     "meta.title": "AVIAAS — individuelle Reisen, von A bis Z organisiert",
@@ -377,7 +378,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Die Anfrage konnte nicht gesendet werden. Bitte versuchen Sie es erneut oder schreiben Sie mir in einem Messenger.",
     "lead.error.timeout": "Der Server antwortet zu langsam. Bitte versuchen Sie es erneut oder schreiben Sie mir in einem Messenger.",
     "lead.error.network": "Keine Verbindung zum Server. Bitte versuchen Sie es erneut oder schreiben Sie mir in einem Messenger.",
-    "lead.sending": "Wird gesendet…"
+    "lead.sending": "Wird gesendet…",
+    "footer.advertisers": "Partnerwerbung"
   },
   "fr": {
     "meta.title": "AVIAAS — voyages individuels, clés en main",
@@ -558,7 +560,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Impossible d’envoyer votre demande. Réessayez ou écrivez-moi dans une messagerie.",
     "lead.error.timeout": "Le serveur met trop de temps à répondre. Réessayez ou écrivez-moi dans une messagerie.",
     "lead.error.network": "Pas de connexion au serveur. Réessayez ou écrivez-moi dans une messagerie.",
-    "lead.sending": "Envoi en cours…"
+    "lead.sending": "Envoi en cours…",
+    "footer.advertisers": "Publicité des partenaires"
   },
   "es": {
     "meta.title": "AVIAAS — viajes individuales, llave en mano",
@@ -739,7 +742,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "No se ha podido enviar la solicitud. Inténtalo de nuevo o escríbeme por mensajería.",
     "lead.error.timeout": "El servidor tarda demasiado en responder. Inténtalo de nuevo o escríbeme por mensajería.",
     "lead.error.network": "No hay conexión con el servidor. Inténtalo de nuevo o escríbeme por mensajería.",
-    "lead.sending": "Enviando…"
+    "lead.sending": "Enviando…",
+    "footer.advertisers": "Publicidad de socios"
   },
   "it": {
     "meta.title": "AVIAAS — viaggi individuali, chiavi in mano",
@@ -920,7 +924,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Non è stato possibile inviare la richiesta. Riprova o scrivimi in messaggistica.",
     "lead.error.timeout": "Il server risponde troppo lentamente. Riprova o scrivimi in messaggistica.",
     "lead.error.network": "Nessuna connessione con il server. Riprova o scrivimi in messaggistica.",
-    "lead.sending": "Invio in corso…"
+    "lead.sending": "Invio in corso…",
+    "footer.advertisers": "Pubblicità dei partner"
   },
   "pt": {
     "meta.title": "AVIAAS — viagens individuais, do início ao fim",
@@ -1101,7 +1106,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Não foi possível enviar o pedido. Tente novamente ou fale comigo por mensagem.",
     "lead.error.timeout": "O servidor está demorando para responder. Tente novamente ou fale comigo por mensagem.",
     "lead.error.network": "Sem conexão com o servidor. Tente novamente ou fale comigo por mensagem.",
-    "lead.sending": "Enviando…"
+    "lead.sending": "Enviando…",
+    "footer.advertisers": "Publicidade dos parceiros"
   },
   "tr": {
     "meta.title": "AVIAAS — size özel seyahatler, baştan sona planlanmış",
@@ -1282,7 +1288,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "Talep gönderilemedi. Lütfen tekrar deneyin veya bana bir mesajlaşma uygulamasından yazın.",
     "lead.error.timeout": "Sunucu çok yavaş yanıt veriyor. Lütfen tekrar deneyin veya bana bir mesajlaşma uygulamasından yazın.",
     "lead.error.network": "Sunucuyla bağlantı kurulamadı. Lütfen tekrar deneyin veya bana bir mesajlaşma uygulamasından yazın.",
-    "lead.sending": "Gönderiliyor…"
+    "lead.sending": "Gönderiliyor…",
+    "footer.advertisers": "İş ortağı reklamları"
   },
   "zh-CN": {
     "meta.title": "AVIAAS — 专属定制旅行，全程为您打理",
@@ -1463,7 +1470,8 @@ window.AVIA_I18N = {
     "lead.error.generic": "需求未能发送。请重试，或在通讯软件里给我留言。",
     "lead.error.timeout": "服务器响应时间过长。请重试，或在通讯软件里给我留言。",
     "lead.error.network": "无法连接服务器。请重试，或在通讯软件里给我留言。",
-    "lead.sending": "正在发送…"
+    "lead.sending": "正在发送…",
+    "footer.advertisers": "合作伙伴广告"
   },
   "ar": {
     "meta.title": "AVIAAS — رحلات فردية من الألف إلى الياء",
@@ -1644,6 +1652,7 @@ window.AVIA_I18N = {
     "lead.error.generic": "تعذّر إرسال الطلب. حاولوا مرة أخرى أو راسلوني عبر تطبيق محادثة.",
     "lead.error.timeout": "الخادم يستغرق وقتًا طويلًا في الرد. حاولوا مرة أخرى أو راسلوني عبر تطبيق محادثة.",
     "lead.error.network": "لا يوجد اتصال بالخادم. حاولوا مرة أخرى أو راسلوني عبر تطبيق محادثة.",
-    "lead.sending": "جارٍ الإرسال…"
+    "lead.sending": "جارٍ الإرسال…",
+    "footer.advertisers": "إعلانات الشركاء"
   }
 };
