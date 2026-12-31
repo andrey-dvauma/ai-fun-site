@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /lead.html
 
 Sitemap: https://www.xn--80a.fun/sitemap.xml
