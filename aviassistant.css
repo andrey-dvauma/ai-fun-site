@@ -633,9 +633,10 @@ html[dir="rtl"] .site-nav a::after{transform-origin:right}
 .page-one .hero-art{position:absolute;left:50%;top:50%;width:var(--orb);height:auto;aspect-ratio:1;margin:0;transform:translate(-50%,-50%);max-width:none;justify-self:auto;align-self:auto}
 .page-one .hero-glow{inset:6%}
 .page-one .hero-art-caption{display:none!important}
-.page-one .orbit-label{font-size:10.5px;fill:rgba(244,238,228,.78);font-weight:500}
-.page-one .orbit-city .orbit-dot{r:4px}
-.page-one .orbit-city .orbit-dot--big{r:5.4px}
+.page-one .orbit-label{font-size:11px;letter-spacing:.09em;fill:rgba(244,238,228,.62);font-weight:500}
+.page-one .orbit-city--major .orbit-label{fill:rgba(246,236,216,.94);font-weight:600}
+.page-one .orbit-city .orbit-dot{r:2.6px}
+.page-one .orbit-city .orbit-dot--big{r:3.8px}
 .page-one .orbit-star{r:2.2px;fill:rgba(244,238,228,.8)}
 .page-one .form-sprite{position:absolute;width:0;height:0;overflow:hidden}
 /* ---------- Формы поиска по бокам орбиты ---------- */
