@@ -772,6 +772,7 @@ html[dir="rtl"] .site-nav a::after{transform-origin:right}
 
 .page-one .site-footer{flex:none;padding:8px 0;background:linear-gradient(180deg,#090908,#0c0b09);border-top:1px solid var(--line)}
 .page-one .footer-slim{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:9px;line-height:1.5;letter-spacing:.05em;color:var(--muted-2)}
+.page-one .footer-slim > span{display:block;width:100%;text-align:center}
 /* Рекламные вставки Travelpayouts (реквизиты, виджеты, кнопка приложения) на главной не показываем:
    из-за них подвал растягивался и появлялась прокрутка. Партнёрские ссылки в формах остаются. */
 .page-one [class^="tp-"],.page-one [class*=" tp-"],.page-one [id^="tp-"],.page-one .tp-advertiser-info,.page-one #tp-widget-bar,.page-one iframe[src*="tp-em.com"],.page-one iframe[src*="travelpayouts"],.page-one iframe[src*="bybit"]{display:none!important}
