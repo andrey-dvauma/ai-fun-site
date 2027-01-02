@@ -771,10 +771,7 @@ html[dir="rtl"] .site-nav a::after{transform-origin:right}
 .page-one .hero-rule,.page-one .hero-bottom{display:none!important}
 
 .page-one .site-footer{flex:none;padding:8px 0;background:linear-gradient(180deg,#090908,#0c0b09);border-top:1px solid var(--line)}
-.page-one .footer-slim{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:4px 14px;font-size:9px;line-height:1.5;letter-spacing:.05em;color:var(--muted-2)}
-.page-one .footer-slim-nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px}
-.page-one .footer-slim-nav a{font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-2);white-space:nowrap;transition:color .25s}
-.page-one .footer-slim-nav a:hover{color:var(--gold)}
+.page-one .footer-slim{display:flex;align-items:center;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:9px;line-height:1.5;letter-spacing:.05em;color:var(--muted-2)}
 /* Рекламные вставки Travelpayouts (реквизиты, виджеты, кнопка приложения) на главной не показываем:
    из-за них подвал растягивался и появлялась прокрутка. Партнёрские ссылки в формах остаются. */
 .page-one [class^="tp-"],.page-one [class*=" tp-"],.page-one [id^="tp-"],.page-one .tp-advertiser-info,.page-one #tp-widget-bar,.page-one iframe[src*="tp-em.com"],.page-one iframe[src*="travelpayouts"],.page-one iframe[src*="bybit"]{display:none!important}
@@ -855,7 +852,6 @@ html[dir="rtl"] .site-nav a::after{transform-origin:right}
   .page-one .msgr-dot svg{width:20px;height:20px}
   .page-one .lang-btn{width:36px;height:36px;font-size:10px;gap:2px}
   .page-one .footer-slim{justify-content:center;text-align:center;font-size:8px;gap:3px 10px}
-  .page-one .footer-slim-nav{justify-content:center}
   .page-one .site-footer{padding:7px 0}
 }
 @media (max-width:600px){
